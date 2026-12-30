@@ -1,0 +1,186 @@
+{
+ "id": 216438,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0216438.html",
+  "date": "2026-11-29T14:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "ななチキ"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-nanachiki",
+ "item_en": "Nanachiki (Fried Chicken)",
+ "size_en": "",
+ "title_en": "7-Eleven \"Nanachiki\" Review: 86g Each, So Juicy I Ate Two in One Go",
+ "description_en": "7-Eleven Japan's hot-snack fried chicken, Nanachiki, is juicy and tender. One piece weighed 86g; 232 yen before tax, half price during a Black Friday sale.",
+ "verdict_en": "Yes. Juicy and tender, it was so good that I ate two in one go.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-004.jpg",
+ "glossary": [
+  "konbini",
+  "hot-snack"
+ ],
+ "price": {
+  "yen": 232,
+  "kind": "list",
+  "note_en": "before tax"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Fried chicken",
+    "net_g": 86,
+    "container_g": 2,
+    "container_label_en": "bag"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 174
+ },
+ "extra_numbers": [
+  {
+   "value": 116,
+   "unit": "yen",
+   "ja": "116円"
+  },
+  {
+   "value": 250,
+   "unit": "yen",
+   "ja": "250円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-004.jpg",
+   "alt_en": "Nanachiki (Fried Chicken): photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had 7-Eleven's \"Nanachiki,\" the fried chicken from its hot-snack counter. It was half price on the last day of a Black Friday daily sale, so I bought two."
+  },
+  {
+   "type": "p",
+   "text": "In short, the Nanachiki was juicy, tender, and delicious."
+  },
+  {
+   "type": "h2",
+   "text": "What is Nanachiki?"
+  },
+  {
+   "type": "p",
+   "text": "7-Eleven's Nanachiki is fried chicken made with care to seal in the juices, so you can enjoy juicy meat. The coating is light and crisp."
+  },
+  {
+   "type": "p",
+   "text": "It is sold nationwide and costs 232 yen (before tax)."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-001.jpg",
+   "alt_en": "Nanachiki (Fried Chicken): photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-012.jpg",
+   "alt_en": "Nanachiki (Fried Chicken): photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The receipt. At half price, it was 116 yen each (before tax), and two came to 250 yen in total, the price of one normally. Half price is powerful!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-007.jpg",
+   "alt_en": "Nanachiki (Fried Chicken): photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "On a plate."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-009.jpg",
+   "alt_en": "Nanachiki (Fried Chicken): photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cut in half. The juices came gushing out."
+  },
+  {
+   "type": "p",
+   "text": "Tender, juicy, and very delicious. So good that I ate both in one go."
+  },
+  {
+   "type": "p",
+   "text": "Now, the weight."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-003.jpg",
+   "alt_en": "Nanachiki (Fried Chicken): photo 6 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Nanachiki weighed 86g (bag 2g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     174,
+     "kcal"
+    ],
+    [
+     "Protein",
+     13.4,
+     "g"
+    ],
+    [
+     "Fat",
+     9,
+     "g"
+    ],
+    [
+     "Sugars",
+     9.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     0.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     1.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

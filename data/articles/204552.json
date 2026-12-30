@@ -1,0 +1,214 @@
+{
+ "id": 204552,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0204552.html",
+  "date": "2026-05-21T10:00:00",
+  "chain_ja": "松屋",
+  "item_ja": "チミチュリソース厚切りポークグリル定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-chimichurri-thick-cut-pork-grill-teishoku",
+ "item_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Chimichurri Sauce Thick-Cut Pork Grill Teishoku\" Review: 537g, Nearly 1cm-Thick Pork with a Basil Chimichurri!",
+ "description_en": "Matsuya's set meal tops a thicker, heftier cut of grilled pork with its own green chimichurri, made with basil, onion, and vinegar. With large rice it weighed 537g; 1,280 yen.",
+ "verdict_en": "Yes. Herby, tangy, oniony sauce on moist, tender thick pork. Salty on its own, but great with meat and even on the salad.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-002.jpeg",
+ "glossary": [
+  "teishoku"
+ ],
+ "price": {
+  "yen": 1280,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Chimichurri thick-cut pork grill with sauce",
+    "net_g": 239,
+    "container_g": 11
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 298,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 537,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 980,
+   "unit": "yen",
+   "ja": "980円"
+  },
+  {
+   "value": 1180,
+   "unit": "yen",
+   "ja": "1,180円"
+  },
+  {
+   "value": 1730,
+   "unit": "yen",
+   "ja": "1,730円"
+  },
+  {
+   "value": 2030,
+   "unit": "yen",
+   "ja": "2,030円"
+  },
+  {
+   "value": 2130,
+   "unit": "yen",
+   "ja": "2,130円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-002.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 1 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Chimichurri Sauce Thick-Cut Pork Grill Teishoku,\" a set meal released on May 19, 2026, arranging \"chimichurri,\" an all-purpose sauce from Argentina."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a set meal of thick-cut pork, now bigger, eaten with chimichurri arranged Matsuya style."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-003.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 2 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: 1,280 yen",
+    "Chimichurri Sauce Thick-Cut Pork Grill Double Teishoku: 2,130 yen",
+    "Thick-Cut Tonteki (Pork Steak) Teishoku: 1,180 yen",
+    "Thick-Cut Tonteki Double Teishoku: 2,030 yen",
+    "Thick-Cut Pork Loin Grill Teishoku: 980 yen",
+    "Thick-Cut Pork Loin Grill Double Teishoku: 1,730 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-005.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 3 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Large rice was the same price, so I went large. The container has two tiers, rice and the main dish."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-011.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 4 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is the second generation of Matsuya's \"chimichurri sauce.\" When it first appeared as an Argentine meat sauce during Matsuya's \"world tour\" era, it was a red sauce arranged Matsuya style."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-014.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 5 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "In Argentina, though, it is a green sauce made with parsley. This time it is a green sauce made Matsuya style with basil."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-015.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 6 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The bigger, heftier thick-cut pork is nearly 1cm thick."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-021.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 7 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eating the thick pork coated in plenty of chimichurri: basil aroma, lots of onion, and real tartness, a flavor that makes you keep eating meat."
+  },
+  {
+   "type": "p",
+   "text": "With parsley it would probably be lighter, but even as a basil sauce for meat, I think it is very good. The herbiness is irresistible."
+  },
+  {
+   "type": "p",
+   "text": "The thick-cut pork that stands up to it is moist, tender, and delicious."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-023.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 8 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Tasting the chimichurri on its own, it is quite salty, but milder than last time. If you have sauce left over, it is delicious on the fresh salad too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-007.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 9 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chimichurri sauce thick-cut pork grill weighed 239g with sauce (container 11g), quite filling."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/matsuya-chimichuri-006.jpeg",
+   "alt_en": "Chimichurri Sauce Thick-Cut Pork Grill Teishoku: photo 10 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 298g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 537g, a very filling set meal."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

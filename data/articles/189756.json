@@ -1,0 +1,271 @@
+{
+ "id": 189756,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0189756.html",
+  "date": "2026-02-03T12:15:00",
+  "chain_ja": "松屋",
+  "item_ja": "牛焼肉定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-gyu-yakiniku-teishoku-100-yen-off",
+ "item_en": "Gyu Yakiniku Teishoku",
+ "size_en": "Tokumori rice",
+ "title_en": "Matsuya \"Gyu Yakiniku Teishoku\" Review: 454g, 100 Yen Off Plus 1.5x Points",
+ "description_en": "Matsuya's standard grilled beef set meal, 100 yen off at 790 yen during the beef yakiniku fair, with 1.5x points on Matsuben Net. The beef and tokumori rice weighed 454g; regularly 890 yen.",
+ "verdict_en": "Yes. Thin, fluttery beef with a garlicky barbecue sauce that is not too sweet but strong enough to keep the rice going; a great deal.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-002.jpeg",
+ "glossary": [
+  "teishoku",
+  "tokumori",
+  "omori"
+ ],
+ "price": {
+  "yen": 890,
+  "kind": "list",
+  "note_en": "regular price; 790 yen during the 100 yen off fair"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Grilled beef",
+    "net_g": 118,
+    "container_g": 11,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Tokumori rice",
+    "net_g": 336,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 454,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 806
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 100,
+   "unit": "yen",
+   "ja": "100円"
+  },
+  {
+   "value": 661,
+   "unit": "yen",
+   "ja": "661円"
+  },
+  {
+   "value": 790,
+   "unit": "yen",
+   "ja": "790円"
+  },
+  {
+   "value": 1380,
+   "unit": "yen",
+   "ja": "1,380円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-002.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 1 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Gyu Yakiniku Teishoku,\" Matsuya's standard grilled beef set meal. If you want to eat a lot, you can choose double meat."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Gyu Yakiniku Teishoku?"
+  },
+  {
+   "type": "p",
+   "text": "It is Matsuya's standard grilled beef set meal, with rice, miso soup, and fresh salad (no miso soup for takeout)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-006.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 2 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "890 yen",
+    "1,380 yen (double)"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "It is part of the \"Beef Yakiniku 100 Yen Off Fair\" Matsuya has been running since February 3, 2026, so I got it 100 yen off for 790 yen. On top of that, Matsuben Net is giving 1.5x points, so it is a double deal!"
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-004.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 3 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here is the \"Gyu Yakiniku Teishoku\" I took out from Matsuya. The fresh salad comes in a separate container."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-011.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 4 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two layers, rice and the main dish. Rice up to tokumori was the same price, so I chose tokumori. It is yakiniku, so I go big."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-017.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 5 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The grilled beef comes with grated daikon and green onion. Thin, fluttery beef may divide opinion, but personally I quite like this fluttery feel."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-021.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 6 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I pour the BBQ sauce generously over the beef."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-024.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 7 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This sauce with bits of ingredients in it is irresistible!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-026.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 8 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Put the beef on the rice, wrap it around, and eat it: bliss."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-029.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 9 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Aaaaaah!"
+  },
+  {
+   "type": "p",
+   "text": "The garlicky BBQ sauce is not too sweet, but its strong seasoning keeps the rice going; outstanding. There were 8 slices of beef, so you need at least large rice (I imagine the amount varies)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-030.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 10 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Sesame dressing on the salad. Even with salad, 790 yen with 100 yen off is a deal. And with 1.5x points, as a Gold member I got 129 points back. Effectively 661 yen, cheap!"
+  },
+  {
+   "type": "p",
+   "text": "It is takeout, so I weighed it too!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-012.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 11 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tokumori rice was 336g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-100off-gyuyakiniku-013.jpeg",
+   "alt_en": "Gyu Yakiniku Teishoku: photo 12 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The grilled beef was 118g (container 11g)."
+  },
+  {
+   "type": "p",
+   "text": "The tokumori rice and grilled beef of the \"Gyu Yakiniku Teishoku\" weighed 454g. A super filling lunch!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     806,
+     "kcal"
+    ],
+    [
+     "Protein",
+     23.3,
+     "g"
+    ],
+    [
+     "Fat",
+     41.3,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     86.5,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.3,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": 205089,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0205089.html",
+  "date": "2026-06-08T09:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "お店で揚げた プルコギパン"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-store-fried-bulgogi-bread",
+ "item_en": "Store-Fried Bulgogi Bread",
+ "size_en": "",
+ "title_en": "7-Eleven \"Store-Fried Bulgogi Bread\" Review: 142g, a Crisp Crust and Sweet-Spicy Bulgogi Are a Perfect Match!",
+ "description_en": "7-Eleven Japan's fried bread, fried in store, wraps a bulgogi-style filling of gochujang-seasoned beef, vegetables, and glass noodles in a coarse panko crust. It weighed 142g and costs 260 yen.",
+ "verdict_en": "Yes, really delicious. A crisp coarse-panko crust against a soft, sweet-spicy filling with sesame oil.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-003.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 260,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bread",
+    "net_g": 142,
+    "container_g": 2,
+    "container_label_en": "bag"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-003.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Store-Fried Bulgogi Bread,\" a new item in its store-fried series released on June 2, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a fried bread wrapping a filling inspired by bulgogi, the popular Korean dish, with a sweet and spicy flavor."
+  },
+  {
+   "type": "p",
+   "text": "It is sold nationwide and costs 260 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-001.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-008.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-009.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Some time had passed since I bought it, so I microwaved it for about 30 seconds."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-010.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cut in half. The moment the knife went in, there was a crisp resistance; you can tell it is finished with coarse panko."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-014.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I heard it was praised on social media, so I tried it, and it really is delicious!"
+  },
+  {
+   "type": "p",
+   "text": "The beef, vegetables, and glass noodles, seasoned sweet and spicy with gochujang and scented with sesame oil, have a soft, gooey texture."
+  },
+  {
+   "type": "p",
+   "text": "The crispness of the coarse panko is pleasant too, a nice contrast with the gooey filling. The sweet and spicy bulgogi seasoning and the aroma of sesame oil went well together. Delicious!"
+  },
+  {
+   "type": "p",
+   "text": "And how much does it weigh?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-purukogipan-017-1.jpeg",
+   "alt_en": "Store-Fried Bulgogi Bread: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Store-Fried Bulgogi Bread weighed 142g (bag 2g). Quite heavy, right?"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

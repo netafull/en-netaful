@@ -1,0 +1,177 @@
+{
+ "id": 205885,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0205885.html",
+  "date": "2026-06-28T12:30:00",
+  "chain_ja": "かつや",
+  "item_ja": "海鮮三種とロースの醬油カツ丼"
+ },
+ "chain": "katsuya",
+ "slug": "katsuya-three-seafood-and-pork-loin-soy-katsudon",
+ "item_en": "Three Seafood and Pork Loin Soy Sauce Katsudon",
+ "size_en": "",
+ "title_en": "Katsuya \"Three Seafood and Pork Loin Soy Sauce Katsudon\" Review: 538g, Shrimp, Salmon, Squid, and Pork Loin in One Limited Bowl",
+ "description_en": "Katsuya's limited seafood katsudon tops rice with fried shrimp, salmon, squid, and a pork loin cutlet, with grated daikon and a special dashi soy sauce. It weighed 538g; 946 yen at regular stores.",
+ "verdict_en": "Yes. The dashi soy and grated daikon suit every fry and keep it light. A treat, since seafood fry is not something you eat every day.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-004.jpeg",
+ "glossary": [
+  "katsudon",
+  "furai",
+  "tonkatsu"
+ ],
+ "price": {
+  "yen": 946,
+  "kind": "list",
+  "note_en": "regular stores"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Katsudon",
+    "net_g": 538,
+    "container_g": 9,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 950,
+   "unit": "yen",
+   "ja": "950円"
+  },
+  {
+   "value": 1056,
+   "unit": "yen",
+   "ja": "1,056円"
+  },
+  {
+   "value": 1060,
+   "unit": "yen",
+   "ja": "1,060円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-004.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Katsuya's \"Three Seafood and Pork Loin Soy Sauce Katsu.\" The \"Three Seafood and Pork Loin Soy Sauce Katsudon\" is a bowl of fried shrimp, salmon, and squid that Katsuya released on June 26, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a limited-time seafood katsudon that lets you enjoy three kinds of seafood fry, shrimp, salmon, and squid, plus a substantial pork loin cutlet, all at once."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Three Seafood and Pork Loin Soy Sauce Katsudon: regular stores 946 yen / ticket-machine stores 950 yen",
+    "Three Seafood and Pork Loin Soy Sauce Katsu Teishoku: regular stores 1,056 yen / ticket-machine stores 1,060 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-002.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. It comes with a container of grated daikon and special dashi soy sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-008.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Fried shrimp, fried salmon, fried squid, and a pork loin cutlet: all fried food. It feels heavy in your hand too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-017.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Pour the special dashi soy sauce and grated daikon over it. The grated daikon soaked in soy sauce completely blends in with the brown fried food."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-021.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "First, the fried salmon. Fried meat is good, but fried fish is irresistible too. The grated daikon soaked in dashi soy sauce pairs perfectly with the salmon."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-023.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried squid with its moderate chew is good too. When it comes to seafood fry, you cannot leave out the squid."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-028.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried shrimp is properly thick. Plump and delicious. It also goes with the daikon soaked in dashi soy sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-024.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Actually, the dashi soy sauce and grated daikon go with every fry! The pork loin cutlet is delicious too. The balance that lets you eat fried food lightly is the best."
+  },
+  {
+   "type": "p",
+   "text": "Katsuya's menu is usually meat-heavy, so when seafood fry comes out like this once in a while, I cannot resist. You do not get many chances to eat seafood fry in daily life."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/katsuya-kaisen3-012.jpeg",
+   "alt_en": "Three Seafood and Pork Loin Soy Sauce Katsudon: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Including the dashi soy sauce and grated daikon, it weighed 538g (container 9g). Filling!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

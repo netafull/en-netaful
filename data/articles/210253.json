@@ -1,0 +1,273 @@
+{
+ "id": 210253,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0210253.html",
+  "date": "2026-10-03T10:00:00",
+  "chain_ja": "松屋",
+  "item_ja": "黒麻婆豆腐定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-black-mapo-tofu-teishoku",
+ "item_en": "Black Mapo Tofu Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Black Mapo Tofu Teishoku\" Review: 627g, the Store-Limited Hit Goes Nationwide",
+ "description_en": "Matsuya's Black Mapo Tofu Teishoku, a dark, rich, numbing mapo tofu made with mala sauce, went nationwide after a store-limited run. With large rice it weighed 627g; 890 yen.",
+ "verdict_en": "Yes. Deep richness, numbing heat, and plenty of ground meat. It keeps the rice going; get the large.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-002.jpeg",
+ "glossary": [
+  "teishoku",
+  "mala"
+ ],
+ "price": {
+  "yen": 890,
+  "kind": "list",
+  "note_en": "set meal; 840 yen with the app's 50 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Black mapo tofu",
+    "net_g": 330,
+    "container_g": 8
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 297,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 627,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 909
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  },
+  {
+   "value": 690,
+   "unit": "yen",
+   "ja": "690円"
+  },
+  {
+   "value": 790,
+   "unit": "yen",
+   "ja": "790円"
+  },
+  {
+   "value": 840,
+   "unit": "yen",
+   "ja": "840円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-002.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 1 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Black Mapo Tofu Teishoku,\" an authentic Chinese set meal made with mala sauce, released on September 29, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a mapo tofu with a distinctive black color, a deep richness, and an addictive, stimulating heat."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Black Mapo Tofu Teishoku: 890 yen",
+    "Black Mapo Tofu (with rice): 790 yen",
+    "Black Mapo Tofu (a la carte): 690 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Black Mapo Tofu Teishoku\" with fresh salad. With the official app's coupon, I got 50 yen off and paid 840 yen."
+  },
+  {
+   "type": "p",
+   "text": "I think 790 yen for the \"Black Mapo Tofu\" without salad is a good deal."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-004.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 2 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is: rice, black mapo tofu, and fresh salad."
+  },
+  {
+   "type": "p",
+   "text": "I was moved when I had it during its store-limited run in July 2026, and it absolutely needs a large rice, so I went large again. Up to extra-large is the same price."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-009.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 3 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It comes with a packet of GABAN sansho pepper."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-018.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 4 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off, sprinkled with sansho."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-019.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 5 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "You can see lots of chili oil floating on the black mapo tofu, which looks full of ground meat. I can't resist!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-021.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 6 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Trying the tofu first, it is Matsuya's delicious, silky tofu. The mapo has richness and heat, which go well with the tofu."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-022.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 7 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The mapo sauce is authentic, with douchi (fermented black beans). On top of the savoriness of tianmianjiang (sweet bean sauce), the tingling heat and fragrant aroma of mala sauce are irresistible."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-024.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 8 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is plenty of ground meat too, so it is practically a meat dish. Such a strong flavor. This alone keeps the rice going. Oh, I am glad I went large!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-026.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 9 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With sansho and solid heat, it is Matsuya's authentic Chinese at its best. Not just numbing heat; you also taste real depth."
+  },
+  {
+   "type": "p",
+   "text": "When I had it as a store-limited item, I thought \"this will definitely go nationwide,\" so I am really glad I could have it again."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-027.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 10 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Black Mapo Tofu\" without salad is 790 yen. With the coupon, the set meal with salad is 840 yen, so for a 50 yen difference, I think it is a good deal."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-006.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 11 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The black mapo tofu weighed 330g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-kuro-mabo-005.jpeg",
+   "alt_en": "Black Mapo Tofu Teishoku: photo 12 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 297g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total is 627g... but maybe I should have gone extra-large!?"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     909,
+     "kcal"
+    ],
+    [
+     "Protein",
+     30,
+     "g"
+    ],
+    [
+     "Fat",
+     35.2,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     111.1,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     7.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

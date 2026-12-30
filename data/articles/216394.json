@@ -1,0 +1,203 @@
+{
+ "id": 216394,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0216394.html",
+  "date": "2026-11-29T09:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "五目春巻"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-gomoku-harumaki",
+ "item_en": "Gomoku Harumaki (Spring Roll)",
+ "size_en": "",
+ "title_en": "7-Eleven \"Gomoku Harumaki\" Review: 55g Each, Still Crispy When Cold and Tasty Straight Up",
+ "description_en": "7-Eleven Japan's hot-snack Gomoku Harumaki spring roll stays crispy even when cold and is flavorful without sauce. One weighed 55g; 112 yen before tax.",
+ "verdict_en": "Yes. It stays crispy even after cooling, and it is seasoned well enough to eat without soy sauce or mustard.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-004.jpg",
+ "glossary": [
+  "konbini",
+  "hot-snack"
+ ],
+ "price": {
+  "yen": 112,
+  "kind": "list",
+  "note_en": "before tax"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Spring roll",
+    "net_g": 55,
+    "container_g": 2,
+    "container_label_en": "bag"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 145
+ },
+ "extra_numbers": [
+  {
+   "value": 56,
+   "unit": "yen",
+   "ja": "56円"
+  },
+  {
+   "value": 120,
+   "unit": "yen",
+   "ja": "120円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-004.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had 7-Eleven's \"Gomoku Harumaki,\" a spring roll from its hot-snack counter. It was half price in a Black Friday daily sale, so I bought two."
+  },
+  {
+   "type": "p",
+   "text": "In short, the Gomoku Harumaki was crispy even after cooling, well seasoned, and delicious."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Gomoku Harumaki?"
+  },
+  {
+   "type": "p",
+   "text": "It is an authentic gomoku (mixed-ingredient) spring roll that makes the most of a crisp wrapper and the texture of the filling."
+  },
+  {
+   "type": "p",
+   "text": "The wrapper is doubled: the inner layer absorbs moisture from the filling and leaves a gap between it and the outer layer, which keeps it crispy. The filling is full of vegetable savoriness and richness."
+  },
+  {
+   "type": "p",
+   "text": "It is sold nationwide and costs 112 yen (before tax)."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-001.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-013.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The receipt. At half price, it was 56 yen each (before tax), and two came to 120 yen in total, the price of one normally. Half price is powerful!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-006.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "On a plate. A small spring roll."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-011.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cut in half. It is packed with bamboo shoots, pork, and more. True to \"gomoku,\" you get a variety of textures and flavors."
+  },
+  {
+   "type": "p",
+   "text": "It had cooled down after I bought it, but it was still crispy and very delicious."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-012.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is strongly seasoned, so it is delicious as is, without soy sauce or mustard."
+  },
+  {
+   "type": "p",
+   "text": "Thanks to this sale, I discovered the Gomoku Harumaki."
+  },
+  {
+   "type": "p",
+   "text": "Now, the weight."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-003.jpg",
+   "alt_en": "Gomoku Harumaki (Spring Roll): photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Gomoku Harumaki weighed 55g (bag 2g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     145,
+     "kcal"
+    ],
+    [
+     "Protein",
+     3.2,
+     "g"
+    ],
+    [
+     "Fat",
+     8.7,
+     "g"
+    ],
+    [
+     "Sugars",
+     12.9,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     0.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.7,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": 208495,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0208495.html",
+  "date": "2026-08-30T13:00:00",
+  "chain_ja": "松のや",
+  "item_ja": "油淋鶏定食"
+ },
+ "chain": "matsunoya",
+ "slug": "matsunoya-yurinchi-teishoku",
+ "item_en": "Yurinchi Teishoku",
+ "size_en": "5 pieces",
+ "title_en": "Matsunoya \"Yurinchi Teishoku\" Review: The Garlic and Lemon Aromatic Sauce Is Too Good!",
+ "description_en": "Matsunoya's Yurinchi Teishoku serves juicy fried chicken thigh with plenty of its addictive aromatic sauce and a lemon. 990 yen for 5 pieces.",
+ "verdict_en": "Yes. The pieces are a bit small, but juicy, and the sauce balances garlic punch and fresh lemon. I may like it better than Karayama's sauce.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-yurinchin-005.jpeg",
+ "glossary": [
+  "teishoku",
+  "yurinchi"
+ ],
+ "price": {
+  "yen": 990,
+  "kind": "list",
+  "note_en": "5 pieces"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 1034
+ },
+ "extra_numbers": [
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  },
+  {
+   "value": 150,
+   "unit": "yen",
+   "ja": "150円"
+  },
+  {
+   "value": 1090,
+   "unit": "yen",
+   "ja": "1,090円"
+  },
+  {
+   "value": 1260,
+   "unit": "yen",
+   "ja": "1,260円"
+  },
+  {
+   "value": 1450,
+   "unit": "yen",
+   "ja": "1,450円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-yurinchin-005.jpeg",
+   "alt_en": "Yurinchi Teishoku: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsunoya's \"Yurinchi Teishoku,\" a set meal with an addictive aromatic sauce, released on August 26, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is yurinchi: chicken thigh that releases juicy flavor the more you chew, with plenty of a special, addictive aromatic sauce poured over."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Yurinchi Teishoku (5 pieces): 990 yen",
+    "Yurinchi Teishoku (8 pieces): 1,260 yen",
+    "Pork Loin Cutlet & Yurinchi Teishoku (3 pieces): 1,090 yen",
+    "Extra-Thick Rib Loin Cutlet & Yurinchi Teishoku (3 pieces): 1,450 yen",
+    "Yurinchi sauce (a la carte): 150 yen",
+    "Lemon (a la carte): 50 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I tried the \"Yurinchi Teishoku (5 pieces).\""
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-yurinchin-001-1.jpeg",
+   "alt_en": "Yurinchi Teishoku: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-yurinchin-003.jpeg",
+   "alt_en": "Yurinchi Teishoku: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried chicken has plenty of the special aromatic sauce on it. A lemon is included too, so I squeezed it all over."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-yurinchin-004.jpeg",
+   "alt_en": "Yurinchi Teishoku: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It probably varies, but the pieces themselves are a little small."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-yurinchin-007.jpeg",
+   "alt_en": "Yurinchi Teishoku: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Small, yes, but I personally like pieces with some skin on them. When you bite, juicy flavor fills your mouth."
+  },
+  {
+   "type": "p",
+   "text": "Coating it is the special addictive aromatic sauce, with an exquisite balance of garlic punch and fresh lemon tartness. This sauce is delicious too!"
+  },
+  {
+   "type": "p",
+   "text": "In the end, it was a very delicious yurinchi. I like Karayama's yurinchi too, but when it comes to the aromatic sauce, I may prefer Matsunoya's."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     1034,
+     "kcal"
+    ],
+    [
+     "Protein",
+     38.7,
+     "g"
+    ],
+    [
+     "Fat",
+     41.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     130.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     6.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

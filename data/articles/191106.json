@@ -1,0 +1,316 @@
+{
+ "id": 191106,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0191106.html",
+  "date": "2026-02-18T11:30:00",
+  "chain_ja": "すき家",
+  "item_ja": "サワークリームオニオン・ローストビーフ丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-sour-cream-onion-roast-beef-don",
+ "item_en": "Sour Cream Onion Roast Beef Don",
+ "size_en": "Regular",
+ "title_en": "Sukiya \"Sour Cream Onion Roast Beef Don\" Review: 364g, Regular Size for 980 Yen. Is It Filling?",
+ "description_en": "Sukiya's returning roast beef bowl, now topped with a sour cream sauce and sliced onion. The regular size weighed 364g as assembled, with 62g of roast beef; 980 yen.",
+ "verdict_en": "Yes. The refreshing sour cream onion goes perfectly with the roast beef, and the regular size is satisfying.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-005.jpeg",
+ "glossary": [
+  "gyudon"
+ ],
+ "price": {
+  "yen": 980,
+  "kind": "list",
+  "note_en": "regular size"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Assembled bowl",
+    "net_g": 364,
+    "container_g": 8
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 667
+ },
+ "extra_numbers": [
+  {
+   "value": 60,
+   "unit": "g",
+   "ja": "60g"
+  },
+  {
+   "value": 61,
+   "unit": "g",
+   "ja": "61g"
+  },
+  {
+   "value": 62,
+   "unit": "g",
+   "ja": "62g"
+  },
+  {
+   "value": 890,
+   "unit": "yen",
+   "ja": "890円"
+  },
+  {
+   "value": 940,
+   "unit": "yen",
+   "ja": "940円"
+  },
+  {
+   "value": 1030,
+   "unit": "yen",
+   "ja": "1,030円"
+  },
+  {
+   "value": 1490,
+   "unit": "yen",
+   "ja": "1,490円"
+  },
+  {
+   "value": 1580,
+   "unit": "yen",
+   "ja": "1,580円"
+  },
+  {
+   "value": 2040,
+   "unit": "yen",
+   "ja": "2,040円"
+  },
+  {
+   "value": 2130,
+   "unit": "yen",
+   "ja": "2,130円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-005.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 1 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Sour Cream Onion Roast Beef Don,\" a bowl that tops Sukiya's popular \"Roast Beef Don,\" released by Sukiya on February 17, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Sour Cream Onion Roast Beef Don?"
+  },
+  {
+   "type": "p",
+   "text": "Sukiya's \"Roast Beef Don,\" sold from November to December 2025 to great acclaim, is back for a limited time."
+  },
+  {
+   "type": "p",
+   "text": "The \"Sour Cream Onion Roast Beef Don\" is the \"Roast Beef Don\" topped with a sour cream sauce and sliced onion."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-006.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 2 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Roast Beef Don: regular 890 yen, large rice 940 yen, tokumori 1,490 yen, mega 2,040 yen",
+    "Sour Cream Onion Roast Beef Don: regular 980 yen, large rice 1,030 yen, tokumori 1,580 yen, mega 2,130 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-004.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 3 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. This time I took it out."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-009.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 4 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two layers, one for the rice and one for the toppings. The rice is regular size. Sauce has already been poured over the rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-007.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 5 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"sour cream onion\" and the egg come in separate containers."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-010.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 6 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The roast beef also comes with soy sauce dressing and horseradish."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-013.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 7 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The roast beef is piled high! It seems fattier than last time. Personally, I like it better this way."
+  },
+  {
+   "type": "p",
+   "text": "I weighed it too, so that comes at the end!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-035.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 8 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is assembled: roast beef on the rice, soy sauce dressing poured over, an egg dropped on, and the sour cream onion and horseradish added."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-040.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 9 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Gorgeous! The carpet of nothing but roast beef was nice too, but adding the sour cream onion gives it a festive look, like fallen snow."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-042.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 10 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Looking good, looking good!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-046.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 11 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I started with the roast beef. It is fattier this time, so it tastes a bit different from last time, like sweetness added to the meatiness. The soy sauce dressing with chopped garlic and black pepper makes each bite of rice bigger."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-049.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 12 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "New this time is the \"sour cream onion\" topping: a sauce made with sour cream, onion, and black pepper, plus crisp onion. Its refreshing flavor goes perfectly with the roast beef."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-050.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 13 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Then, while it is all tasting fresh, the runny egg yolk adds richness. Irresistible!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-052.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 14 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Sour Cream Onion Roast Beef Don\" was truly addictive. There is a good amount of roast beef, and even a regular-size bowl of rice is very satisfying."
+  },
+  {
+   "type": "p",
+   "text": "Now, the weight report."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-015.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 15 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The roast beef weighed 62g. Last time it was 61g, so it seems to be about 60g."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-roastbeef-onion-016.jpeg",
+   "alt_en": "Sour Cream Onion Roast Beef Don: photo 16 of 16 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Fully assembled, the \"Sour Cream Onion Roast Beef Don\" weighed 364g (container 8g). Not as heavy as I expected, but it fills you up, probably because you are eating plenty of meat and rice."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "The sour cream onion upgrade was a very good one."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     667,
+     "kcal"
+    ],
+    [
+     "Protein",
+     26.1,
+     "g"
+    ],
+    [
+     "Fat",
+     17.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     101,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

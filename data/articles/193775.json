@@ -1,0 +1,180 @@
+{
+ "id": 193775,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/conbini-meshi/0193775.html",
+  "date": "2026-04-02T11:30:00",
+  "chain_ja": "ファミマ",
+  "item_ja": "テリヤキチキンとたまごのサンド"
+ },
+ "chain": "familymart",
+ "slug": "familymart-teriyaki-chicken-and-egg-sandwich-45-percent-more",
+ "item_en": "Teriyaki Chicken and Egg Sandwich",
+ "size_en": "",
+ "title_en": "FamilyMart \"Teriyaki Chicken and Egg Sandwich\" Review: 186g, 3 Pieces with 45% More! A Stunning 10cm Thick!",
+ "description_en": "In FamilyMart's \"Somehow 45% More\" campaign, its long-selling sandwich of sweet-savory teriyaki chicken and rich egg salad goes from two pieces to three, about 10cm thick. It weighed 186g; 348 yen.",
+ "verdict_en": "Yes. The classic teriyaki chicken and egg salad combination is excellent, and the extra piece makes it very satisfying.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-004.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 348,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Sandwich",
+    "net_g": 186,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 538
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-004.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate FamilyMart's \"Teriyaki Chicken and Egg Sandwich,\" 45% larger as part of the \"Somehow 45% More Campaign,\" released on March 31, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a sandwich combining sweet-savory teriyaki chicken with a rich egg salad."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-003.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Tokai, Hokuriku, Kansai, Chugoku-Shikoku, Kyushu, and Okinawa, and costs 348 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-002.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. With 45% more, it goes from two sandwiches to three."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-007.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With three sandwiches lined up, it is thick, and I could not help measuring it: about 10cm."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-010.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "At about 3.3cm each, the sandwiches are thick!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-013.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Packed with filling too."
+  },
+  {
+   "type": "p",
+   "text": "As you would expect from a popular sandwich that has been a staple for years, the combination of sweet-savory teriyaki chicken and rich egg salad is excellent. And this time, with 45% more, the volume is satisfying too!"
+  },
+  {
+   "type": "p",
+   "text": "How much does it weigh?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-006.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Teriyaki Chicken and Egg Sandwich weighed 186g (container 4g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-teriyaki-tamago-45-005.jpeg",
+   "alt_en": "Teriyaki Chicken and Egg Sandwich: photo 8 of 8 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     538,
+     "kcal"
+    ],
+    [
+     "Protein",
+     17.6,
+     "g"
+    ],
+    [
+     "Fat",
+     35.3,
+     "g"
+    ],
+    [
+     "Sugars",
+     36.6,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.4,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.9,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

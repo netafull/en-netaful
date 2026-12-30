@@ -1,0 +1,288 @@
+{
+ "id": 189004,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0189004.html",
+  "date": "2026-01-21T11:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "富山名物 ブラックラーメン"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-toyama-black-ramen",
+ "item_en": "Toyama Meibutsu Black Ramen",
+ "size_en": "",
+ "title_en": "7-Eleven \"Toyama Black Ramen\" Review: 487g, Strong Soy Sauce and Plenty of Meat That Make You Want White Rice",
+ "description_en": "7-Eleven Japan's chilled Toyama Black ramen, the Toyama Prefecture local ramen known for its black soup, with lots of chashu, thick menma, and black pepper. It weighed 487g; 626 yen.",
+ "verdict_en": "Yes. A deep, strong soy sauce soup that is still drinkable, lots of tender chashu, and extra black pepper; rice is a must.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-003.jpeg",
+ "glossary": [
+  "konbini",
+  "chashu"
+ ],
+ "price": {
+  "yen": 626,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Ramen",
+    "net_g": 487,
+    "container_g": 13,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 429
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-003.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 1 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Toyama Meibutsu Black Ramen\" (Toyama's famous black ramen), a Toyama Black ramen released by 7-Eleven on January 13, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a ramen featuring the black soup known from Toyama Prefecture's local ramen."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-005.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 2 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Saitama, Chiba, Tokyo, Kanagawa, Tokai, Kinki, Yamaguchi, and Kyushu, and costs 626 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-001.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 3 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. It is from the \"oyogase-men\" series, where you add the noodles afterward."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-009.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 4 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Microwave it for 5 minutes 30 seconds at 500W. This is after heating."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-011.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 5 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With the outer film removed."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-014.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 6 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Open the lid, and the noodles and toppings appear on an inner tray. You slide them into the soup below."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-015.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 7 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Sliding the noodles into the soup, letting them \"swim\" off the inner tray the way a shop finishes noodles, is a style 7-Eleven has come to call \"oyogase-men\" (swimming noodles)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-018.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 8 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Now, here is the Toyama Black \"Toyama Meibutsu Black Ramen\"!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-020.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 9 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I thought there looked like a lot of chashu, and there really is. I think there is enough chashu that you could call it chashu-men."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-021.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 10 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Two big slices of chashu (one hidden underneath)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-023.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 11 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of chashu scraps too."
+  },
+  {
+   "type": "p",
+   "text": "Somehow this chashu reminds me of the recently popular \"chan-kei\" (chan-style) ramen."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-027.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 12 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The soup is pitch-black, typical of Toyama Black. Drinking it, it is a deep flavor with strong soy sauce."
+  },
+  {
+   "type": "p",
+   "text": "Some Toyama Black I ate in Toyama had soup too salty to drink, but this soup is drinkable. Of course, it is stronger than ordinary ramen."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-029.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 13 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Noodles coated in the strong soup, delicious. This flavor makes you want rice. In Toyama, there were shops where you bring your own rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-025.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 14 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tender chashu is delicious too. With the strong soy sauce soup clinging to it, it again makes you want rice. In other words, rice is a must with Toyama Black!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-026.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 15 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is thick menma too. Crunchy. The big-cut leeks are a good accent too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-030.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 16 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Black pepper is already in, but you can add more from a small packet."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-031.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 17 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Extra kick; a spicy Toyama Black is tasty too!"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of meat, a strong soy sauce flavor; simple, but a tasty soy sauce ramen that makes you want rice."
+  },
+  {
+   "type": "p",
+   "text": "I weighed it too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-016.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 18 of 19 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Toyama Meibutsu Black Ramen\" weighed 487g (container 13g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Ingredients and nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/711-toyama-black-010.jpeg",
+   "alt_en": "Toyama Meibutsu Black Ramen: photo 19 of 19 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     429,
+     "kcal"
+    ],
+    [
+     "Protein",
+     23.8,
+     "g"
+    ],
+    [
+     "Fat",
+     7.9,
+     "g"
+    ],
+    [
+     "Sugars",
+     63.6,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     4.2,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     7.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

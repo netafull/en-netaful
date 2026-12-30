@@ -1,0 +1,138 @@
+{
+ "id": 206684,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0206684.html",
+  "date": "2026-07-16T08:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "豆乳ぷりん"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-soy-milk-pudding",
+ "item_en": "Soy Milk Pudding",
+ "size_en": "",
+ "title_en": "Matsuya \"Soy Milk Pudding\" Review: This Satisfying for 150 Yen, a Japanese Sweet with Kuromitsu and Kinako",
+ "description_en": "Matsuya's Soy Milk Pudding is a smooth Japanese-style dessert served with kuromitsu (brown sugar syrup) and kinako (roasted soybean flour). 180 yen, or 150 yen when ordered through the app.",
+ "verdict_en": "Yes. Mellow and lighter than expected, and with kinako and kuromitsu it is a true Japanese sweet. Worth adding after a meal.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-008.jpeg",
+ "glossary": [
+  "kinako"
+ ],
+ "price": {
+  "yen": 180,
+  "kind": "list",
+  "note_en": "150 yen when ordered through the official app"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 30,
+   "unit": "yen",
+   "ja": "30円"
+  },
+  {
+   "value": 150,
+   "unit": "yen",
+   "ja": "150円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-008.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Soy Milk Pudding,\" an authentic Japanese-style sweet released on July 14, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is an authentic Japanese sweet, perfect as an after-meal dessert or for a little cafe time."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-004.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Soy Milk Pudding: 180 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took it out. Ordering from the official Matsuya app is 30 yen cheaper than the regular price, so it was 150 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-006.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The lid says \"a privilege for five minutes after your meal.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-001-1.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It comes with \"kuromitsu\" and \"kinako.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-009.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opening the lid reveals a white, smooth soy milk pudding."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-014.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Pour on the kuromitsu and kinako. In the packet, I thought the kinako looked like too much, but when I sprinkled it on, it was surprisingly just right."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-pudding-019.jpeg",
+   "alt_en": "Soy Milk Pudding: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The pudding has a mellow texture. It was described as rich, but maybe because it is soy milk, I thought it tasted lighter than I expected."
+  },
+  {
+   "type": "p",
+   "text": "With kinako and kuromitsu, it is a true Japanese sweet. As something to eat quickly after a meal, it is cheap and worth it, I think."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  }
+ ]
+}

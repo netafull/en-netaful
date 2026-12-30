@@ -1,0 +1,186 @@
+{
+ "id": 193235,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0193235.html",
+  "date": "2026-03-21T10:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "ななチキ"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-nanachiki-fried-food-super-sale",
+ "item_en": "Nanachiki",
+ "size_en": "",
+ "title_en": "7-Eleven \"Nanachiki\" Review: Way Too Cheap at 140 Yen! 44% Off in the Fried Food Super Sale",
+ "description_en": "7-Eleven Japan's Nanachiki, a thick, juicy fried chicken, normally costs 250 yen, but in the weekend \"Fried Food Daily Super Sale\" it was 130 yen before tax. Two for 280 yen.",
+ "verdict_en": "Yes. A light, crisp coating and juicy chicken that oozes when you cut it; eating two at this price is very satisfying.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/03/711-nanachiki-100off-006.jpeg",
+ "glossary": [
+  "konbini",
+  "hot-snack"
+ ],
+ "price": {
+  "yen": 250,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 173
+ },
+ "extra_numbers": [
+  {
+   "value": 102,
+   "unit": "yen",
+   "ja": "102円"
+  },
+  {
+   "value": 130,
+   "unit": "yen",
+   "ja": "130円"
+  },
+  {
+   "value": 140,
+   "unit": "yen",
+   "ja": "140円"
+  },
+  {
+   "value": 280,
+   "unit": "yen",
+   "ja": "280円"
+  },
+  {
+   "value": 500,
+   "unit": "yen",
+   "ja": "500円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/711-nanachiki-100off-006.jpeg",
+   "alt_en": "Nanachiki: photo 1 of 4 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Nanachiki.\" 7-Eleven is holding a \"Fried Food Daily Super Sale\" on weekends, and I got the \"Nanachiki\" for 140 yen!"
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a fried chicken carefully made to be thick, lock in the juices, and let you enjoy juicy, delicious meat."
+  },
+  {
+   "type": "p",
+   "text": "It is sold nationwide and costs 250 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "p",
+   "text": "7-Eleven is holding a \"Fried Food Daily Super Sale,\" offering popular fried foods at bargain prices. The first week is March 20 to March 22, and the second week is March 27 to March 29, on Friday, Saturday, and Sunday."
+  },
+  {
+   "type": "p",
+   "text": "The first week runs for the 3 days from March 20, 2026, to the 22nd, and"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Nanachiki (March 20)",
+    "Zakuchiki (Miwaku no Umakara) (March 21)",
+    "Age-Dori (March 22)"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "are each 130 yen before tax on their day, 102 yen off the regular price."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/711-nanachiki-100off-002.jpeg",
+   "alt_en": "Nanachiki: photo 2 of 4 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "So first I ate the \"Nanachiki\" on day one. Two of them!"
+  },
+  {
+   "type": "p",
+   "text": "Normally two cost 500 yen, but during the campaign you can eat them for 280 yen. A whopping 44% off. It feels almost like getting one free. Too good a deal!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/711-nanachiki-100off-012.jpeg",
+   "alt_en": "Nanachiki: photo 3 of 4 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opened. Two, boldly!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/711-nanachiki-100off-018.jpeg",
+   "alt_en": "Nanachiki: photo 4 of 4 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Inside the light, crisp coating is juicy chicken. When you cut it, the juices seem to gush out."
+  },
+  {
+   "type": "p",
+   "text": "Nanachiki really is delicious. And eating two is very satisfying. How about trying 7-Eleven's chicken over the three-day weekend?"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     173,
+     "kcal"
+    ],
+    [
+     "Protein",
+     13.9,
+     "g"
+    ],
+    [
+     "Fat",
+     9.1,
+     "g"
+    ],
+    [
+     "Sugars",
+     8.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     0.2,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     1.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

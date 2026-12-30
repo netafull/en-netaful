@@ -1,0 +1,248 @@
+{
+ "id": 205297,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0205297.html",
+  "date": "2026-06-12T12:05:00",
+  "chain_ja": "松のや",
+  "item_ja": "ロースかつ＆大判唐揚げ定食"
+ },
+ "chain": "matsunoya",
+ "slug": "matsunoya-pork-loin-cutlet-and-large-karaage-teishoku",
+ "item_en": "Pork Loin Cutlet & Large Karaage Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsunoya \"Pork Loin Cutlet & Large Karaage Teishoku\" Review: 622g for 740 Yen! A Double-Fried Feast",
+ "description_en": "Matsunoya's combo set meal pairs a pork loin cutlet with a limited-time large karaage, a whole piece of chicken fried and cut in half, with mayonnaise. With large rice and cabbage it weighed 622g; 990 yen, or 740 yen with a coupon.",
+ "verdict_en": "Yes. The large karaage is crisp, juicy, and well seasoned with ginger and garlic, and the cutlet is great with salt. A filling bargain with the coupon.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-001.jpeg",
+ "glossary": [
+  "teishoku",
+  "tonkatsu",
+  "karaage"
+ ],
+ "price": {
+  "yen": 990,
+  "kind": "list",
+  "note_en": "740 yen with a 25% off coupon from Matsunoya's X account"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Large karaage",
+    "net_g": 108,
+    "container_g": 11
+   },
+   {
+    "label_en": "Pork loin cutlet",
+    "net_g": 130,
+    "container_g": 11
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 308,
+    "container_g": 8
+   },
+   {
+    "label_en": "Shredded cabbage",
+    "net_g": 76,
+    "container_g": 4
+   }
+  ],
+  "total": {
+   "g": 622,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 740,
+   "unit": "yen",
+   "ja": "740円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-001.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 1 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsunoya's \"Pork Loin Cutlet & Large Karaage Teishoku,\" a combo set meal whose karaage has become a large karaage for a limited time."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a combo set meal of pork loin cutlet and large karaage. For a limited time, the karaage has been changed to a large karaage."
+  },
+  {
+   "type": "p",
+   "text": "It costs 990 yen, but using a coupon Matsunoya distributes on X, I had it for 740 yen, 25% off. I used the coupon for takeout."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-001.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 2 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. There was a two-tier container for rice and dishes, plus one more for the main dishes. The mayonnaise and shredded cabbage come in separate containers too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-021.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 3 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off, and what a volume... the karaage alone or the cutlet alone would each be enough as a main dish. Large rice was the same price, so I went large, but I sensed even that would not be enough."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-003.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 4 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large karaage comes with mayonnaise. Actually, this may be the first time mayonnaise came with Matsunoya's fried food?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-009.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 5 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I wondered what a large karaage was, and it is a whole piece of chicken fried as is and cut in the middle. Too large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-011.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 6 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One pork loin cutlet too. I took it out freshly fried and crisp."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-016.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 7 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Looking again, this set meal loaded with fried food and more fried food for 740 yen is a glitch!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-023.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 8 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "First, eating the large karaage as is: a crisp coating and juicy chicken. Ginger and garlic come through strongly, and it is super delicious without anything on it."
+  },
+  {
+   "type": "p",
+   "text": "If I compare it to something, it is 7-Eleven's \"Agedori.\" I love karaage that is crisp and delicious as is. That is why I prefer the large karaage to regular karaage!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-027.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 9 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "But let's add some mayonnaise."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-029.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 10 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With the tartness and richness of mayonnaise, the large karaage tastes different again. For one piece (two cuts), it may be fine as is, but beyond that, the mayo seems useful for changing the taste."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-030.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 11 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The freshly fried pork loin cutlet is delicious with salt too!"
+  },
+  {
+   "type": "p",
+   "text": "The double fried food was so good that I polished off the large rice. But when I finished, it was quite a lot."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-007.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 12 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large karaage weighed 108g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-012.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 13 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The pork loin cutlet weighed 130g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-013.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 14 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 308g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsunoya-ooban-karaage-014.jpeg",
+   "alt_en": "Pork Loin Cutlet & Large Karaage Teishoku: photo 15 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The shredded cabbage weighed 76g (container 4g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 622g. With the pork loin cutlet and large karaage as double stars, it is quite filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Double fried food, and 740 yen with the coupon: this fills both heart and body!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

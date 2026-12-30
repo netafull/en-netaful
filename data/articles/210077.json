@@ -1,0 +1,233 @@
+{
+ "id": 210077,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0210077.html",
+  "date": "2026-09-30T09:00:00",
+  "chain_ja": "すき家",
+  "item_ja": "ビーフカレー"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-beef-curry",
+ "item_en": "Beef Curry",
+ "size_en": "Regular",
+ "title_en": "Sukiya \"Beef Curry\" Review: 430g of Spicy European-Style Curry, but Are There Big Chunks of Beef?",
+ "description_en": "Sukiya's Beef Curry is an authentic European-style curry with tender beef, caramelized onion, tomato, and spices. The regular size weighed 430g; 850 yen.",
+ "verdict_en": "Yes, a delicious, properly spicy European-style curry with real beef flavor. I just wish there were a little more beef for 850 yen.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-003.jpeg",
+ "glossary": [
+  "european-curry"
+ ],
+ "price": {
+  "yen": 850,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Curry and rice",
+    "net_g": 430,
+    "container_g": 9,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 703
+ },
+ "extra_numbers": [
+  {
+   "value": 900,
+   "unit": "yen",
+   "ja": "900円"
+  },
+  {
+   "value": 1130,
+   "unit": "yen",
+   "ja": "1,130円"
+  },
+  {
+   "value": 1180,
+   "unit": "yen",
+   "ja": "1,180円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-003.jpeg",
+   "alt_en": "Beef Curry: photo 1 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Beef Curry,\" a new European-style curry released on September 29, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is an authentic European-style curry with tender beef and appetizing spices such as turmeric, coriander, and cumin."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Beef Curry: regular 850 yen, large rice 900 yen",
+    "Gyu Aigake Beef Curry (with gyudon beef): regular 1,130 yen, large rice 1,180 yen",
+    "Sausage Beef Curry: regular 1,130 yen, large rice 1,180 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had the Beef Curry as takeout."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-001.jpeg",
+   "alt_en": "Beef Curry: photo 2 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The container separates rice and curry. A packet of \"hot sauce\" sits on the lid."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-004.jpeg",
+   "alt_en": "Beef Curry: photo 3 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-008.jpeg",
+   "alt_en": "Beef Curry: photo 4 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Pour the curry over the rice, and the Beef Curry is complete. How much does it weigh? I weighed it; the result is at the end."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-012.jpeg",
+   "alt_en": "Beef Curry: photo 5 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Its selling point is chunks of slow-simmered tender beef; they were spoon-sized, about 2 to 3 pieces."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-013.jpeg",
+   "alt_en": "Beef Curry: photo 6 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "They are tender and fall apart in your mouth. Deliciously simmered."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-014.jpeg",
+   "alt_en": "Beef Curry: photo 7 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "As for the European-style curry itself, it apparently layers garlic, ginger, tomato, and more on a base of slowly sautéed sweet onion, and you taste the tartness of tomato on top of the savoriness of beef. Butter richness and the sweetness of apple juice and fruit chutney are added too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-015.jpeg",
+   "alt_en": "Beef Curry: photo 8 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Spices such as turmeric, coriander, cumin, and black pepper are used, so it is surprisingly spicy."
+  },
+  {
+   "type": "p",
+   "text": "Sukiya's recent curries have been sweet, but this Beef Curry is properly spicy and delicious. It goes perfectly with rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-019.jpeg",
+   "alt_en": "Beef Curry: photo 9 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It was spicy enough without the \"hot sauce,\" but I added it anyway. It added tartness and heat and made the curry even spicier."
+  },
+  {
+   "type": "p",
+   "text": "I thought it was a very delicious European-style curry. Of Sukiya's curries, this Beef Curry has more meat flavor, and I personally liked it best."
+  },
+  {
+   "type": "p",
+   "text": "On the other hand, some of the beef may already have melted into the roux, but considering the 850 yen price, I would be happier with a little more."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/sukiya-beef-curry-010.jpeg",
+   "alt_en": "Beef Curry: photo 10 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Beef Curry weighed 430g (container 9g). A size that fills you up just right."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     703,
+     "kcal"
+    ],
+    [
+     "Protein",
+     16,
+     "g"
+    ],
+    [
+     "Fat",
+     20.1,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     113.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": 188958,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0188958.html",
+  "date": "2026-01-20T11:30:00",
+  "chain_ja": "すき家",
+  "item_ja": "いくらまぐろたたき丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-ikura-maguro-tataki-don",
+ "item_en": "Ikura Maguro Tataki Don",
+ "size_en": "Half ikura, regular",
+ "title_en": "Sukiya \"Ikura Maguro Tataki Don\" Review: 363g, a No-Compromise Luxury Bowl of Salmon Roe and Tuna",
+ "description_en": "Sukiya's \"Maguro Tataki Don\" (minced tuna bowl) topped with natural salmon roe. The half-ikura regular size weighed 363g as takeout (topping 120g, rice 243g); 1,390 yen.",
+ "verdict_en": "Yes. Melting minced tuna and popping, rich natural ikura in generous amounts; a satisfying luxury at a fair price.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-006.jpeg",
+ "glossary": [
+  "gyudon"
+ ],
+ "price": {
+  "yen": 1390,
+  "kind": "list",
+  "note_en": "Ikura Half Maguro Tataki Don, regular"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Minced tuna, salmon roe, and green onion",
+    "net_g": 120,
+    "container_g": 17,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Rice",
+    "net_g": 243,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 363,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 664
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 600,
+   "unit": "yen",
+   "ja": "600円"
+  },
+  {
+   "value": 680,
+   "unit": "yen",
+   "ja": "680円"
+  },
+  {
+   "value": 700,
+   "unit": "yen",
+   "ja": "700円"
+  },
+  {
+   "value": 1440,
+   "unit": "yen",
+   "ja": "1,440円"
+  },
+  {
+   "value": 1580,
+   "unit": "yen",
+   "ja": "1,580円"
+  },
+  {
+   "value": 1630,
+   "unit": "yen",
+   "ja": "1,630円"
+  },
+  {
+   "value": 2080,
+   "unit": "yen",
+   "ja": "2,080円"
+  },
+  {
+   "value": 2130,
+   "unit": "yen",
+   "ja": "2,130円"
+  },
+  {
+   "value": 2590,
+   "unit": "yen",
+   "ja": "2,590円"
+  },
+  {
+   "value": 3090,
+   "unit": "yen",
+   "ja": "3,090円"
+  },
+  {
+   "value": 3490,
+   "unit": "yen",
+   "ja": "3,490円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-006.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Ikura Maguro Tataki Don,\" a bowl that lavishly tops the \"Maguro Tataki Don\" with natural salmon roe (ikura), released by Sukiya on January 20, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Ikura Maguro Tataki Don?"
+  },
+  {
+   "type": "p",
+   "text": "It is Sukiya's popular \"Maguro Tataki Don\" lavishly topped with natural ikura, so you can enjoy the rich flavor of ikura and the mellow minced tuna at once."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-004.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ikura Maguro Tataki Don: regular 2,080 yen, large rice 2,130 yen, tokumori 3,090 yen",
+    "Ikura Half Maguro Tataki Don: regular 1,390 yen, large rice 1,440 yen",
+    "Ikura Don: regular 1,580 yen, large rice 1,630 yen, tokumori 2,590 yen",
+    "Mega Ikura Don: 3,490 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had the 1,390 yen \"Ikura Half Maguro Tataki Don (regular).\""
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-002.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The container has two layers, rice and toppings."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-007.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Open the lid, and the minced tuna and ikura appear."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-009.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This time I chose half-size ikura, but it is still plenty. Twice this much ikura would be too much for me."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-010.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It comes with packets of dashi soy sauce and wasabi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-015.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Remove the inner tray of toppings, and there is rice with Sukiya's special sauce. It is regular size, but Sukiya's regular is quite generous."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-021.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I put the minced tuna and ikura on the rice, poured on dashi soy sauce, and squeezed out the wasabi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-023.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of both minced tuna and ikura!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-027.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The ikura is sparkling and looks delicious!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-028.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite... melting minced tuna combined with the rich flavor of popping natural ikura; so this is what indescribably delicious means!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-035.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is plenty of both minced tuna and ikura. I never ran short while eating the rice. In fact, I was surprised how much minced tuna there was."
+  },
+  {
+   "type": "p",
+   "text": "I wanted to enjoy the minced tuna and ikura as they are, so I sprinkled the nori on partway through, and it became even tastier with the added fragrance."
+  },
+  {
+   "type": "p",
+   "text": "By the way, the \"Maguro Tataki Don\" is 680 yen. So the ikura accounts for 700 yen, but at the supermarket a slightly smaller amount was in the 600 yen range, so I think the price is fair."
+  },
+  {
+   "type": "p",
+   "text": "Now, I weighed it too!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-012.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The minced tuna, ikura, and green onion were 120g (container 17g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-ikura-maguro-013.jpeg",
+   "alt_en": "Ikura Maguro Tataki Don: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice was 243g (container 8g)."
+  },
+  {
+   "type": "p",
+   "text": "The total weight of the \"Ikura Maguro Tataki Don\" was 363g, fairly filling. I was full, and also had the deep satisfaction of having eaten something delicious!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     664,
+     "kcal"
+    ],
+    [
+     "Protein",
+     37.3,
+     "g"
+    ],
+    [
+     "Fat",
+     14,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     96.6,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

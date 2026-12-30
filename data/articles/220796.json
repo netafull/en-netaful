@@ -1,0 +1,230 @@
+{
+  "id": 220796,
+  "status": "published",
+  "source": {
+    "url": "https://netaful.jp/fast-food/0220796.html",
+    "date": "2026-12-28T11:00:00",
+    "chain_ja": "松屋",
+    "item_ja": "100%ビーフハンバーグ定食"
+  },
+  "chain": "matsuya",
+  "slug": "matsuya-100-beef-hamburg-teishoku",
+  "item_en": "100% Beef Hamburg Teishoku",
+  "size_en": "Extra-large rice",
+  "title_en": "Matsuya \"100% Beef Hamburg Teishoku\" Review: 665g with Extra-Large Rice, and It Really Tastes Like Beef",
+  "description_en": "Matsuya's 100% Beef Hamburg Teishoku pairs a 200g all-beef hamburg steak with a rich tomato sauce. With extra-large rice, the meal weighed 665g.",
+  "verdict_en": "Yes. The all-beef patty has a distinctly meaty taste and is very filling. A little pricey, but very good.",
+  "glossary": [
+    "teishoku",
+    "okazu",
+    "tokumori"
+  ],
+  "price": {
+    "yen": 1280,
+    "kind": "list",
+    "note_en": "Regular price; 1,210 yen with the app coupon"
+  },
+  "weights": {
+    "parts": [
+      {
+        "label_en": "Extra-large rice",
+        "label_ja": "ライス特盛",
+        "net_g": 351,
+        "container_g": 9
+      },
+      {
+        "label_en": "Main dish (hamburg steak, sauce, onion, potato)",
+        "label_ja": "おかず",
+        "net_g": 314,
+        "container_g": 11
+      }
+    ],
+    "total": {
+      "g": 665,
+      "basis": "parts_sum"
+    }
+  },
+  "menu": {
+    "intro_en": "The lineup:",
+    "items": [
+      {
+        "name_en": "100% Beef Hamburg Teishoku",
+        "yen": 1280
+      },
+      {
+        "name_en": "100% Beef Hamburg",
+        "yen": 1140
+      },
+      {
+        "name_en": "100% Uma-Tomato Beef Hamburg Teishoku",
+        "yen": 1280
+      },
+      {
+        "name_en": "100% Uma-Tomato Beef Hamburg",
+        "yen": 1140
+      },
+      {
+        "name_en": "100% Beef Hamburg, hamburg only",
+        "yen": 940
+      },
+      {
+        "name_en": "100% Uma-Tomato Beef Hamburg, hamburg only",
+        "yen": 940
+      },
+      {
+        "name_en": "Tasting set with both hamburgs (main dishes only)",
+        "yen": 1780
+      }
+    ]
+  },
+  "nutrition": {
+    "label_en": "100% Beef Hamburg Teishoku (as listed in the original article)",
+    "kcal": 1357,
+    "protein_g": 39.5,
+    "fat_g": 77.3,
+    "carbs_g": 116.9,
+    "salt_g": 5.5
+  },
+  "extra_numbers": [
+    {
+      "value": 200,
+      "unit": "g",
+      "ja": "200g",
+      "why": "patty weight stated by Matsuya (not measured)"
+    },
+    {
+      "value": 1210,
+      "unit": "yen",
+      "ja": "1,210円",
+      "why": "price with the app coupon"
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "I tried Matsuya's \"100% Beef Hamburg Teishoku,\" released on December 22, 2026. It is a set meal built around a 200g hamburg steak made from 100% beef, served with Matsuya's rich, savory tomato sauce."
+    },
+    {
+      "type": "p",
+      "text": "In Japan, \"hamburg\" (hambāgu) means a hamburg steak: a juicy ground-meat patty served on a plate with sauce, not in a bun. Many Japanese hamburg steaks mix beef and pork, so an all-beef patty is a selling point."
+    },
+    {
+      "type": "h2",
+      "text": "Is it good?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. The 100% beef patty has its own distinctly meaty character. It really feels like you are eating meat, and it is very satisfying. It is a little pricey, but it was very good."
+    },
+    {
+      "type": "h2",
+      "text": "What is the 100% Beef Hamburg Teishoku?"
+    },
+    {
+      "type": "p",
+      "text": "The 200g all-beef patty is cooked on an iron griddle until plump, then paired with a tomato sauce that combines the fresh acidity and depth of tomato with the sweetness of slow-simmered onions."
+    },
+    {
+      "type": "p",
+      "text": "There is also an \"Uma-Tomato\" version with Matsuya's garlicky tomato sauce."
+    },
+    {
+      "type": "menu"
+    },
+    {
+      "type": "p",
+      "text": "I ordered it for takeout with extra-large rice. The regular price is 1,280 yen, or 1,210 yen with the app coupon."
+    },
+    {
+      "type": "h2",
+      "text": "Eating it"
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-100-humburg-002.jpg",
+      "alt_en": "The takeout set, lids on: hamburg steak in tomato sauce, and the salad.",
+      "caption_en": "The takeout set, lids on: hamburg steak in tomato sauce, and the salad."
+    },
+    {
+      "type": "p",
+      "text": "The main dish and the rice come in separate containers, and since it is a teishoku, a fresh vegetable salad is included. I chose sesame dressing."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-100-humburg-005.jpg",
+      "alt_en": "Both containers open. The extra-large rice is a lot of rice.",
+      "caption_en": "Both containers open. The extra-large rice is a lot of rice."
+    },
+    {
+      "type": "p",
+      "text": "With the lids off, the extra-large rice is clearly a big portion. When it is hamburg steak, I want to go all in."
+    },
+    {
+      "type": "p",
+      "text": "The main-dish container holds the 200g hamburg steak coated in tomato sauce. There is plenty of sauce, and the patty fills the container, so it looks filling before you even start."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-100-humburg-012.jpg",
+      "alt_en": "Close-up: big pieces of onion and potato in the sauce.",
+      "caption_en": "Close-up: big pieces of onion and potato in the sauce."
+    },
+    {
+      "type": "p",
+      "text": "Up close you can see big pieces of onion and potato. I expected a demi-glace, but it is the tomato sauce. It is dark like a demi-glace and looks rich."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-100-humburg-013.jpg",
+      "alt_en": "The cut hamburg steak, packed with meat.",
+      "caption_en": "The cut hamburg steak, packed with meat."
+    },
+    {
+      "type": "p",
+      "text": "Cut it open and the patty is tightly packed with meat, and the juices come pouring out."
+    },
+    {
+      "type": "p",
+      "text": "Lift half of it with chopsticks and you can see how big a 200g patty is. The cross-section looks delicious, and because it is all beef, it has a distinct meatiness. It really feels like eating meat, and it is satisfying and substantial."
+    },
+    {
+      "type": "p",
+      "text": "The potatoes go well with the rich sauce. The onions are cut big, which onion lovers will appreciate. The depth of the sauce plus the sweetness of the onion makes the rice go fast."
+    },
+    {
+      "type": "p",
+      "text": "The sauced hamburg steak goes great with rice. The strong sauce and the flavor of the meat kept the extra-large rice moving. With 200g of patty, it felt like I was eating meat right to the end."
+    },
+    {
+      "type": "h2",
+      "text": "How much does it weigh?"
+    },
+    {
+      "type": "p",
+      "text": "I weighed it too."
+    },
+    {
+      "type": "weights"
+    },
+    {
+      "type": "p",
+      "text": "The patty alone is 200g, so with the sauce, onion, and potato, the main dish ends up at this weight."
+    },
+    {
+      "type": "p",
+      "text": "The 100% Beef Hamburg Teishoku was very good. A little pricey, but you get a proper 200g all-beef hamburg steak."
+    },
+    {
+      "type": "p",
+      "text": "Gochisousama, thanks for the meal!"
+    },
+    {
+      "type": "h2",
+      "text": "Nutrition facts"
+    },
+    {
+      "type": "nutrition"
+    }
+  ],
+  "featured_image": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-100-humburg-001.jpg"
+}

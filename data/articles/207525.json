@@ -1,0 +1,185 @@
+{
+ "id": 207525,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/conbini-meshi/0207525.html",
+  "date": "2026-08-08T12:20:00",
+  "chain_ja": "ファミマ",
+  "item_ja": "たっぷりハムサンド"
+ },
+ "chain": "familymart",
+ "slug": "familymart-tappuri-ham-sandwich",
+ "item_en": "Tappuri Ham Sandwich",
+ "size_en": "",
+ "title_en": "FamilyMart \"Tappuri Ham Sandwich\" Review: 167g, 45% More, from 2 Pieces to 3, a Treat for Ham Lovers",
+ "description_en": "FamilyMart's ham sandwich with pepper cheese sauce and vegetables went from 2 to 3 pieces at the same price in its \"45% more\" campaign. It weighed 167g; 358 yen.",
+ "verdict_en": "Yes. Folded layers of ham all the way to the back, crisp lettuce, and a peppery cheese mayo accent. Irresistible for ham lovers.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-004.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 358,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Sandwich",
+    "net_g": 167,
+    "container_g": 2,
+    "container_label_en": "bag"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 338
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-004.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate FamilyMart's \"Tappuri Ham Sandwich,\" a sandwich with plenty of ham, released on August 4, 2026."
+  },
+  {
+   "type": "p",
+   "text": "It is part of the \"Okawari 45% More Campaign,\" which increases popular items \"at the same price.\" It ends when stock runs out."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a sandwich for savoring ham, combining plenty of ham with pepper cheese sauce and vegetables."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-003.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Tokai, Hokuriku, Kansai, Chugoku-Shikoku, Kyushu, and Okinawa, and costs 358 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-002.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-009.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A sandwich that normally comes as two pieces is three this time. Two becoming three makes quite an impact."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-008.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The ham is folded over in layers, and true to its name, it is \"full of ham.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-010.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The ham goes all the way to the back."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-013.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A sandwich where you really taste the ham, irresistible for ham lovers. The lettuce is crisp and pairs well with the ham. The pepper cheese mayo is a nice accent."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-006.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Tappuri Ham Sandwich weighed 167g (bag 2g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-tappuriham-45-005.jpeg",
+   "alt_en": "Tappuri Ham Sandwich: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     338,
+     "kcal"
+    ],
+    [
+     "Protein",
+     15.9,
+     "g"
+    ],
+    [
+     "Fat",
+     14.7,
+     "g"
+    ],
+    [
+     "Sugars",
+     34.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

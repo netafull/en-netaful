@@ -1,0 +1,223 @@
+{
+  "id": 220675,
+  "status": "published",
+  "source": {
+    "url": "https://netaful.jp/fast-food/0220675.html",
+    "date": "2026-12-26T20:00:00",
+    "chain_ja": "松のや",
+    "item_ja": "“国産黒豚”ロースかつ＆有頭大海老フライ1尾定食"
+  },
+  "chain": "matsunoya",
+  "slug": "matsunoya-kurobuta-loin-katsu-jumbo-shrimp-teishoku",
+  "item_en": "Japanese Kurobuta Pork Loin Katsu & Head-On Jumbo Fried Shrimp (1) Teishoku",
+  "size_en": "Extra-large rice",
+  "title_en": "Matsunoya Kurobuta Pork Loin Katsu & Jumbo Fried Shrimp Teishoku Review: 565g, and the Pork Is Best with Salt",
+  "description_en": "Matsunoya's Japanese kurobuta pork loin katsu with a head-on jumbo fried shrimp. With extra-large rice, the cutlet, shrimp, and rice weighed 565g.",
+  "verdict_en": "Yes. The kurobuta fat is delicious with salt, and the thick head-on shrimp has a rich flavor.",
+  "glossary": [
+    "teishoku",
+    "tonkatsu",
+    "kurobuta",
+    "tokumori"
+  ],
+  "price": {
+    "yen": 1590,
+    "kind": "list",
+    "note_en": "Regular price; 1,090 yen with a 500-yen-off app coupon"
+  },
+  "weights": {
+    "parts": [
+      {
+        "label_en": "Head-on jumbo fried shrimp",
+        "label_ja": "有頭大海老フライ",
+        "net_g": 65,
+        "container_g": 7
+      },
+      {
+        "label_en": "Pork loin katsu",
+        "label_ja": "ロースかつ",
+        "net_g": 155,
+        "container_g": 11
+      },
+      {
+        "label_en": "Extra-large rice",
+        "label_ja": "ライス特盛",
+        "net_g": 345,
+        "container_g": 9
+      }
+    ],
+    "total": {
+      "g": 565,
+      "basis": "parts_sum"
+    }
+  },
+  "menu": {
+    "intro_en": "The lineup:",
+    "items": [
+      {
+        "name_en": "Japanese Kurobuta Pork Loin Katsu Teishoku",
+        "yen": 1090
+      },
+      {
+        "name_en": "Japanese Kurobuta Pork Loin Katsu & Head-On Jumbo Fried Shrimp (1) Teishoku",
+        "yen": 1590
+      },
+      {
+        "name_en": "Japanese Kurobuta Pork Loin Katsu & Head-On Jumbo Fried Shrimp (2) Teishoku",
+        "yen": 2090
+      },
+      {
+        "name_en": "Japanese Kurobuta Extra-Thick Rib Loin Katsu & Head-On Jumbo Fried Shrimp (1) Teishoku",
+        "yen": 1890
+      },
+      {
+        "name_en": "Head-on jumbo fried shrimp, single item",
+        "yen": 550
+      }
+    ]
+  },
+  "nutrition": {
+    "label_en": "Kurobuta Pork Loin Katsu & Head-On Jumbo Fried Shrimp (1) Teishoku (as listed in the original article)",
+    "kcal": 1303,
+    "protein_g": 42.8,
+    "fat_g": 69.8,
+    "carbs_g": 130.6,
+    "salt_g": 5.3
+  },
+  "extra_numbers": [
+    {
+      "value": 500,
+      "unit": "yen",
+      "ja": "500円引き",
+      "why": "app secret coupon discount"
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "I tried Matsunoya's \"Japanese Kurobuta Pork Loin Katsu & Head-On Jumbo Fried Shrimp (1) Teishoku,\" released at 3 p.m. on December 23, 2026. It pairs a pork loin cutlet made from kurobuta (black pork) raised in southern Kyushu with one large fried shrimp, head and all."
+    },
+    {
+      "type": "h2",
+      "text": "Is it good?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. The kurobuta fat is delicious when you eat it with salt, and the thick head-on fried shrimp has a rich flavor. I was very happy with it."
+    },
+    {
+      "type": "h2",
+      "text": "What is this set meal?"
+    },
+    {
+      "type": "p",
+      "text": "The kurobuta pork loin katsu uses Japanese black pork raised in southern Kyushu, known for its fine texture and sweet fat. It comes with \"beni-shio\" (red salt) to bring out the flavor of the pork."
+    },
+    {
+      "type": "p",
+      "text": "The head-on jumbo shrimp is a bigger-than-usual shrimp fried whole, head and tail on, and eaten with Matsunoya's own herb tartar sauce."
+    },
+    {
+      "type": "menu"
+    },
+    {
+      "type": "p",
+      "text": "I ordered it for takeout with extra-large rice. The regular price is 1,590 yen, but the first round of Matsuya Foods' official-app \"secret coupons\" took 500 yen off, so I paid 1,090 yen. It was cheap because of the campaign."
+    },
+    {
+      "type": "p",
+      "text": "The kurobuta loin katsu set alone is 1,090 yen, so the jumbo shrimp was effectively free. On its own, it costs 550 yen."
+    },
+    {
+      "type": "h2",
+      "text": "Eating it"
+    },
+    {
+      "type": "p",
+      "text": "The head-on shrimp came in a red container and the loin katsu in a black one, along with shredded cabbage, tartar sauce, and carrot dressing."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-005.jpg",
+      "alt_en": "Lids off: the sliced loin katsu, extra-large rice, and cabbage.",
+      "caption_en": "Lids off: the sliced loin katsu, extra-large rice, and cabbage."
+    },
+    {
+      "type": "p",
+      "text": "With the lids off: the loin katsu is pre-sliced, so you can see the fat in the cross-section. With the extra-large rice and the cabbage, this is a very big meal."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-008.jpg",
+      "alt_en": "The head-on jumbo fried shrimp.",
+      "caption_en": "The head-on jumbo fried shrimp."
+    },
+    {
+      "type": "p",
+      "text": "The shrimp obviously has its head on, and it is seriously thick. A shrimp with its head on always gets me excited."
+    },
+    {
+      "type": "p",
+      "text": "The loin katsu is thick too, with a good layer of fat."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-013.jpg",
+      "alt_en": "A slice of loin katsu with the red salt.",
+      "caption_en": "A slice of loin katsu with the red salt."
+    },
+    {
+      "type": "p",
+      "text": "Since the kurobuta comes with red salt, I tried it with salt first. Eaten with salt, the fat tastes sweet and even better. The flavor of the black pork really comes through."
+    },
+    {
+      "type": "p",
+      "text": "I poured the tartar sauce over the shrimp and the carrot dressing over the cabbage. I love this carrot dressing, too."
+    },
+    {
+      "type": "p",
+      "text": "Matsunoya's tartar sauce is excellent. It smells of herbs, and with a generous coating, the fried food keeps going down."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-017.jpg",
+      "alt_en": "A bite of the jumbo fried shrimp.",
+      "caption_en": "A bite of the jumbo fried shrimp."
+    },
+    {
+      "type": "p",
+      "text": "Biting in: it is properly thick, and the shrimp flavor is intense. The batter is crisp, and I ate it without stopping."
+    },
+    {
+      "type": "p",
+      "text": "The cross-section of the loin katsu shows the sweetness of the fat. Eating it with salt was really delicious."
+    },
+    {
+      "type": "h2",
+      "text": "How much does it weigh?"
+    },
+    {
+      "type": "p",
+      "text": "I weighed everything."
+    },
+    {
+      "type": "weights"
+    },
+    {
+      "type": "p",
+      "text": "Getting this for 1,090 yen with the coupon was a steal. The shrimp was effectively free, and I highly recommend it."
+    },
+    {
+      "type": "p",
+      "text": "Gochisousama, thanks for the meal!"
+    },
+    {
+      "type": "h2",
+      "text": "Nutrition facts"
+    },
+    {
+      "type": "nutrition"
+    }
+  ],
+  "featured_image": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-001.jpg"
+}

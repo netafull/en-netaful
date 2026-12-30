@@ -1,0 +1,220 @@
+{
+ "id": 210780,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0210780.html",
+  "date": "2026-10-12T14:00:00",
+  "chain_ja": "かつや",
+  "item_ja": "海老トリプル丼"
+ },
+ "chain": "katsuya",
+ "slug": "katsuya-ebi-triple-don",
+ "item_en": "Ebi Triple Don (Triple Shrimp Bowl)",
+ "size_en": "",
+ "title_en": "Katsuya \"Ebi Triple Don\" Review: 446g of Shrimp Katsu, Fried Shrimp, and Shrimp Croquette",
+ "description_en": "Katsuya's Ebi Triple Don tops rice with a big shrimp katsu, two fried shrimp, and a shrimp cream croquette. It weighed 446g; 979 yen at regular stores.",
+ "verdict_en": "Yes. All shrimp and nothing else, with a chunky shrimp katsu and a tangy mayo sauce. Shrimp lovers will be delighted.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-003.jpeg",
+ "glossary": [
+  "katsudon",
+  "furai"
+ ],
+ "price": {
+  "yen": 979,
+  "kind": "list",
+  "note_en": "regular stores; 100 yen off with the app coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bowl",
+    "net_g": 446,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 100,
+   "unit": "yen",
+   "ja": "100円"
+  },
+  {
+   "value": 980,
+   "unit": "yen",
+   "ja": "980円"
+  },
+  {
+   "value": 1089,
+   "unit": "yen",
+   "ja": "1,089円"
+  },
+  {
+   "value": 1090,
+   "unit": "yen",
+   "ja": "1,090円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-003.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 1 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Katsuya's \"Ebi Triple Don,\" a rice bowl with three kinds of shrimp, released on October 9, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is an all-shrimp bowl starring a big shrimp katsu, with two fried shrimp and a shrimp cream croquette."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-004.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 2 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ebi Triple Don: regular stores 979 yen / ticket-machine stores 980 yen",
+    "Ebi Triple Teishoku: regular stores 1,089 yen / ticket-machine stores 1,090 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had the Ebi Triple Don as takeout. With a coupon from the official app, I got 100 yen off."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-001.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 3 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Three toppings and shredded cabbage on rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-009.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 4 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Until now, Katsuya's standard has been two campaign toppings plus a loin katsu or chicken katsu."
+  },
+  {
+   "type": "p",
+   "text": "That is not bad, but I had always wanted to eat just the campaign toppings, a lot of them. Wish granted."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-011.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 5 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Look, the star: the \"shrimp katsu\" with special mayo sauce!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-012.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 6 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Two \"fried shrimp\" that are practically co-stars, plus a \"shrimp cream croquette.\" Shrimp lovers will be thrilled!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-015.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 7 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The shrimp katsu, with big chunky shrimp, is very filling. The tangy mayo sauce suits it. I might like it more than regular sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-017.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 8 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is a lot of fried shrimp, too!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-022.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 9 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And thick ones!"
+  },
+  {
+   "type": "p",
+   "text": "I wondered what the difference is between shrimp katsu and fried shrimp, and it comes down to the state of the shrimp and how it is made."
+  },
+  {
+   "type": "p",
+   "text": "Shrimp katsu apparently uses shrimp pounded into a paste or coarsely chopped, with a binder added, fried like a hamburg patty. Fried shrimp needs no explanation."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-018.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 10 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "As takeout, it is not freshly fried and melting, but the shrimp cream croquette is still delicious."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-020.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 11 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is packed with rich shrimp cream. It had no sauce, which is up to you, but it was delicious without."
+  },
+  {
+   "type": "p",
+   "text": "Shrimp katsu, fried shrimp, and shrimp cream croquette: three kinds of shrimp. Yes, this is what I wanted. I enjoyed a deliciousness that shed the usual Katsuya formula."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/katsuya-ebiebiebi-005.jpeg",
+   "alt_en": "Ebi Triple Don (Triple Shrimp Bowl): photo 12 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Ebi Triple Don weighed 446g (container 8g). Three fried items were very filling!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

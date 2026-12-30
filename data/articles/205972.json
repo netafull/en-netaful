@@ -1,0 +1,328 @@
+{
+ "id": 205972,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0205972.html",
+  "date": "2026-07-01T09:00:00",
+  "chain_ja": "松屋",
+  "item_ja": "ブラウンソースハンバーグ定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-brown-sauce-hamburg-teishoku",
+ "item_en": "Brown Sauce Hamburg Teishoku (Single)",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Brown Sauce Hamburg Teishoku\" Review: 464g, Back After About 7 Months with a Mushroom-Rich Western Flavor",
+ "description_en": "Matsuya's brown sauce hamburg steak, a juicy beef-and-pork patty in a mushroom-rich brown sauce, is back after about seven months. The single (100g patty) with large rice weighed 464g; 830 yen.",
+ "verdict_en": "Yes. A juicy patty and a rich, classic Western-style sauce with big mushrooms. Even the single makes a filling meal.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-004.jpeg",
+ "glossary": [
+  "teishoku",
+  "hamburg"
+ ],
+ "price": {
+  "yen": 830,
+  "kind": "list",
+  "note_en": "single; 780 yen with the app's 50 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Brown sauce hamburg",
+    "net_g": 160,
+    "container_g": 11
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 304,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 464,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 100,
+   "unit": "g",
+   "ja": "100g"
+  },
+  {
+   "value": 200,
+   "unit": "g",
+   "ja": "200g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  },
+  {
+   "value": 770,
+   "unit": "yen",
+   "ja": "770円"
+  },
+  {
+   "value": 780,
+   "unit": "yen",
+   "ja": "780円"
+  },
+  {
+   "value": 870,
+   "unit": "yen",
+   "ja": "870円"
+  },
+  {
+   "value": 930,
+   "unit": "yen",
+   "ja": "930円"
+  },
+  {
+   "value": 970,
+   "unit": "yen",
+   "ja": "970円"
+  },
+  {
+   "value": 1030,
+   "unit": "yen",
+   "ja": "1,030円"
+  },
+  {
+   "value": 1120,
+   "unit": "yen",
+   "ja": "1,120円"
+  },
+  {
+   "value": 1180,
+   "unit": "yen",
+   "ja": "1,180円"
+  },
+  {
+   "value": 1220,
+   "unit": "yen",
+   "ja": "1,220円"
+  },
+  {
+   "value": 1280,
+   "unit": "yen",
+   "ja": "1,280円"
+  },
+  {
+   "value": 1320,
+   "unit": "yen",
+   "ja": "1,320円"
+  },
+  {
+   "value": 1380,
+   "unit": "yen",
+   "ja": "1,380円"
+  },
+  {
+   "value": 1520,
+   "unit": "yen",
+   "ja": "1,520円"
+  },
+  {
+   "value": 1580,
+   "unit": "yen",
+   "ja": "1,580円"
+  },
+  {
+   "value": 1620,
+   "unit": "yen",
+   "ja": "1,620円"
+  },
+  {
+   "value": 1680,
+   "unit": "yen",
+   "ja": "1,680円"
+  },
+  {
+   "value": 1720,
+   "unit": "yen",
+   "ja": "1,720円"
+  },
+  {
+   "value": 1780,
+   "unit": "yen",
+   "ja": "1,780円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-004.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 1 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Brown Sauce Hamburg Teishoku,\" a hamburg steak set meal back after about seven months, released on June 30, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a hamburg steak set meal: a plump, juicy patty of mixed ground meat with plenty of brown sauce full of mushroom aroma and flavor."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Brown Sauce Hamburg Teishoku, single: 830 yen",
+    "Brown Sauce Hamburg Teishoku: 1,180 yen",
+    "Brown Sauce Hamburg Teishoku, triple: 1,580 yen",
+    "Cheese Brown Sauce Hamburg Teishoku, single: 1,030 yen",
+    "Cheese Brown Sauce Hamburg Teishoku: 1,380 yen",
+    "Cheese Brown Sauce Hamburg Teishoku, triple: 1,780 yen",
+    "Egg Brown Sauce Hamburg Teishoku, single: 930 yen",
+    "Egg Brown Sauce Hamburg Teishoku: 1,280 yen",
+    "Egg Brown Sauce Hamburg Teishoku, triple: 1,680 yen",
+    "Brown Sauce Hamburg, single (with rice): 770 yen",
+    "Brown Sauce Hamburg (with rice): 1,120 yen",
+    "Brown Sauce Hamburg, triple (with rice): 1,520 yen",
+    "Cheese Brown Sauce Hamburg, single (with rice): 970 yen",
+    "Cheese Brown Sauce Hamburg (with rice): 1,320 yen",
+    "Cheese Brown Sauce Hamburg, triple (with rice): 1,720 yen",
+    "Egg Brown Sauce Hamburg, single (with rice): 870 yen",
+    "Egg Brown Sauce Hamburg (with rice): 1,220 yen",
+    "Egg Brown Sauce Hamburg, triple (with rice): 1,620 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "There are three sizes by amount of hamburg steak: normal is two patties at 200g, single is one at 100g, and triple is three at 300g."
+  },
+  {
+   "type": "p",
+   "text": "I did not think I could eat that much in the morning, so this time I went with the \"Brown Sauce Hamburg Teishoku, single (830 yen).\""
+  },
+  {
+   "type": "p",
+   "text": "Plus, with a coupon from the official app, I got 50 yen off and had it for 780 yen. That must be one of the cheaper set meals at Matsuya these days."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-002-1.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 2 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. It is a set meal, so fresh salad comes with it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-024.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 3 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Getting proper vegetables is a good thing about set meals."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-005.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 4 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish. Large rice is the same price, so I went large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-011.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 5 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of brown sauce on the hamburg steak."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-014.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 6 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "What makes this brown sauce delicious is that it has lots of mushrooms!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-017.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 7 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite of the hamburg, and it is very juicy and delicious. The brown sauce is thick and rich and accelerates the deliciousness of the hamburg."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-022.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 8 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The mushrooms are big too, and their squeaky texture with each bite is irresistible."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-023.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 9 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Still, the brown sauce has a delicious, quintessentially Western-style flavor. This alone keeps the rice going. Frankly, even with a 100g hamburg, there was so much sauce that I easily finished the large rice."
+  },
+  {
+   "type": "p",
+   "text": "If you get the normal 200g size, you need extra-large rice... that would be a huge amount!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-008.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 10 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The brown sauce hamburg weighed 160g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-brown-humburg-007.jpeg",
+   "alt_en": "Brown Sauce Hamburg Teishoku (Single): photo 11 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 304g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "Even the 100g single came to 464g in total, quite filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

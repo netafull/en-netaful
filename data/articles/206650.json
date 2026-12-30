@@ -1,0 +1,265 @@
+{
+ "id": 206650,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0206650.html",
+  "date": "2026-07-15T09:00:00",
+  "chain_ja": "松屋",
+  "item_ja": "回鍋肉定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-hoikoro-teishoku",
+ "item_en": "Hoikoro Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Hoikoro Teishoku\" Review: 564g, Half a Day's Vegetables and Plenty of Pork",
+ "description_en": "Matsuya's limited stamina Chinese set meal stir-fries cabbage, onion, green pepper, and juicy pork in a powered-up Chinese sauce, with kimchi as the side. Hoikoro and large rice weighed 564g; 880 yen.",
+ "verdict_en": "Yes, very satisfying. More pork than expected, plenty of vegetables, and a bold sauce that suits rice; the kimchi goes great with it.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-003.jpeg",
+ "glossary": [
+  "teishoku",
+  "hoikoro"
+ ],
+ "price": {
+  "yen": 880,
+  "kind": "list",
+  "note_en": "set meal; 810 yen with an app coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Hoikoro",
+    "net_g": 272,
+    "container_g": 8
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 292,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 564,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 40,
+   "unit": "g",
+   "ja": "40g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 500,
+   "unit": "g",
+   "ja": "500g"
+  },
+  {
+   "value": 600,
+   "unit": "g",
+   "ja": "600g"
+  },
+  {
+   "value": 680,
+   "unit": "yen",
+   "ja": "680円"
+  },
+  {
+   "value": 810,
+   "unit": "yen",
+   "ja": "810円"
+  },
+  {
+   "value": 1370,
+   "unit": "yen",
+   "ja": "1,370円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-003.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Hoikoro Teishoku,\" a limited-time stamina Chinese menu item released on July 14, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a popular stamina Chinese item at Matsuya: vegetables and juicy pork coated in plenty of authentic Chinese sauce. You can choose \"kimchi\" or a \"soft-boiled egg\" as the side dish."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Hoikoro Teishoku: 880 yen",
+    "Hoikoro Teishoku, double: 1,370 yen",
+    "Hoikoro (a la carte): 680 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Hoikoro Teishoku.\" With a coupon from the official app, I paid 810 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-001-1.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The container is split into three: rice, the main dish, and the kimchi side dish I chose."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-005.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Large rice was the same price, so I went large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-013.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is the hoikoro. This year, the authentic Chinese sauce has apparently been powered up in pursuit of sweetness, richness, and moderate heat."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-014.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cabbage, onion, green pepper: plenty of vegetables. Apparently enough to get half of the vegetables you need in a day."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-015.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The pork looks like a cut with little fat, similar to the \"Shogayaki\" released last week."
+  },
+  {
+   "type": "p",
+   "text": "And there is more pork than I imagined."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-024.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Look! There were about six or seven fairly large slices of pork. Lots of vegetables, but plenty of pork too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-018.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of cabbage coated in the Chinese sauce too. Hoikoro has to have cabbage, right?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-027.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Coat the pork and vegetables in plenty of Chinese sauce, give them one bounce on the rice, and eat: bliss. Delicious. This is delicious. The boldly seasoned Chinese sauce goes so well with it."
+  },
+  {
+   "type": "p",
+   "text": "The Chinese sauce alone is a little spicy, but eaten with the pork and vegetables, you barely feel the heat. If you like spicy food, you might use shichimi pepper."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-028.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And the kimchi side dish is the best too. I love Matsuya's kimchi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-031.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Good on its own, even better with the hoikoro! Hoikoro and kimchi go so well together. Too well."
+  },
+  {
+   "type": "p",
+   "text": "This \"Hoikoro Teishoku\" was filling too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-006.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The hoikoro weighed 272g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-007.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 292g (container 8g) (Matsuya's large rice is about 300g). Rice and hoikoro come to 564g. Over 500g."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-hoikoro-008.jpeg",
+   "alt_en": "Hoikoro Teishoku: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plus the kimchi is over 40g, so eating everything, it is over 600g. No wonder it is filling!"
+  },
+  {
+   "type": "p",
+   "text": "I ate plenty of vegetables too, so I feel healthy. Summer hoikoro, the best."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "id": 191250,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0191250.html",
+  "date": "2026-02-21T13:00:00",
+  "chain_ja": "吉野家",
+  "item_ja": "牛プルコギ丼"
+ },
+ "chain": "yoshinoya",
+ "slug": "yoshinoya-gyu-bulgogi-don",
+ "item_en": "Gyu Bulgogi Don",
+ "size_en": "Regular",
+ "title_en": "Yoshinoya \"Gyu Bulgogi Don\" Review: 387g, I Might Like It More Than Gyudon? The Sweet-Savory Gochujang Sauce Is the Key",
+ "description_en": "Yoshinoya's new bowl grills its beef with onion and three-color bell peppers in a special sweet-savory sauce with garlic, apple juice, and gochujang. The regular weighed 387g as takeout; 718 yen.",
+ "verdict_en": "Yes. Tender beef in a sweet-savory gochujang sauce, crisp onion, and lightly bitter peppers; a real rice thief.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-005.jpeg",
+ "glossary": [
+  "gyudon",
+  "tokumori"
+ ],
+ "price": {
+  "yen": 718,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bulgogi bowl",
+    "net_g": 387,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 714
+ },
+ "extra_numbers": [
+  {
+   "value": 200,
+   "unit": "g",
+   "ja": "200g"
+  },
+  {
+   "value": 685,
+   "unit": "yen",
+   "ja": "685円"
+  },
+  {
+   "value": 872,
+   "unit": "yen",
+   "ja": "872円"
+  },
+  {
+   "value": 949,
+   "unit": "yen",
+   "ja": "949円"
+  },
+  {
+   "value": 1125,
+   "unit": "yen",
+   "ja": "1,125円"
+  },
+  {
+   "value": 1246,
+   "unit": "yen",
+   "ja": "1,246円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-005.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 1 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Yoshinoya's \"Gyu Bulgogi Don,\" a new rice bowl released by Yoshinoya on February 20, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is savory beef with onion and three-color bell peppers, grilled in a special sweet-savory sauce with garlic and apple juice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-003.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 2 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small: 685 yen",
+    "Regular: 718 yen",
+    "Extra topping: 872 yen",
+    "Large: 949 yen",
+    "Tokumori: 1,125 yen",
+    "Super tokumori: 1,246 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I got the regular Gyu Bulgogi Don to go."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-002.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 3 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "p",
+   "text": "The regular looks surprisingly small."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-006.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 4 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Beef and onion."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-012.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 5 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And the colors of the three-color bell peppers are amazing. Plenty of sesame too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-016.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 6 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Yoshinoya's usual beef, turned into bulgogi, is delicious. Tender beef coated in a sweet-savory special sauce with gochujang. My chopsticks will not stop."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-018.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 7 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large pieces of onion, still crisp, are irresistible for onion lovers. A crunchy, crunchy bite, and again that sweet-savory sauce is irresistible."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-019.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 8 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The peppers do good work too, adding not just color but a faint bitterness."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-022.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 9 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container was smallish, but eating it, it had solid volume. Plenty of bulgogi, and enough rice underneath. I even thought, maybe I like this more than gyudon..."
+  },
+  {
+   "type": "p",
+   "text": "In a different direction from the Matsuya bulgogi with garlic shoots and kimchi I ate recently, Yoshinoya's \"bulgogi\" was also a delicious \"rice thief\"!"
+  },
+  {
+   "type": "p",
+   "text": "Here is the weight."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/yoshinoya-purukogi-013.jpeg",
+   "alt_en": "Gyu Bulgogi Don: photo 10 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Yoshinoya's Gyu Bulgogi Don weighed 387g (container 4g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's regular rice is about 200g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     714,
+     "kcal"
+    ],
+    [
+     "Protein",
+     21.5,
+     "g"
+    ],
+    [
+     "Fat",
+     26,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     101.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     3.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

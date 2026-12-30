@@ -1,0 +1,262 @@
+{
+ "id": 211090,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0211090.html",
+  "date": "2026-10-18T12:05:00",
+  "chain_ja": "松屋",
+  "item_ja": "たっぷり牛皿定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-tappuri-gyuzara-teishoku",
+ "item_en": "Tappuri Gyuzara Teishoku",
+ "size_en": "Tokumori (extra-large) rice",
+ "title_en": "Matsuya \"Tappuri Gyuzara Teishoku\" Review: 466g, a Large Gyumeshi's Worth of Beef in the New Sauce, with Free Rice Refills",
+ "description_en": "Matsuya's Tappuri Gyuzara Teishoku serves the beef of a large gyumeshi as a gyuzara, with salad, pickles, and free rice refills. With extra-large rice it weighed 466g; 740 yen with a coupon.",
+ "verdict_en": "Yes. The beef in the new sauce is sweet-savory and keeps the rice going, and with refills and salad, it is good value.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-002.jpeg",
+ "glossary": [
+  "teishoku",
+  "gyuzara",
+  "gyumeshi",
+  "tokumori"
+ ],
+ "price": {
+  "yen": 740,
+  "kind": "paid",
+  "note_en": "with an app coupon; 790 yen regular"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Gyuzara",
+    "net_g": 147,
+    "container_g": 11
+   },
+   {
+    "label_en": "Tokumori rice",
+    "net_g": 319,
+    "container_g": 9
+   }
+  ],
+  "total": {
+   "g": 466,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 778
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 500,
+   "unit": "g",
+   "ja": "500g"
+  },
+  {
+   "value": 700,
+   "unit": "yen",
+   "ja": "700円"
+  },
+  {
+   "value": 790,
+   "unit": "yen",
+   "ja": "790円"
+  },
+  {
+   "value": 890,
+   "unit": "yen",
+   "ja": "890円"
+  },
+  {
+   "value": 990,
+   "unit": "yen",
+   "ja": "990円"
+  },
+  {
+   "value": 1090,
+   "unit": "yen",
+   "ja": "1,090円"
+  },
+  {
+   "value": 1190,
+   "unit": "yen",
+   "ja": "1,190円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-002.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Tappuri Gyuzara Teishoku,\" a regular-menu set meal released on October 13, 2026, that lets you enjoy the beef of a large gyumeshi."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a set meal where you enjoy a large gyumeshi's worth of beef as a gyuzara (beef without rice). It comes with fresh salad and pickles, and because it is a set meal, rice refills are free as many times as you like."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tappuri Gyuzara Teishoku: 790 yen",
+    "Tokumori Gyuzara Teishoku: 990 yen",
+    "Tappuri Oni-oroshi Ponzu Gyuzara Teishoku: 890 yen",
+    "Tokumori Oni-oroshi Ponzu Gyuzara Teishoku: 1,090 yen",
+    "Tappuri Negitama Gyuzara Teishoku: 990 yen",
+    "Tokumori Negitama Gyuzara Teishoku: 1,190 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had the Tappuri Gyuzara Teishoku as takeout. I ordered in the official app, a coupon applied, and I paid 740 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-011.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The container has two tiers for rice and the main dish. Extra-large rice was the same price, so I went tokumori."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-014.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "True to being a large gyumeshi's worth of beef, the gyuzara spreads across the whole dish, with plenty of onion too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-021.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lifted with chopsticks, the new sauce coats it well. The \"gyumeshi sauce\" has evolved for the 38th time, with greatly boosted aroma and richness. Tasting it, it has the sweet-savory flavor of gyumeshi, and it keeps the rice going!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-022.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I thought tokumori was quite a challenge even for me, but there was so much beef that I polished it off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-025.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "As a set meal, it comes with pickles and fresh salad. It is nice to refresh between bites of gyuzara."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-026.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lots of rice and beef, balanced out with salad!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-013.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The gyuzara weighed 147g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/matsuya-oomori-gyuzara-012.jpeg",
+   "alt_en": "Tappuri Gyuzara Teishoku: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The extra-large rice was 319g (container 9g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "Together that is 466g, but with the salad and pickles, I think the total is about 500g."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "By the way, after the price increase, a large gyumeshi at Matsuya is 700 yen, so considering the salad, pickles, and free refills, I think the Tappuri Gyuzara Teishoku is a good deal."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "p",
+   "text": "Regular size:"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     778,
+     "kcal"
+    ],
+    [
+     "Protein",
+     23.4,
+     "g"
+    ],
+    [
+     "Fat",
+     33.8,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     95.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

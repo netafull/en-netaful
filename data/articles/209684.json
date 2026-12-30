@@ -1,0 +1,236 @@
+{
+ "id": 209684,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/lawson/0209684.html",
+  "date": "2026-09-23T09:00:00",
+  "chain_ja": "ローソン",
+  "item_ja": "月見にんにく塩焼そば"
+ },
+ "chain": "lawson",
+ "slug": "lawson-tsukimi-garlic-salt-yakisoba",
+ "item_en": "Tsukimi Garlic Salt Yakisoba",
+ "size_en": "",
+ "title_en": "Lawson \"Tsukimi Garlic Salt Yakisoba\" Review: 415g, a Large, Garlicky, Junky Yakisoba",
+ "description_en": "Lawson's large-portion salt yakisoba is loaded with garlic and topped with a soft-boiled-egg-style topping, fried garlic, pickled ginger, and chashu. It weighed 415g and costs 599 yen.",
+ "verdict_en": "Yes. Light salt flavor with lots of garlic keeps you eating, and the toppings let you change the taste through a large portion. Junky in a good way.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-004.jpeg",
+ "glossary": [
+  "konbini",
+  "yakisoba",
+  "tsukimi",
+  "chashu",
+  "jiro-style"
+ ],
+ "price": {
+  "yen": 599,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Yakisoba",
+    "net_g": 415,
+    "container_g": 21,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 670
+ },
+ "extra_numbers": [
+  {
+   "value": 400,
+   "unit": "g",
+   "ja": "400g"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-004.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Lawson's \"Tsukimi Garlic Salt Yakisoba,\" a salt yakisoba with a strong kick of garlic, released on August 31, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a large garlic salt yakisoba with a soft-boiled-egg-style topping, full of richness and flavor."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-005.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It costs 599 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-001.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-008.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Microwave it for 3 minutes at 500W. This is after heating."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-010.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Outer film removed."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-015.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. It is brown all over, and the smell of garlic drifts up."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-016.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The toppings are a soft-boiled egg, fried garlic, pickled red ginger, and chashu."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-017.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The vegetables are bean sprouts and cabbage. Chili is sprinkled on too; no detail of junkiness is overlooked."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-018.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite: a delicious, salt-flavored yakisoba loaded with garlic. It is a large portion, but the salt flavor is light, so the chopsticks keep going."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-021.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Halfway through, I recommend changing the taste with the soft-boiled egg. It is a large portion, so without changing the taste gradually with the toppings, it can get monotonous."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-023.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eating fried garlic with noodles."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-024.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eating chashu with noodles... It was quite a filling salt yakisoba. Thinking back, maybe it is a yakisoba leaning a bit toward Jiro style? Big, junky, and somehow good."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-012.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Tsukimi Garlic Salt Yakisoba weighed 415g (container 21g). A yakisoba over 400g is a lot!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-ninniku-shio-yakisoba-009.jpeg",
+   "alt_en": "Tsukimi Garlic Salt Yakisoba: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     670,
+     "kcal"
+    ],
+    [
+     "Protein",
+     22.2,
+     "g"
+    ],
+    [
+     "Fat",
+     17,
+     "g"
+    ],
+    [
+     "Sugars",
+     102.5,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     9.1,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     6.74,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

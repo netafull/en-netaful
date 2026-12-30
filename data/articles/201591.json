@@ -1,0 +1,208 @@
+{
+ "id": 201591,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0201591.html",
+  "date": "2026-04-14T11:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "ごろごろ煮込みチキンカレー"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-gorogoro-simmered-chicken-curry-april-2026",
+ "item_en": "Gorogoro Simmered Chicken Curry",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Gorogoro Simmered Chicken Curry\" Review: 625g, \"Goro-Chiki\" Returns! Still the Best!",
+ "description_en": "Matsuya's legendary curry returns: chunky chicken grilled juicy on an iron plate in Matsuya's addictive, spicy original curry. With large rice it weighed 625g; 890 yen.",
+ "verdict_en": "Yes. Big chicken pieces in a spicy yet sweet, one-of-a-kind Matsuya curry, with chunky onion. The large rice went down easily.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-002.jpeg",
+ "glossary": [],
+ "price": {
+  "yen": 890,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Chicken curry",
+    "net_g": 314,
+    "container_g": 8,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 311,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 625,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 770,
+   "unit": "yen",
+   "ja": "770円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-002.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 1 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Gorogoro Simmered Chicken Curry,\" a legendary curry menu item released on April 14, 2026. The original curry full of chunky chicken was delicious!"
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a very filling plate of chunky chicken, grilled juicy on an iron plate, with an original curry spiced for an addictive heat."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-004.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 2 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Gorogoro Simmered Chicken Curry: 890 yen",
+    "Gorogoro Simmered Chicken Curry (curry only): 770 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-005.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 3 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is (with the lid open)."
+  },
+  {
+   "type": "p",
+   "text": "The rice and curry come in separate containers, but both are the kind usually used for rice. An unusual combination, probably because the curry is full of chunky chicken and generous."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-006.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 4 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Large rice was the same price, so I went large. For \"goro-chiki,\" large is surely the minimum!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-015.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 5 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is the \"Gorogoro Simmered Chicken Curry.\" A deeply colored curry."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-014.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 6 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There are about 6 to 7 pieces of chunky chicken. Literally \"gorogoro (chunky) chicken.\" It has a good, spicy curry aroma."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-021.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 7 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Starting with the chicken: delicious as ever! The big pieces of chicken coated in spicy original curry are so good you could eat any number of them."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-024.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 8 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The original curry, spicy yet with sweetness, is truly Matsuya's one-of-a-kind curry. The combination of chicken and the original curry is the best."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-027.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 9 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I personally like the onions too, cut large and keeping their shape; that has not changed since I first ate it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-031.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 10 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chunky chicken in original curry and rice are a perfect match. Even the large rice went down easily."
+  },
+  {
+   "type": "p",
+   "text": "Rather than as a permanent menu item, maybe it is good that it comes back now and then, putting you in the mood to say, \"Right, let's eat!\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-009.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 11 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Gorogoro Simmered Chicken Curry weighed 314g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsuya-gorochiki-008.jpeg",
+   "alt_en": "Gorogoro Simmered Chicken Curry: photo 12 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 311g (container 8g). By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "The total weight was 625g, a very filling amount!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

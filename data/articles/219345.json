@@ -1,0 +1,256 @@
+{
+ "id": 219345,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0219345.html",
+  "date": "2026-12-16T12:30:00",
+  "chain_ja": "かつや",
+  "item_ja": "タレカツ丼弁当"
+ },
+ "chain": "katsuya",
+ "slug": "katsuya-tare-katsudon-bento",
+ "item_en": "Tare Katsudon Bento",
+ "size_en": "",
+ "title_en": "Katsuya \"Tare Katsudon Bento\" Review: 557g, a Light Sauce That Lets the Fried Food Shine, Plus a New Red Ginger Croquette",
+ "description_en": "Katsuya's Tare Katsudon Bento tops rice with chicken cutlets, fried shrimp, fried squid, and a new red-ginger croquette in a sweet-salty sauce. It weighed 557g; 810 yen at my store.",
+ "verdict_en": "Yes, better than I expected. The sauce is light, so you taste the fried food itself, and the red-ginger croquette is a refreshing new idea.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-001-1.jpg",
+ "glossary": [
+  "katsudon"
+ ],
+ "price": {
+  "yen": 810,
+  "kind": "list",
+  "note_en": "at the store I used; 710 yen with the app's 100 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bento",
+    "net_g": 557,
+    "container_g": 9,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 100,
+   "unit": "yen",
+   "ja": "100円"
+  },
+  {
+   "value": 702,
+   "unit": "yen",
+   "ja": "702円"
+  },
+  {
+   "value": 710,
+   "unit": "yen",
+   "ja": "710円"
+  },
+  {
+   "value": 715,
+   "unit": "yen",
+   "ja": "715円"
+  },
+  {
+   "value": 720,
+   "unit": "yen",
+   "ja": "720円"
+  },
+  {
+   "value": 825,
+   "unit": "yen",
+   "ja": "825円"
+  },
+  {
+   "value": 830,
+   "unit": "yen",
+   "ja": "830円"
+  },
+  {
+   "value": 918,
+   "unit": "yen",
+   "ja": "918円"
+  },
+  {
+   "value": 935,
+   "unit": "yen",
+   "ja": "935円"
+  },
+  {
+   "value": 940,
+   "unit": "yen",
+   "ja": "940円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-001-1.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 1 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Katsuya's \"Tare Katsudon Bento.\" The Tare Katsudon is Katsuya's last fair menu of 2026, a limited-time item released on December 14, 2026."
+  },
+  {
+   "type": "p",
+   "text": "In short, the sauce is restrained so you can enjoy the fried food, and it was better than I expected."
+  },
+  {
+   "type": "h2",
+   "text": "What is Katsuya's Tare Katsudon?"
+  },
+  {
+   "type": "p",
+   "text": "It is a rice bowl with chicken breast cutlets, fried shrimp, fried squid, and the new \"red ginger croquette,\" finished with a sweet-salty special sauce."
+  },
+  {
+   "type": "p",
+   "text": "The red ginger croquette has the tartness and sharp heat of beni shoga (pickled red ginger). Eaten between bites of sauce-soaked cutlet, it refreshes your mouth."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-005-1.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 2 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tare Katsudon: regular stores 825 yen / ticket-machine stores 830 yen",
+    "Tare Katsu Teishoku: regular stores 935 yen / ticket-machine stores 940 yen",
+    "Tare Katsu (a la carte): regular stores 715 yen / ticket-machine stores 720 yen",
+    "Tare Katsudon Bento: regular stores 810 yen / ticket-machine stores 830 yen",
+    "Tare Katsu Bento: regular stores 918 yen / ticket-machine stores 940 yen",
+    "Tare Katsu (a la carte, takeout): regular stores 702 yen / ticket-machine stores 720 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I bought the takeout \"Tare Katsudon Bento.\" With a 100 yen off coupon from the official app, I paid 710 yen (it was 810 yen at the store I went to)."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-004-1.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 3 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Even with the lid on, you can see it is packed with fried food."
+  },
+  {
+   "type": "p",
+   "text": "When people think of tare katsudon, the famous one is from Niigata. Instead of binding it with egg, freshly fried cutlets are dipped in a sweet-savory soy sauce and placed on rice."
+  },
+  {
+   "type": "p",
+   "text": "The sauce katsudon of Fukui and Aizu leads with the tang and spice of Worcester-style sauce. Katsuya's sauce is a soy-based sweet-salty one, so it is closest to Niigata's tare katsudon."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-008.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 4 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. There are two chicken breast cutlets, a fried shrimp, a fried squid, and the red ginger croquette."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-009.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 5 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chicken breast cutlet. Tender and delicious, and big enough to be filling."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-012.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 6 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried shrimp. You get a crunchy, juicy bite with the sauce-soaked coating."
+  },
+  {
+   "type": "p",
+   "text": "I had imagined tare katsu as richer and sweeter. But this one is lighter and restrained."
+  },
+  {
+   "type": "p",
+   "text": "Because the sauce does not overpower, you can enjoy the fried food itself. I might even like it more than just pouring on sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-013.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 7 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried squid. The sauce is restrained here too, so the flavor of the squid comes through."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-011.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 8 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And the red ginger croquette, the highlight I was looking forward to. At first glance, it is a log-shaped croquette."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-014.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 9 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Break it open, and the inside is properly red. I love red ginger tempura, and this croquette is delicious too. The tartness of the ginger is a nice accent, and with a little heat, eating it between the fried items resets your palate. Could this be a new invention!?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-016.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 10 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Even as I kept eating, the sweetness of the sauce never felt heavy. Overall, it was surprisingly better than I expected!"
+  },
+  {
+   "type": "p",
+   "text": "With the coupon, 100 yen off for 710 yen also feels like a good deal these days."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-tarekatsu-006-1.jpg",
+   "alt_en": "Tare Katsudon Bento: photo 11 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It weighed 557g (container 9g). Plenty filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "id": 206332,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0206332.html",
+  "date": "2026-07-09T10:00:00",
+  "chain_ja": "松屋",
+  "item_ja": "やたら牛めし"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-yatara-gyumeshi",
+ "item_en": "Yatara Gyumeshi",
+ "size_en": "Regular",
+ "title_en": "Matsuya \"Yatara Gyumeshi\" Review: 337g, a Summer Gyumeshi Refreshed with Chopped Vegetables from a Shinshu Local Dish",
+ "description_en": "Matsuya's summer gyumeshi tops beef with yatara, its take on a Shinshu (Nagano) local dish of finely chopped vegetables with kelp and dashi. The regular weighed 337g; 650 yen.",
+ "verdict_en": "Yes. Crunchy, refreshing, and summery, and it goes with both beef and rice. A light lunch.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-003.jpeg",
+ "glossary": [
+  "gyumeshi",
+  "yatara",
+  "hamburg"
+ ],
+ "price": {
+  "yen": 650,
+  "kind": "list",
+  "note_en": "regular; 600 yen with an app coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Yatara and beef topping",
+    "net_g": 134,
+    "container_g": 11
+   },
+   {
+    "label_en": "Regular rice",
+    "net_g": 203,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 337,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 200,
+   "unit": "yen",
+   "ja": "200円"
+  },
+  {
+   "value": 600,
+   "unit": "yen",
+   "ja": "600円"
+  },
+  {
+   "value": 620,
+   "unit": "yen",
+   "ja": "620円"
+  },
+  {
+   "value": 630,
+   "unit": "yen",
+   "ja": "630円"
+  },
+  {
+   "value": 730,
+   "unit": "yen",
+   "ja": "730円"
+  },
+  {
+   "value": 820,
+   "unit": "yen",
+   "ja": "820円"
+  },
+  {
+   "value": 830,
+   "unit": "yen",
+   "ja": "830円"
+  },
+  {
+   "value": 870,
+   "unit": "yen",
+   "ja": "870円"
+  },
+  {
+   "value": 1050,
+   "unit": "yen",
+   "ja": "1,050円"
+  },
+  {
+   "value": 1080,
+   "unit": "yen",
+   "ja": "1,080円"
+  },
+  {
+   "value": 1180,
+   "unit": "yen",
+   "ja": "1,180円"
+  },
+  {
+   "value": 1480,
+   "unit": "yen",
+   "ja": "1,480円"
+  },
+  {
+   "value": 1580,
+   "unit": "yen",
+   "ja": "1,580円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-003.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 1 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Yatara Gyumeshi,\" a gyumeshi released on July 7, 2026, that arranges the Shinshu local dish \"yatara\" Matsuya style."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a gyumeshi with a Matsuya-style version of \"yatara,\" a Shinshu local dish. Yatara is a refreshing traditional Shinshu dish of finely chopped summer vegetables mixed with kelp, soy sauce, or other seasonings and served over rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-005-1.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 2 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Yatara Gyumeshi, small: 620 yen",
+    "Yatara Gyumeshi: 650 yen",
+    "Yatara Gyumeshi, large topping: 820 yen",
+    "Yatara Gyumeshi, large: 870 yen",
+    "Yatara Gyumeshi, extra-large: 1,050 yen",
+    "Yatara Japanese-Style Hamburg Teishoku, single: 830 yen",
+    "Yatara Japanese-Style Hamburg Teishoku: 1,180 yen",
+    "Yatara Japanese-Style Hamburg Teishoku, triple: 1,580 yen",
+    "Yatara Japanese-Style Hamburg, single (with rice): 730 yen",
+    "Yatara Japanese-Style Hamburg (with rice): 1,080 yen",
+    "Yatara Japanese-Style Hamburg, triple (with rice): 1,480 yen",
+    "Yatara Japanese-Style Hamburg (a la carte): 630 yen",
+    "Yatara (a la carte): 200 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Yatara Gyumeshi (650 yen).\" With a coupon from the official app, I paid 600 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-001-1.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 3 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-007.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 4 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish. The rice is regular."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-011.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 5 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The yatara is poured over the beef topping. There are various theories about the name \"yatara,\" but some say it comes from being \"chopped yatara (excessively) fine and yatara (excessively) delicious.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-018.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 6 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Put the beef and yatara on the rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-019.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 7 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Matsuya's yatara combines chopped vegetables such as cucumber, eggplant, daikon, and carrot with kelp and dashi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-031.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 8 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eating the gyumeshi with yatara on it, it is so refreshing and delicious!"
+  },
+  {
+   "type": "p",
+   "text": "The crunchy texture and refreshing flavor really make you feel summer. It goes with both the beef and the rice."
+  },
+  {
+   "type": "p",
+   "text": "I thought it resembled Yamagata's \"dashi,\" and looking it up, the original yatara apparently also adds myoga ginger, green chili, and miso-pickled daikon and the like, so Matsuya's version struck me as closer to \"dashi.\""
+  },
+  {
+   "type": "p",
+   "text": "Now I want to try a version with green chili and miso-pickled daikon too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-009.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 9 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The yatara and beef topping weighed 134g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-yatara-008.jpeg",
+   "alt_en": "Yatara Gyumeshi: photo 10 of 10 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The regular rice weighed 203g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 337g, about the size of a light lunch."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

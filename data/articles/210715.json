@@ -1,0 +1,207 @@
+{
+ "id": 210715,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0210715.html",
+  "date": "2026-10-11T13:30:00",
+  "chain_ja": "吉野家",
+  "item_ja": "牛さんま定食"
+ },
+ "chain": "yoshinoya",
+ "slug": "yoshinoya-gyu-sanma-teishoku",
+ "item_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal)",
+ "size_en": "",
+ "title_en": "Yoshinoya \"Gyu Sanma Teishoku\" Review: Hokkaido Saury in the Third Fish Set Meal",
+ "description_en": "Yoshinoya's Gyu Sanma Teishoku pairs a grilled Hokkaido Pacific saury with a small bowl of Yoshinoya's simmered beef, rice, and miso soup. 899 yen.",
+ "verdict_en": "Yes. A properly delicious, fluffy saury with grated daikon, and the beef side makes it a hearty breakfast.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-012.jpeg",
+ "glossary": [
+  "teishoku"
+ ],
+ "price": {
+  "yen": 899,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 680
+ },
+ "extra_numbers": [
+  {
+   "value": 77,
+   "unit": "yen",
+   "ja": "77円"
+  },
+  {
+   "value": 327,
+   "unit": "yen",
+   "ja": "327円"
+  },
+  {
+   "value": 789,
+   "unit": "yen",
+   "ja": "789円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-012.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had Yoshinoya's \"Gyu Sanma Teishoku,\" a set meal with Pacific saury from Hokkaido, released on October 8, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a limited-time fish set meal that lets you enjoy a fragrant, plump, juicy grilled saury and a small bowl of beef simmered in each store with the secret sauce."
+  },
+  {
+   "type": "p",
+   "text": "\"Yoshinoya's Fish Set Meals\" is a series that started in May 2026, and this is the third. The first was hokke (Atka mackerel), the second kinmedai (splendid alfonsino)."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Gyu Sanma Teishoku: 899 yen (grilled saury, small beef bowl, rice, miso soup)",
+    "Sanma Teishoku: 789 yen (grilled saury, rice, miso soup, pickles)",
+    "Sanma (a la carte): 327 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "On the breakfast menu, you can swap the salmon for saury for 77 yen more. Takeout is not available."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-009.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Extra rice and refills are free with set meals, and this time I went large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-014.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A good-sized saury, with grated daikon on the side. Who would have thought you could eat saury at Yoshinoya!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-007.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is also a saury-only set meal, but if you want to eat heartily, I recommend the one with the beef side."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-016.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Saury, saury. The flesh is fluffy; it is properly delicious saury."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-015.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "You can also taste the bitterness of the innards. It is a whole saury, so it is satisfying."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-017.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Grated daikon goes well with saury. Refreshing. The rice keeps going too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-018.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The beef side is the reliable, steady Yoshinoya flavor."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/yoshinoya-sanma-019.jpeg",
+   "alt_en": "Gyu Sanma Teishoku (Beef and Saury Set Meal): photo 9 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fat is sweet, and it keeps the rice going too."
+  },
+  {
+   "type": "p",
+   "text": "Actually, it was breakfast, so saury alone with a regular rice would have been fine... but adding the beef and going large was the right call!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     680,
+     "kcal"
+    ],
+    [
+     "Protein",
+     31.6,
+     "g"
+    ],
+    [
+     "Fat",
+     23.3,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     89,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

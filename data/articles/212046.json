@@ -1,0 +1,277 @@
+{
+ "id": 212046,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0212046.html",
+  "date": "2026-11-04T15:30:00",
+  "chain_ja": "KFC",
+  "item_ja": "ケンタライスBOX"
+ },
+ "chain": "kfc",
+ "slug": "kfc-kenta-rice-box",
+ "item_en": "Kenta Rice Box",
+ "size_en": "",
+ "title_en": "KFC \"Kenta Rice Box\" Review: 305g, Sweet-Salty Chicken over Rice, but Is 790 Yen Worth It?",
+ "description_en": "KFC Japan's Kenta Rice Box tops chicken-dashi rice with cut boneless Original Chicken, cabbage, and teriyaki sauce. It weighed 305g; 790 yen at my store.",
+ "verdict_en": "Tasty, yes: the sweet-salty chicken goes well with rice. But about 300g for 790 yen felt a little expensive.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-006.jpg",
+ "glossary": [],
+ "price": {
+  "yen": 790,
+  "kind": "list",
+  "note_en": "at the store I used; from 690 yen depending on the store"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Rice box",
+    "net_g": 305,
+    "container_g": 24
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 562
+ },
+ "extra_numbers": [
+  {
+   "value": 121,
+   "unit": "g",
+   "ja": "121g"
+  },
+  {
+   "value": 180,
+   "unit": "g",
+   "ja": "180g"
+  },
+  {
+   "value": 200,
+   "unit": "g",
+   "ja": "200g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 350,
+   "unit": "yen",
+   "ja": "350円"
+  },
+  {
+   "value": 690,
+   "unit": "yen",
+   "ja": "690円"
+  },
+  {
+   "value": 880,
+   "unit": "yen",
+   "ja": "880円"
+  },
+  {
+   "value": 930,
+   "unit": "yen",
+   "ja": "930円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-006.jpg",
+   "alt_en": "Kenta Rice Box: photo 1 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had KFC's \"Kenta Rice Box,\" a rice dish released on November 4, 2026: rice cooked in chicken dashi topped with boneless chicken and cabbage."
+  },
+  {
+   "type": "p",
+   "text": "In short, the sweet-salty chicken went well with the rice and was tasty, but I felt about 300g for 790 yen was a bit expensive."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Kenta Rice Box?"
+  },
+  {
+   "type": "p",
+   "text": "It is Japanese rice cooked with chicken dashi and chicken, topped with bite-size pieces of \"Boneless Original Chicken\" and cabbage, with a soy-flavored teriyaki sauce. The concept is \"KFC you eat with chopsticks,\" with rice."
+  },
+  {
+   "type": "p",
+   "text": "It costs from 690 yen, varying by store. It was 790 yen at the store where I bought it."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Kenta Rice Box: from 690 yen",
+    "Kenta Rice Box Combo (Kenta Rice Box and a medium drink): from 930 yen",
+    "Kenta Rice Box Lunch Combo (Kenta Rice Box and a medium drink): from 880 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "It is sold at 62 stores in Kanto (Tokyo, Kanagawa, Saitama, Chiba) and Kansai (Osaka, Hyogo), in limited quantities, until sold out. Check the official site for store details."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-003.jpg",
+   "alt_en": "Kenta Rice Box: photo 2 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is, in a paper box with a big KFC logo."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-007.jpg",
+   "alt_en": "Kenta Rice Box: photo 3 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I measured the container: about 10cm x 8.5cm. Smaller than I expected."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-012.jpg",
+   "alt_en": "Kenta Rice Box: photo 4 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Open the lid, and the cut chicken sits right on top."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-014.jpg",
+   "alt_en": "Kenta Rice Box: photo 5 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chicken is covered in soy-flavored teriyaki sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-016.jpg",
+   "alt_en": "Kenta Rice Box: photo 6 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Taking the chicken out onto a plate, it was cut into three pieces."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-017.jpg",
+   "alt_en": "Kenta Rice Box: photo 7 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Under the chicken is shredded cabbage. The composition is very simple: rice, cabbage, chicken."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-020.jpg",
+   "alt_en": "Kenta Rice Box: photo 8 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Under the cabbage is the rice cooked in chicken dashi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-022.jpg",
+   "alt_en": "Kenta Rice Box: photo 9 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice also has the same sauce as the chicken, so the dashi and sauce make it easy to eat."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-023.jpg",
+   "alt_en": "Kenta Rice Box: photo 10 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chicken is \"Boneless Original Chicken,\" made from a whole chicken thigh, cut to be easy to eat. The sweet-salty soy teriyaki sauce goes well with rice, and I thought the seasoning was well thought out."
+  },
+  {
+   "type": "p",
+   "text": "It is meant as a quick, easy meal eaten with chopsticks, for a busy lunch or dinner after work, and I could indeed eat it quickly. Not getting my hands dirty was nice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-010.jpg",
+   "alt_en": "Kenta Rice Box: photo 11 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Kenta Rice Box weighed 305g (container 24g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-rice-box-015.jpg",
+   "alt_en": "Kenta Rice Box: photo 12 of 12 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chicken alone weighed 121g. The rice was about 180g, about one ordinary bowl of rice. For reference, Matsuya's regular rice is about 200g, and by feel, it was a little less than a regular gyudon."
+  },
+  {
+   "type": "p",
+   "text": "This \"Boneless Original Chicken\" is sold on its own for 350 yen. The seasoning was clever and tasty, but about 300g for 790 yen felt a little expensive..."
+  },
+  {
+   "type": "p",
+   "text": "At a similar price, there is also 7-Eleven's \"CAFE BOX,\" with more sides and more volume. They cannot be compared directly, but for takeout, 7-Eleven looks like a strong rival."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     562,
+     "kcal"
+    ],
+    [
+     "Protein",
+     23.9,
+     "g"
+    ],
+    [
+     "Fat",
+     20.4,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     68,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

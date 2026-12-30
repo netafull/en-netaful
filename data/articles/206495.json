@@ -1,0 +1,185 @@
+{
+ "id": 206495,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0206495.html",
+  "date": "2026-07-11T15:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "スパイシーピザパン"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-spicy-pizza-bread",
+ "item_en": "Spicy Pizza Bread",
+ "size_en": "",
+ "title_en": "7-Eleven \"Spicy Pizza Bread\" Review: 121g, Satisfying for 213 Yen, with an Addictive Spicy Sauce",
+ "description_en": "7-Eleven Japan's Spicy Pizza Bread tops fluffy bread with a spicy tomato sauce and plenty of ham and bacon. It weighed 121g and costs 213 yen.",
+ "verdict_en": "Yes. More toppings and more heat than expected, a tasty spicy tomato sauce, and a big size that suits breakfast.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-006.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 213,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bread",
+    "net_g": 121,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 361
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-006.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Spicy Pizza Bread,\" a pizza bread released on July 7, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a savory bread with spicy tomato sauce and plenty of ham and bacon on fluffy bread."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-005.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, Kinki, Chugoku, and Shikoku, and costs 213 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-002.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-012.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-014.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is more tomato sauce, ham, and bacon on it than I expected."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-017.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The cross-section looks like this. The pizza toppings sit on the bread."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-021.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite, and it is spicier than I imagined. Still only mildly spicy, but this spicy tomato sauce is quite tasty. You taste the ham and bacon well too."
+  },
+  {
+   "type": "p",
+   "text": "Above all, it is big and filling. I picked it up in the store thinking \"oh, it is bigger than I thought,\" and it was the perfect amount for breakfast. At this size, 213 yen makes sense."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-008.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Spicy Pizza Bread weighed 121g (container 4g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-spicy-pizza-007.jpeg",
+   "alt_en": "Spicy Pizza Bread: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     361,
+     "kcal"
+    ],
+    [
+     "Protein",
+     11.3,
+     "g"
+    ],
+    [
+     "Fat",
+     13.7,
+     "g"
+    ],
+    [
+     "Sugars",
+     47,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.5,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

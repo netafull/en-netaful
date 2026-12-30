@@ -1,0 +1,177 @@
+{
+ "id": 212295,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0212295.html",
+  "date": "2026-11-08T14:00:00",
+  "chain_ja": "KFC",
+  "item_ja": "てりやきツイスター"
+ },
+ "chain": "kfc",
+ "slug": "kfc-teriyaki-twister",
+ "item_en": "Teriyaki Twister",
+ "size_en": "",
+ "title_en": "KFC \"Teriyaki Twister\" Review: 139g, a Chewy Tortilla I Might Like Better Than the Burgers",
+ "description_en": "KFC Japan's Teriyaki Twister wraps Colonel's Crispy chicken, vegetables, mayo sauce, and a renewed peppery teriyaki sauce in a tortilla. It weighed 139g and costs 390 yen.",
+ "verdict_en": "Yes. The tortilla is chewy and delicious, and the balance is good. I might like it more than the burgers.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-004.jpg",
+ "glossary": [],
+ "price": {
+  "yen": 390,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Twister",
+    "net_g": 139,
+    "container_g": 3,
+    "container_label_en": "wrapper"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 360
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-004.jpg",
+   "alt_en": "Teriyaki Twister: photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had Kentucky Fried Chicken (KFC)'s \"Teriyaki Twister,\" a KFC staple of Colonel's Crispy chicken and vegetables wrapped in a tortilla."
+  },
+  {
+   "type": "p",
+   "text": "In short, the chewy tortilla is delicious, and I might like it more than the burgers."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Teriyaki Twister?"
+  },
+  {
+   "type": "p",
+   "text": "It is Colonel's Crispy chicken, vegetables, a special mayo sauce, and KFC's original teriyaki sauce wrapped in a tortilla. It has been a staple since around 2021."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-007.jpg",
+   "alt_en": "Teriyaki Twister: photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With this renewal, the teriyaki sauce became a deeper sauce with a peppery kick. It costs 390 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-002.jpg",
+   "alt_en": "Teriyaki Twister: photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-005.jpg",
+   "alt_en": "Teriyaki Twister: photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Unwrap it, and out comes the twister rolled in a tortilla."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-009.jpg",
+   "alt_en": "Teriyaki Twister: photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cut in half, there is Colonel's Crispy chicken and lettuce, plus mayo and sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-012.jpg",
+   "alt_en": "Teriyaki Twister: photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tortilla is chewy and delicious. The sweetness of the teriyaki sauce suits the crisp vegetables."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-014.jpg",
+   "alt_en": "Teriyaki Twister: photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Colonel's Crispy stays crunchy, and with the mellow mayo sauce, the overall balance is good."
+  },
+  {
+   "type": "p",
+   "text": "Personally, I might like it even more than the burgers. Twisters really are delicious!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/kfc-twister-teriyaki-001.jpg",
+   "alt_en": "Teriyaki Twister: photo 8 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Teriyaki Twister weighed 139g (wrapper 3g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     360,
+     "kcal"
+    ],
+    [
+     "Protein",
+     11.2,
+     "g"
+    ],
+    [
+     "Fat",
+     19.1,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     35.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

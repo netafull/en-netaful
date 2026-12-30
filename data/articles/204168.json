@@ -1,0 +1,154 @@
+{
+ "id": 204168,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0204168.html",
+  "date": "2026-05-09T07:15:00",
+  "chain_ja": "セブン",
+  "item_ja": "ずっしりデニッシュ りんご"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-zusshiri-danish-apple",
+ "item_en": "Zusshiri Danish Apple",
+ "size_en": "",
+ "title_en": "7-Eleven \"Zusshiri Danish Apple\" Review: This Heavy for 127 Yen! Very Filling",
+ "description_en": "7-Eleven Japan's \"zusshiri\" (hefty) Danish wraps apple jam with diced apple in a dense Danish dough. 127 yen.",
+ "verdict_en": "Yes, recommended for apple jam lovers. Moist, soft dough and crisp diced apple, with real heft for the price.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-005.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 127,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 402
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-005.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Zusshiri Danish Apple,\" a sweet bread known for its heft and filling volume, released on April 7, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a sweet bread of dense Danish dough wrapped around apple jam and baked."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-004.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, Kinki, Chugoku, Shikoku, and Kyushu, and costs 127 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-001.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-007.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate it on a business trip so I did not weigh it, but as the name says, it felt heavy in my hand."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-008.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Yet it costs 127 yen, a sweet bread with volume at an easy price."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-010.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is plenty of apple jam inside too. Eating it, you enjoy the moist, soft Danish dough and the crisp texture and flavor of apple jam with diced apple."
+  },
+  {
+   "type": "p",
+   "text": "I recommend this for apple jam lovers!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/711-zussiri-ringo-003.jpeg",
+   "alt_en": "Zusshiri Danish Apple: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     402,
+     "kcal"
+    ],
+    [
+     "Protein",
+     7,
+     "g"
+    ],
+    [
+     "Fat",
+     17.4,
+     "g"
+    ],
+    [
+     "Sugars",
+     53.4,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "id": 206483,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0206483.html",
+  "date": "2026-07-11T12:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "生姜焼き定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-shogayaki-teishoku",
+ "item_en": "Shogayaki Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Shogayaki Teishoku\" Review: 450g, the Classic Is Back with a Big Garlic Punch!",
+ "description_en": "Matsuya's Shogayaki Teishoku, juicy pork in a sharp ginger sauce, returned to the regular menu with plenty of garlic. With large rice it weighed 450g; 850 yen.",
+ "verdict_en": "Yes, a lot of punch. Matsuya's shogayaki is all ginger and garlic, and with mayonnaise it is almost too much, in a good way.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-006.jpeg",
+ "glossary": [
+  "teishoku",
+  "shogayaki"
+ ],
+ "price": {
+  "yen": 850,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Shogayaki",
+    "net_g": 159,
+    "container_g": 11
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 291,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 450,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 790,
+   "unit": "yen",
+   "ja": "790円"
+  },
+  {
+   "value": 1280,
+   "unit": "yen",
+   "ja": "1,280円"
+  },
+  {
+   "value": 1340,
+   "unit": "yen",
+   "ja": "1,340円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-006.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Shogayaki Teishoku,\" which returned as a regular menu item on July 7, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a long-time fan favorite: juicy pork with a special sauce with the sharpness of ginger."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-004.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Shogayaki Teishoku: 850 yen",
+    "Shogayaki Teishoku, double: 1,340 yen",
+    "Shogayaki (with rice): 790 yen",
+    "Shogayaki, double (with rice): 1,280 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I tried the \"Shogayaki Teishoku (850 yen)\" with fresh salad."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-003-1.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-008.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish. Large rice was the same price, so I went large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-011.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Pork grilled quickly on an iron plate to seal in the aroma."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-012.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It was takeout, so naturally it was not piping hot, but?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-017.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Even so, pork shogayaki is delicious! Too delicious!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-019.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Honestly, this is Matsuya's shogayaki. The garlic is incredible. On the drive home, the car filled with the smell of garlic until I could no longer smell it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-022.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "So the rice goes fast!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-023.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plus this time, it comes with mayonnaise."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-026.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Pork with a sharp kick of ginger and garlic, dipped in plenty of mayonnaise... way too much punch!!"
+  },
+  {
+   "type": "p",
+   "text": "Shogayaki is pork and onion, and I thought it was a fair amount; it was quite a lot."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-013.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The shogayaki weighed 159g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-shougayaki-014.jpeg",
+   "alt_en": "Shogayaki Teishoku: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 291g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was about 450g, plenty filling. I was satisfied that I had properly eaten pork. When you cannot decide what to eat, shogayaki is a good choice."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

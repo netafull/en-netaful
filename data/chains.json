@@ -1,0 +1,291 @@
+{
+  "matsuya": {
+    "name_en": "Matsuya",
+    "name_ja": "松屋",
+    "kind": "restaurant",
+    "description_en": "Matsuya is one of Japan's major beef bowl chains, run by Matsuya Foods. Its signature dish is gyumeshi (thinly sliced beef and onions simmered in a sweet-savory sauce, served over rice), and it also serves a wide range of teishoku (set meals). In stores you usually order at a ticket machine or tablet.",
+    "aliases_ja": [
+      "松屋"
+    ]
+  },
+  "matsunoya": {
+    "name_en": "Matsunoya",
+    "name_ja": "松のや",
+    "kind": "restaurant",
+    "description_en": "Matsunoya is a tonkatsu chain run by Matsuya Foods, the company behind Matsuya. It specializes in katsu (breaded, deep-fried pork cutlets) and other fried dishes, usually served as teishoku with rice and shredded cabbage.",
+    "aliases_ja": [
+      "松のや"
+    ]
+  },
+  "yoshinoya": {
+    "name_en": "Yoshinoya",
+    "name_ja": "吉野家",
+    "kind": "restaurant",
+    "description_en": "Yoshinoya is one of Japan's best-known gyudon (beef bowl) chains. Alongside its beef bowls, it regularly adds limited-time seasonal dishes.",
+    "aliases_ja": [
+      "吉野家"
+    ]
+  },
+  "sukiya": {
+    "name_en": "Sukiya",
+    "name_ja": "すき家",
+    "kind": "restaurant",
+    "description_en": "Sukiya is one of Japan's major gyudon (beef bowl) chains, known for its many topping variations on the basic beef bowl.",
+    "aliases_ja": [
+      "すき家"
+    ]
+  },
+  "katsuya": {
+    "name_en": "Katsuya",
+    "name_ja": "かつや",
+    "kind": "restaurant",
+    "description_en": "Katsuya is a Japanese chain specializing in katsudon (a pork cutlet over rice) and other katsu dishes, with frequent limited-time menus.",
+    "aliases_ja": [
+      "かつや"
+    ]
+  },
+  "karayama": {
+    "name_en": "Karayama",
+    "name_ja": "からやま",
+    "kind": "restaurant",
+    "description_en": "Karayama is a Japanese chain specializing in karaage (Japanese-style fried chicken), served as set meals or by the piece.",
+    "aliases_ja": [
+      "からやま"
+    ]
+  },
+  "seven-eleven": {
+    "name_en": "7-Eleven",
+    "name_ja": "セブン-イレブン",
+    "kind": "konbini",
+    "description_en": "7-Eleven is one of Japan's largest konbini (convenience store) chains. Japanese konbini sell fresh bread, bento, noodles, and desserts, and new items appear constantly.",
+    "aliases_ja": [
+      "セブン",
+      "セブン-イレブン",
+      "セブンイレブン"
+    ]
+  },
+  "familymart": {
+    "name_en": "FamilyMart",
+    "name_ja": "ファミリーマート",
+    "kind": "konbini",
+    "description_en": "FamilyMart is one of Japan's major konbini (convenience store) chains, with its own lineup of bread, bento, noodles, and desserts.",
+    "aliases_ja": [
+      "ファミマ",
+      "ファミリーマート"
+    ]
+  },
+  "lawson": {
+    "name_en": "Lawson",
+    "name_ja": "ローソン",
+    "kind": "konbini",
+    "description_en": "Lawson is one of Japan's major konbini (convenience store) chains, with its own lineup of bread, bento, noodles, and desserts.",
+    "aliases_ja": [
+      "ローソン"
+    ]
+  },
+  "mcdonalds": {
+    "name_en": "McDonald's",
+    "name_ja": "マクドナルド",
+    "kind": "restaurant",
+    "description_en": "McDonald's Japan runs thousands of restaurants across the country, and its menu includes Japan-only burgers and seasonal limited-time items.",
+    "aliases_ja": [
+      "マクドナルド",
+      "マック"
+    ]
+  },
+  "kfc": {
+    "name_en": "KFC",
+    "name_ja": "ケンタッキーフライドチキン",
+    "kind": "restaurant",
+    "description_en": "KFC (Kentucky Fried Chicken) is a major fried-chicken chain in Japan, where it is also famous as a Christmas dinner tradition.",
+    "aliases_ja": [
+      "KFC",
+      "ケンタッキー"
+    ]
+  },
+  "burger-king": {
+    "name_en": "Burger King",
+    "name_ja": "バーガーキング",
+    "kind": "restaurant",
+    "description_en": "Burger King operates in Japan with its flame-grilled Whopper burgers, plus Japan-only and seasonal limited editions.",
+    "aliases_ja": [
+      "バーガーキング"
+    ]
+  },
+  "mister-donut": {
+    "name_en": "Mister Donut",
+    "name_ja": "ミスタードーナツ",
+    "kind": "restaurant",
+    "description_en": "Mister Donut (often called \"Misdo\") is Japan's best-known doughnut chain, with frequent seasonal and collaboration doughnuts.",
+    "aliases_ja": [
+      "ミスタードーナツ",
+      "ミスド"
+    ]
+  },
+  "ministop": {
+    "name_en": "Ministop",
+    "name_ja": "ミニストップ",
+    "kind": "konbini",
+    "description_en": "Ministop is a Japanese konbini (convenience store) chain known for its in-store counter food and soft-serve ice cream.",
+    "aliases_ja": [
+      "ミニストップ"
+    ]
+  },
+  "lawson-store-100": {
+    "name_en": "Lawson Store 100",
+    "name_ja": "ローソンストア100",
+    "kind": "konbini",
+    "description_en": "Lawson Store 100 is a Lawson-group convenience store format where many items are sold at a fixed low price.",
+    "aliases_ja": [
+      "ローソンストア100"
+    ]
+  },
+  "hidakaya": {
+    "name_en": "Hidakaya",
+    "name_ja": "日高屋",
+    "kind": "restaurant",
+    "description_en": "Hidakaya is an inexpensive Chinese-style ramen and set-meal chain, found mainly around train stations in the Tokyo area.",
+    "aliases_ja": [
+      "日高屋"
+    ]
+  },
+  "fuji-soba": {
+    "name_en": "Fuji Soba",
+    "name_ja": "富士そば",
+    "kind": "restaurant",
+    "description_en": "Fuji Soba is a quick-service soba and udon noodle chain in the Tokyo area. Some branches have their own branch-only menu items.",
+    "aliases_ja": [
+      "富士そば",
+      "名代 富士そば"
+    ]
+  },
+  "kourakuen": {
+    "name_en": "Kourakuen",
+    "name_ja": "幸楽苑",
+    "kind": "restaurant",
+    "description_en": "Kourakuen is a ramen chain based in Fukushima Prefecture that serves ramen, gyoza and other Chinese-style dishes.",
+    "aliases_ja": [
+      "幸楽苑"
+    ]
+  },
+  "gusto": {
+    "name_en": "Gusto",
+    "name_ja": "ガスト",
+    "kind": "restaurant",
+    "description_en": "Gusto is one of Japan's major family-restaurant chains, run by the Skylark group, with a wide menu of Western and Japanese dishes.",
+    "aliases_ja": [
+      "ガスト"
+    ]
+  },
+  "nissin": {
+    "name_en": "Nissin",
+    "name_ja": "日清食品",
+    "kind": "maker",
+    "description_en": "Nissin Foods is the Japanese instant-noodle maker behind Cup Noodle, Donbei, and U.F.O. instant yakisoba.",
+    "aliases_ja": [
+      "日清",
+      "日清食品"
+    ]
+  },
+  "maruchan": {
+    "name_en": "Maruchan",
+    "name_ja": "マルちゃん",
+    "kind": "maker",
+    "description_en": "Maruchan is the instant-noodle brand of Toyo Suisan. Its Akai Kitsune and Midori no Tanuki cup noodles are long-running favorites in Japan.",
+    "aliases_ja": [
+      "マルちゃん"
+    ]
+  },
+  "sapporo-ichiban": {
+    "name_en": "Sapporo Ichiban",
+    "name_ja": "サッポロ一番",
+    "kind": "maker",
+    "description_en": "Sapporo Ichiban is the instant-noodle brand of Sanyo Foods, known for its packet ramen and many collaboration cup noodles.",
+    "aliases_ja": [
+      "サッポロ一番"
+    ]
+  },
+  "kaldi": {
+    "name_en": "KALDI Coffee Farm",
+    "name_ja": "カルディ",
+    "kind": "shop",
+    "description_en": "KALDI Coffee Farm is a Japanese chain of coffee and imported-food shops that also sells its own original foods and seasonings.",
+    "aliases_ja": [
+      "KALDI",
+      "カルディ"
+    ]
+  },
+  "takano-foods": {
+    "name_en": "Takano Foods",
+    "name_ja": "タカノフーズ",
+    "kind": "maker",
+    "description_en": "Takano Foods is a Japanese food maker best known for its Okame natto (fermented soybeans).",
+    "aliases_ja": [
+      "タカノフーズ"
+    ]
+  },
+  "nagatanien": {
+    "name_en": "Nagatanien",
+    "name_ja": "永谷園",
+    "kind": "maker",
+    "description_en": "Nagatanien is a Japanese food maker known for instant soups, ochazuke rice seasonings and other quick foods.",
+    "aliases_ja": [
+      "永谷園"
+    ]
+  },
+  "topvalu": {
+    "name_en": "Topvalu",
+    "name_ja": "トップバリュ",
+    "kind": "maker",
+    "description_en": "Topvalu is the private-label brand of the AEON retail group, sold in AEON supermarkets and group stores.",
+    "aliases_ja": [
+      "トップバリュ"
+    ]
+  },
+  "sapporo-breweries": {
+    "name_en": "Sapporo Breweries",
+    "name_ja": "サッポロビール",
+    "kind": "maker",
+    "description_en": "Sapporo Breweries is one of Japan's major beer companies, which also makes chu-hi and other drinks.",
+    "aliases_ja": [
+      "サッポロ",
+      "サッポロビール"
+    ]
+  },
+  "suntory": {
+    "name_en": "Suntory",
+    "name_ja": "サントリー",
+    "kind": "maker",
+    "description_en": "Suntory is a major Japanese drinks company. Its Kinmugi is one of its long-selling beer-style drinks.",
+    "aliases_ja": [
+      "サントリー"
+    ]
+  },
+  "nagasaki": {
+    "name_en": "Nagasaki local food",
+    "name_ja": "長崎",
+    "kind": "local",
+    "description_en": "Local specialties and restaurants found on a trip to Nagasaki Prefecture in Kyushu, from Sasebo burgers to Omura sushi.",
+    "aliases_ja": [
+      "長崎"
+    ]
+  },
+  "go-go-curry": {
+    "name_en": "Go Go Curry",
+    "name_ja": "ゴーゴーカレー",
+    "kind": "restaurant",
+    "description_en": "Go Go Curry is a curry chain from Kanazawa, Ishikawa, known for thick, dark \"Kanazawa curry\" served with shredded cabbage and eaten with a fork. It also sells retort-pouch versions.",
+    "aliases_ja": [
+      "ゴーゴーカレー"
+    ]
+  },
+  "sanyo-foods": {
+    "name_en": "Sanyo Foods",
+    "name_ja": "サンヨー食品",
+    "kind": "maker",
+    "description_en": "Sanyo Foods is the Japanese instant-noodle maker behind Sapporo Ichiban, which also makes cup noodles supervised by famous ramen shops.",
+    "aliases_ja": [
+      "サンヨー食品"
+    ]
+  }
+}

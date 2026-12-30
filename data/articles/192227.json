@@ -1,0 +1,131 @@
+{
+ "id": 192227,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0192227.html",
+  "date": "2026-02-25T12:30:00",
+  "chain_ja": "ミスタードーナツ",
+  "item_ja": "ミスド×ゴディバ"
+ },
+ "chain": "mister-donut",
+ "slug": "mister-donut-godiva-deux-chocolat-pie",
+ "item_en": "Deux Chocolat Pie",
+ "size_en": "",
+ "title_en": "Mister Donut x Godiva \"Deux Chocolat Pie\" Review: I Tried the Jointly Developed Pie",
+ "description_en": "Mister Donut, marking 55 years in Japan, and Godiva, marking 100 years, jointly developed five donuts. The Deux Chocolat Pie layers chocolate pie dough with bitter chocolate. 367 yen.",
+ "verdict_en": "Yes. Flaky like a Danish yet moist, with bitter chocolate that goes on and on; hefty and filling.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/misdo-godiva-004.jpeg",
+ "glossary": [],
+ "price": {
+  "yen": 367,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 270,
+   "unit": "yen",
+   "ja": "270円"
+  },
+  {
+   "value": 291,
+   "unit": "yen",
+   "ja": "291円"
+  },
+  {
+   "value": 345,
+   "unit": "yen",
+   "ja": "345円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/misdo-godiva-004.jpeg",
+   "alt_en": "Deux Chocolat Pie: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Mister Donut's \"Deux Chocolat Pie,\" a donut jointly developed by Mister Donut, marking 55 years since its founding in Japan, and Godiva, marking 100 years since its founding. It is one of 5 varieties."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "The \"Misdo x Godiva\" products went on sale on January 9, 2026, and were scheduled to end in turn around mid-February, but there still seems to be stock."
+  },
+  {
+   "type": "p",
+   "text": "This time I ate a \"Deux Chocolat Pie\" I received as a gift."
+  },
+  {
+   "type": "p",
+   "text": "The prices are as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Nama Chocolat French Caramel Praline: 291 yen",
+    "Nama Chocolat French Noir: 270 yen",
+    "Truffle Chocolat Donut Praline: 345 yen",
+    "Truffle Chocolat Donut Noir: 345 yen",
+    "Deux Chocolat Pie: 367 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/misdo-godiva-003.jpeg",
+   "alt_en": "Deux Chocolat Pie: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/misdo-godiva-010.jpeg",
+   "alt_en": "Deux Chocolat Pie: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here is its size in my hand. It feels heftier than it looks, perhaps because it is thick."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/misdo-godiva-008.jpeg",
+   "alt_en": "Deux Chocolat Pie: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "From the side, the chocolate pie dough is layered."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/misdo-godiva-015.jpeg",
+   "alt_en": "Deux Chocolat Pie: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite: a flaky texture like a Danish, yet moist too. The chocolate has a bitter flavor, a chocolate taste that goes on forever."
+  },
+  {
+   "type": "p",
+   "text": "It is hefty, so it was filling too. I fully enjoyed the delicious chocolate and the delicious flaky dough."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  }
+ ]
+}

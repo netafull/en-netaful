@@ -1,0 +1,198 @@
+{
+ "id": 193873,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0193873.html",
+  "date": "2026-04-05T13:30:00",
+  "chain_ja": "松のや",
+  "item_ja": "大麦豚ロースかつ"
+ },
+ "chain": "matsunoya",
+ "slug": "matsunoya-barley-pork-loin-katsu-25-percent-more",
+ "item_en": "\"Barley Pork\" Pork Loin Katsu Teishoku",
+ "size_en": "",
+ "title_en": "Matsunoya \"Barley Pork Loin Katsu\" Review: 25% More, 100g! This Satisfying for 750 Yen Is Too Strong!",
+ "description_en": "For its 25th anniversary, Matsunoya's main pork loin katsu uses Canadian barley-fed pork and is 25% larger at 100g for a limited time, served with red salt. The set meal costs 750 yen.",
+ "verdict_en": "Yes. Fine, tender meat with sweet fat that is delicious with just salt, and filling at 100g; amazing value at 750 yen.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-canada-katsu-001.jpeg",
+ "glossary": [
+  "teishoku",
+  "tonkatsu",
+  "karaage",
+  "furai",
+  "katsudon"
+ ],
+ "price": {
+  "yen": 750,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 100,
+   "unit": "g",
+   "ja": "100g"
+  },
+  {
+   "value": 450,
+   "unit": "yen",
+   "ja": "450円"
+  },
+  {
+   "value": 590,
+   "unit": "yen",
+   "ja": "590円"
+  },
+  {
+   "value": 630,
+   "unit": "yen",
+   "ja": "630円"
+  },
+  {
+   "value": 850,
+   "unit": "yen",
+   "ja": "850円"
+  },
+  {
+   "value": 1030,
+   "unit": "yen",
+   "ja": "1,030円"
+  },
+  {
+   "value": 1050,
+   "unit": "yen",
+   "ja": "1,050円"
+  },
+  {
+   "value": 1190,
+   "unit": "yen",
+   "ja": "1,190円"
+  },
+  {
+   "value": 1290,
+   "unit": "yen",
+   "ja": "1,290円"
+  },
+  {
+   "value": 1720,
+   "unit": "yen",
+   "ja": "1,720円"
+  },
+  {
+   "value": 1800,
+   "unit": "yen",
+   "ja": "1,800円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-canada-katsu-001.jpeg",
+   "alt_en": "\"Barley Pork\" Pork Loin Katsu Teishoku: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsunoya's \"Barley Pork Loin Katsu,\" a pork loin katsu for Matsunoya's 25th anniversary, released on April 1, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a pork loin katsu made with \"Canadian barley-fed pork,\" known for its sweet fat and fine, tender meat."
+  },
+  {
+   "type": "p",
+   "text": "As the first part of Matsunoya's 25th anniversary, its main pork loin katsu has been upgraded for a limited time, 25% larger at 100g."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "\"Barley Pork\" Pork Loin Katsu Teishoku: 750 yen",
+    "\"Barley Pork\" Oni-Oroshi Ponzu Pork Loin Katsu Teishoku: 850 yen",
+    "\"Barley Pork\" Miso Pork Loin Katsu Teishoku: 850 yen",
+    "\"Barley Pork\" Double Pork Loin Katsu Teishoku: 1,190 yen",
+    "\"Barley Pork\" Miso Double Pork Loin Katsu Teishoku: 1,290 yen",
+    "\"Barley Pork\" Oni-Oroshi Ponzu Double Pork Loin Katsu Teishoku: 1,290 yen",
+    "\"Barley Pork\" Pork Loin Katsu & 1 Fried Shrimp Teishoku: 1,050 yen",
+    "\"Barley Pork\" Pork Loin Katsu & 2 Fried Shrimp Teishoku: 1,290 yen",
+    "\"Barley Pork\" Pork Loin Katsu & 1 Chicken Tender Katsu Teishoku: 1,030 yen",
+    "\"Barley Pork\" Pork Loin Katsu & 2 Chicken Tender Katsu Teishoku: 1,190 yen",
+    "\"Barley Pork\" Pork Loin Katsu & Karaage Teishoku: 1,050 yen",
+    "\"Barley Pork\" Pork Loin Katsudon: 750 yen",
+    "\"Barley Pork\" Miso Pork Loin Katsudon: 750 yen",
+    "\"Barley Pork\" Value Breakfast Pork Loin Katsu Teishoku: 590 yen",
+    "\"Barley Pork\" Value Breakfast Pork Loin Katsu Teishoku (with small side dish): 630 yen",
+    "Bulk buy (2 Pork Loin Katsu Teishoku, 1 Authentic Karaage Teishoku): 1,720 yen",
+    "Bulk buy (2 Pork Loin Katsudon, 1 Miso Pork Loin Katsudon): 1,800 yen",
+    "\"Barley Pork\" Pork Loin Katsu (katsu only): 450 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "p",
+   "text": "This time I had the \"Barley Pork\" Pork Loin Katsu Teishoku. A pork loin katsu set meal for 750 yen these days really feels cheap."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-canada-katsu-008.jpeg",
+   "alt_en": "\"Barley Pork\" Pork Loin Katsu Teishoku: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The set meal comes with \"red salt\" to bring out the potential of the ingredients."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-canada-katsu-007.jpeg",
+   "alt_en": "\"Barley Pork\" Pork Loin Katsu Teishoku: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Barley Pork Loin Katsu,\" 25% larger at 100g. A solid size."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-canada-katsu-003.jpeg",
+   "alt_en": "\"Barley Pork\" Pork Loin Katsu Teishoku: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A pork loin katsu with plenty of fat."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-canada-katsu-004.jpeg",
+   "alt_en": "\"Barley Pork\" Pork Loin Katsu Teishoku: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A pork loin katsu that is delicious with salt, for 750 yen, is a surprise and a joy. Eating it, the fine meat is tender, and you taste the sweetness of the fat; a truly delicious pork loin katsu."
+  },
+  {
+   "type": "p",
+   "text": "100g is filling too. Large rice was the same price, so I went large, but it was almost too much."
+  },
+  {
+   "type": "p",
+   "text": "Again, this pork loin katsu for 750 yen is amazing!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

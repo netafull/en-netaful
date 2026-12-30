@@ -1,0 +1,176 @@
+{
+ "id": 210317,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/conbini-meshi/0210317.html",
+  "date": "2026-10-04T11:00:00",
+  "chain_ja": "ファミマ",
+  "item_ja": "クレープシフォンケーキ"
+ },
+ "chain": "familymart",
+ "slug": "familymart-crepe-chiffon-cake-choco-whip",
+ "item_en": "Crepe Chiffon Cake (Chocolate Whip)",
+ "size_en": "",
+ "title_en": "FamilyMart \"Crepe Chiffon Cake\" Review: 82g, Looks Like a Crepe, Tastes Like Fluffy Chiffon",
+ "description_en": "FamilyMart's Crepe Chiffon Cake sandwiches chocolate whip, chocolate chips, and whipped cream in chocolate chiffon, wrapped in a crepe. It weighed 82g and costs 160 yen.",
+ "verdict_en": "Yes. Soft chocolate chiffon with a crepe layer is a fun texture, and the gently sweet creams and chocolate chips make it a unique little treat.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-003.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 160,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Cake",
+    "net_g": 82,
+    "container_g": 2,
+    "container_label_en": "wrapper"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 295
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-003.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I tried FamilyMart's \"Crepe Chiffon Cake (Chocolate Whip),\" a sweet bread released on September 15, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a sweet bread of soft chocolate chiffon cake sandwiching chocolate whip, chocolate chips, and whipped cream, with a crepe wrapper attached."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-005.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold nationwide except Okinawa and costs 160 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-004.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-008.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag, it certainly looks like a crepe."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-009.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "From the side, it is clearly chiffon cake."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-011.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The soft chocolate chiffon cake with the texture of the crepe wrapper is fun to eat. The gently sweet chocolate whip and whipped cream are joined by the crunch of chocolate chips."
+  },
+  {
+   "type": "p",
+   "text": "I thought it was unique how the crepe wrapper adds a \"something a little different.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-001.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Crepe Chiffon Cake (Chocolate Whip) weighed 82g (wrapper 2g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-crape-siphon-006.jpeg",
+   "alt_en": "Crepe Chiffon Cake (Chocolate Whip): photo 8 of 8 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     295,
+     "kcal"
+    ],
+    [
+     "Protein",
+     5.2,
+     "g"
+    ],
+    [
+     "Fat",
+     10.1,
+     "g"
+    ],
+    [
+     "Sugars",
+     44.8,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.4,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

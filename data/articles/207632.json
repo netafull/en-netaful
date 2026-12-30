@@ -1,0 +1,259 @@
+{
+ "id": 207632,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0207632.html",
+  "date": "2026-08-11T15:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "牛カルビホルモン丼"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-gyu-kalbi-horumon-don",
+ "item_en": "Gyu Kalbi Horumon Don",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Gyu Kalbi Horumon Don\" Review: 472g, Plump, Delicious Offal, but Is 990 Yen Too Much?",
+ "description_en": "Matsuya's stamina bowl combines savory beef kalbi with plump beef offal (horumon) and garlic shoots in a garlicky spicy sauce. With large rice and no extra sauce it weighed 472g; 990 yen.",
+ "verdict_en": "Yes. Maybe the best horumon I have had at Matsuya, and the kalbi is a rice thief too, but 990 yen feels a bit high.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-004.jpeg",
+ "glossary": [
+  "kalbi",
+  "horumon"
+ ],
+ "price": {
+  "yen": 990,
+  "kind": "list",
+  "note_en": "940 yen with the app's 50 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Beef kalbi, horumon and garlic shoots",
+    "net_g": 206,
+    "container_g": 11
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 313,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 472,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 1020
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 500,
+   "unit": "g",
+   "ja": "500g"
+  },
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  },
+  {
+   "value": 940,
+   "unit": "yen",
+   "ja": "940円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-004.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Gyu Kalbi Horumon Don,\" a bowl of beef kalbi and beef offal released on August 11, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a stamina-packed bowl combining flavorful beef kalbi with plump beef horumon (offal)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-003.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Gyu Kalbi Horumon Don: 990 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Gyu Kalbi Horumon Don.\" A coupon from the official app took 50 yen off, making it 940 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-002.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Large rice was the same price, so I went large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-005.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-007.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish (I chose the separate container)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-012.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Put the beef kalbi and horumon on the rice. Lately I prefer rice without sauce on it, so I did not pour the sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-013.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Kalbi and horumon seem about half and half. There were more garlic shoots than I expected, which made me happy."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-020.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had it twice before, in 2024 and 2025, and compared with those times, I thought there was more horumon."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-016.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Starting with the horumon... \"Huh!? Was it always this good!?\" I was surprised. Plump, with plenty of fat, a sweet and delicious horumon. I thought it might be the best horumon I have ever had there."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-022.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The beef kalbi does not lose either. Coated in a garlicky, spicy sauce, its flavor is a true \"rice thief.\" The crisp garlic shoots are a very nice accent too."
+  },
+  {
+   "type": "p",
+   "text": "It was very delicious, but 990 yen still feels a bit high. The beef kalbi is delicious in its own right, but a horumon-only bowl might feel more special."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-009.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The beef kalbi, horumon, and garlic shoots weighed 206g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-008.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 313g (container 8g) (Matsuya's large rice averages about 300g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsuya-horumon-don-010.jpeg",
+   "alt_en": "Gyu Kalbi Horumon Don: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Assembled without the sauce, it weighed 472g (container 8g). Close to 500g, so very satisfying."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     1020,
+     "kcal"
+    ],
+    [
+     "Protein",
+     27.1,
+     "g"
+    ],
+    [
+     "Fat",
+     51.7,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     103.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     5.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

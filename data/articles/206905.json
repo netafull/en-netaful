@@ -1,0 +1,166 @@
+{
+ "id": 206905,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0206905.html",
+  "date": "2026-07-22T11:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "たっぷりタルタルソースのフィッシュバーガー"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-fish-burger-with-tartar-sauce",
+ "item_en": "Fish Burger with Plenty of Tartar Sauce",
+ "size_en": "",
+ "title_en": "7-Eleven \"Fish Burger with Plenty of Tartar Sauce\" Review: 161g, a Thick White Fish Fry Is the Star",
+ "description_en": "7-Eleven Japan's savory bread sandwiches a thick white fish fry, made with sustainable Alaskan seafood, and plenty of tartar sauce in a moist, chewy bun. It weighed 161g and costs 267 yen.",
+ "verdict_en": "Yes, a very proper fish burger: thick fish, tangy, chunky tartar, and a dense bun. Filling and great for breakfast.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-005.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 267,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Burger",
+    "net_g": 161,
+    "container_g": null
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 581
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-005.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Fish Burger with Plenty of Tartar Sauce,\" a savory bread of white fish fry and tartar sauce released on July 14, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a savory bread with white fish fry and tartar sauce sandwiched in a moist, chewy burger bun."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-006.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, Kinki, Chugoku, Shikoku, and Kyushu, and costs 267 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-002.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The white fish fry reportedly uses sustainable seafood from Alaska."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-011.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag and cut in half. The bun is fluffy, the fish fry is thick, and there is plenty of tartar sauce. True to \"plenty of tartar sauce.\" An extremely proper fish burger!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-013.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite: the thick white fish fry and tartar sauce are a perfect match. The tartar sauce has tartness and chunky bits, so it has real presence."
+  },
+  {
+   "type": "p",
+   "text": "The bun is dense too, more filling than it looks. So I weighed it, and?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-008.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It weighed a hefty 161g. That is quite heavy for a convenience-store savory bread, I think. Perfect for breakfast, and it keeps you full."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/711-fish-burger-007.jpeg",
+   "alt_en": "Fish Burger with Plenty of Tartar Sauce: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     581,
+     "kcal"
+    ],
+    [
+     "Protein",
+     12.8,
+     "g"
+    ],
+    [
+     "Fat",
+     37.7,
+     "g"
+    ],
+    [
+     "Sugars",
+     46.3,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.7,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.7,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

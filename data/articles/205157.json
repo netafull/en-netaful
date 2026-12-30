@@ -1,0 +1,206 @@
+{
+ "id": 205157,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0205157.html",
+  "date": "2026-06-09T12:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "ネオトマトごろごろチキンカレー"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-neo-tomato-chunky-chicken-curry",
+ "item_en": "Neo Tomato Gorogoro Chicken Curry",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Neo Tomato Gorogoro Chicken Curry\" Review: 675g, Addictive Tomato Tartness, a Tomato Chicken Curry I Really Liked",
+ "description_en": "Matsuya's new-generation spice curry pairs the gentle richness of coconut milk with fresh tomato tartness, with eight chunks of chicken and big onion pieces. With large rice it weighed 675g; 1,050 yen.",
+ "verdict_en": "Yes, very much my taste. Like butter chicken with tomato tartness, gently spiced, with sweet, crunchy onion.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-002.jpeg",
+ "glossary": [],
+ "price": {
+  "yen": 1050,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Neo tomato gorogoro chicken curry",
+    "net_g": 360,
+    "container_g": 8
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 315,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 675,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 680,
+   "unit": "yen",
+   "ja": "680円"
+  },
+  {
+   "value": 880,
+   "unit": "yen",
+   "ja": "880円"
+  },
+  {
+   "value": 950,
+   "unit": "yen",
+   "ja": "950円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-002.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 1 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Neo Tomato Gorogoro Chicken Curry,\" a new-generation curry featuring coconut milk richness and tomato tartness, released on June 9, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a novel spice curry with an exquisite match of the gentle flavor of coconut milk and the fresh tartness of tomato."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-016.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 2 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Neo Tomato Curry: 680 yen",
+    "Neo Tomato Gorogoro Chicken Curry: 1,050 yen",
+    "Neo Tomato Karegyu (with beef): 950 yen",
+    "Neo Tomato Cheese Curry: 880 yen",
+    "Neo Tomato Hamburg Curry: 1,050 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-001.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 3 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The rice and curry come in separate containers."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-015.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 4 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Up to extra-large rice was the same price, so I went large."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-010.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 5 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "True to being a tomato curry, the curry is red. Partly hidden in it, you can see chunks of chicken and big pieces of onion."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-021.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 6 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Counting the chicken, there really were eight chunks. True \"gorogoro\" (chunky) chicken."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-023.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 7 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eating it, the mellow flavor of coconut milk goes well with the tartness of tomato. It tastes like butter chicken curry with tomato tartness added."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-026.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 8 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is rich and spicy, but not overly spiced; a gentle spice curry is my impression."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-028.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 9 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I already like coconut milk curries, and adding tomato tartness and savoriness makes it indescribably delicious... super delicious, Neo Tomato Curry!"
+  },
+  {
+   "type": "p",
+   "text": "This was very much my taste. The large, crunchy onion pieces were sweet and delicious too. They kept some crispness."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-007.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 10 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Neo Tomato Gorogoro Chicken Curry weighed 360g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/matsuya-tomato-curry-006.jpeg",
+   "alt_en": "Neo Tomato Gorogoro Chicken Curry: photo 11 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice weighed 315g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 675g, quite filling!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

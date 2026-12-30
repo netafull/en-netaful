@@ -1,0 +1,169 @@
+{
+ "id": 207535,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/conbini-meshi/0207535.html",
+  "date": "2026-08-08T15:00:00",
+  "chain_ja": "ファミマ",
+  "item_ja": "キャベツミックス"
+ },
+ "chain": "familymart",
+ "slug": "familymart-cabbage-mix",
+ "item_en": "Cabbage Mix",
+ "size_en": "",
+ "title_en": "FamilyMart \"Cabbage Mix\" Review: 126g of Vegetables, Bought by Mistake",
+ "description_en": "FamilyMart's Cabbage Mix is a ready-to-eat salad of carrot, cabbage, lettuce, and more, with 126g of contents. Dressing is sold separately. I bought it thinking it was part of the 45% more campaign.",
+ "verdict_en": "Yes. Fresh, fluffy, and filling; enough vegetables for one meal. A happy mistake.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-006.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": null,
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 22
+ },
+ "extra_numbers": [
+  {
+   "value": 100,
+   "unit": "g",
+   "ja": "100g"
+  },
+  {
+   "value": 126,
+   "unit": "g",
+   "ja": "126g"
+  },
+  {
+   "value": 118,
+   "unit": "yen",
+   "ja": "118円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-006.jpeg",
+   "alt_en": "Cabbage Mix: photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate FamilyMart's \"Cabbage Mix,\" one of FamilyMart's salads."
+  },
+  {
+   "type": "p",
+   "text": "I bought it thinking it was part of the \"Okawari 45% More Campaign,\" but it seems I got confused by a 45% more sign nearby. It was an ordinary salad."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a ready-to-eat vegetable salad with carrot, cabbage, lettuce, and more. Dressing is sold separately."
+  },
+  {
+   "type": "p",
+   "text": "I think the price is probably 118 yen, but there is no information on the official site either..."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-002.jpeg",
+   "alt_en": "Cabbage Mix: photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-010.jpeg",
+   "alt_en": "Cabbage Mix: photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Served on a plate. It looks soft and fluffy."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-014.jpeg",
+   "alt_en": "Cabbage Mix: photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The contents are 126g, which looks quite filling."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-018.jpeg",
+   "alt_en": "Cabbage Mix: photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate it with dressing I had at home; it was fresh and fluffy, and filling too, a very good salad. Eat all of this, and I think that is plenty of vegetables for one meal."
+  },
+  {
+   "type": "p",
+   "text": "How about it for people who want to munch on vegetables?"
+  },
+  {
+   "type": "p",
+   "text": "I bought it by mistake, but it turned out well. I will eat it again."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts (per 100g)"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/famima-cabe-mix-003.jpeg",
+   "alt_en": "Cabbage Mix: photo 6 of 6 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     22,
+     "kcal"
+    ],
+    [
+     "Protein",
+     1.3,
+     "g"
+    ],
+    [
+     "Fat",
+     0.2,
+     "g"
+    ],
+    [
+     "Sugars",
+     3.5,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.02,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

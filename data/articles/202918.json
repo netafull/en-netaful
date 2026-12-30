@@ -1,0 +1,239 @@
+{
+ "id": 202918,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0202918.html",
+  "date": "2026-04-25T12:00:00",
+  "chain_ja": "からやま",
+  "item_ja": "豚メンチからあげ盛り"
+ },
+ "chain": "karayama",
+ "slug": "karayama-pork-menchi-karaage-mori",
+ "item_en": "Pork Menchi Karaage Mori Teishoku",
+ "size_en": "",
+ "title_en": "Karayama \"Pork Menchi Karaage Mori\" Review: 558g! So Many Sides I Ran Out of Rice",
+ "description_en": "Karayama's new set meal piles a karaage-style menchi of coarsely ground pork, karaage, a fried egg, and fries on shredded cabbage. It weighed 558g with rice; 1,078 yen at regular stores.",
+ "verdict_en": "Yes, but eat it in the store. Rich, savory menchi and big karaage, almost too many sides; as takeout it was a bit firm.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-004.jpeg",
+ "glossary": [
+  "karaage",
+  "menchi-katsu",
+  "teishoku"
+ ],
+ "price": {
+  "yen": 1078,
+  "kind": "list",
+  "note_en": "regular stores"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Pork menchi karaage plate",
+    "net_g": 353,
+    "container_g": 20,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Rice",
+    "net_g": 205,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 558,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 550,
+   "unit": "g",
+   "ja": "550g"
+  },
+  {
+   "value": 275,
+   "unit": "yen",
+   "ja": "275円"
+  },
+  {
+   "value": 280,
+   "unit": "yen",
+   "ja": "280円"
+  },
+  {
+   "value": 1080,
+   "unit": "yen",
+   "ja": "1,080円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-004.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate the \"Pork Menchi Karaage Mori\" from the karaage specialist \"Karayama.\" It is a new, very filling set meal combining menchi and karaage, released by Karayama on April 24, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a hearty plate combining menchi karaage made with coarsely ground pork, karaage, a fried egg, and fries."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-005.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Pork Menchi Karaage Mori Teishoku: 1,078 yen at regular stores, 1,080 yen at ticket machine stores",
+    "Pork Menchi Karaage (single item): 275 yen at regular stores, 280 yen at ticket machine stores"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I got the \"Pork Menchi Karaage Mori Teishoku\" to go."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-001.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-006.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-017.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menchi karaage, karaage, fried egg, and fries are served together with shredded cabbage."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-021.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is one whole menchi karaage."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-024.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There are also two large pieces of karaage."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-022.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Under the menchi karaage, fries are spread out."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-025.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried egg looked kind of half-cooked."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-029.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It was my first time eating a menchi karaage, and the coarsely ground pork has a rich flavor packed with savoriness that keeps the rice going."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-027.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The palate cleanser is the fries. Just when you think \"Isn't the menchi karaage and karaage enough!?\", putting fries in too is very Karayama."
+  },
+  {
+   "type": "p",
+   "text": "This time I ordered takeout and it came out faster than usual, so the new item may have been fried in advance. Partly because of that, it was a bit firmer than usual."
+  },
+  {
+   "type": "p",
+   "text": "Karaage is relatively tasty even cold, but menchi karaage seems better piping hot. So I recommend eating it in the store rather than as takeout."
+  },
+  {
+   "type": "p",
+   "text": "The volume hits hard. There were so many sides that I ran out of rice!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-010.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Pork Menchi Karaage Mori weighed 353g (container 20g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/kkarayama-mench-011.jpeg",
+   "alt_en": "Pork Menchi Karaage Mori Teishoku: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice weighed 205g (container 8g)."
+  },
+  {
+   "type": "p",
+   "text": "The total is over 550g, so you can tell it is very filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

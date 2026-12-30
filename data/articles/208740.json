@@ -1,0 +1,160 @@
+{
+ "id": 208740,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0208740.html",
+  "date": "2026-09-03T12:10:00",
+  "chain_ja": "松屋",
+  "item_ja": "牛ビビン丼"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-gyu-bibin-don",
+ "item_en": "Gyu Bibin Don",
+ "size_en": "Regular",
+ "title_en": "Matsuya \"Gyu Bibin Don\" Review: How Did the New Reduced-Salt Soy Sauce Change the Saltiness?",
+ "description_en": "Matsuya renewed the sauce of its bibimbap-style beef bowl with reduced-salt soy sauce and Sichuan doubanjiang. I tried the regular for 640 yen with a 50 yen coupon.",
+ "verdict_en": "Yes. The first bite still seemed salty, but it turns mellow as you go, and kimchi, egg, green onion, and nori give many flavors in one bowl.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-bibingyu-005.jpeg",
+ "glossary": [
+  "gyumeshi"
+ ],
+ "price": {
+  "yen": 640,
+  "kind": "paid",
+  "note_en": "regular, with a 50 yen coupon"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 855
+ },
+ "extra_numbers": [
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-bibingyu-005.jpeg",
+   "alt_en": "Gyu Bibin Don: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Gyu Bibin Don.\" Matsuya renewed its sauce with reduced-salt soy sauce from September 1, 2026, and I was curious enough to try it."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "The new \"bibin sauce\" uses reduced-salt soy sauce and Sichuan doubanjiang (chili bean paste). Matsuya says it has less saltiness and a mellow finish that brings out the flavor when combined with beef and rice."
+  },
+  {
+   "type": "p",
+   "text": "The items using the new \"bibin sauce\" are as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Gyu Bibin Don (all sizes)",
+    "Spicy Green Onion and Egg Gyumeshi with Lots of Green Onion (all sizes)"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I tried the regular \"Gyu Bibin Don.\" A 50 yen coupon was applied, and I paid 640 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-bibingyu-001.jpeg",
+   "alt_en": "Gyu Bibin Don: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. I ate in, so it came with miso soup."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-bibingyu-004.jpeg",
+   "alt_en": "Gyu Bibin Don: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is a bibimbap-style bowl: beef, kimchi, a soft-boiled egg, and more on rice, eaten mixed with a sweet and spicy sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-bibingyu-007.jpeg",
+   "alt_en": "Gyu Bibin Don: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "So how is the flavor, with reduced-salt soy sauce making it less salty and mellower... The first bite seemed saltier than I imagined, maybe? Still, a little further in, it does feel mellow."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-bibingyu-006.jpeg",
+   "alt_en": "Gyu Bibin Don: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Come to think of it, it was never going to suddenly taste bland. Eat it with kimchi and it is spicy; with the soft-boiled egg it gets mild; green onion and nori change it too. It was nice to enjoy various flavors in one bowl."
+  },
+  {
+   "type": "p",
+   "text": "I have not had the \"Gyu Bibin Don\" recently, so I cannot compare the saltiness with before, but I thought showing care for your health, like using reduced-salt soy sauce, may make it easier to order."
+  },
+  {
+   "type": "p",
+   "text": "If Matsuya holds up the message \"we want to be your dining table,\" menu items like this may become a key point from now on."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     855,
+     "kcal"
+    ],
+    [
+     "Protein",
+     25.2,
+     "g"
+    ],
+    [
+     "Fat",
+     37.7,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     98.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     5.5,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

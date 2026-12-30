@@ -1,0 +1,238 @@
+{
+ "id": 188004,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0188004.html",
+  "date": "2026-01-11T14:00:00",
+  "chain_ja": "松のや",
+  "item_ja": "タルタルチキンかつ定食"
+ },
+ "chain": "matsunoya",
+ "slug": "matsunoya-tartar-chicken-katsu-teishoku",
+ "item_en": "Tartar Chicken Katsu Teishoku",
+ "size_en": "Tokumori rice",
+ "title_en": "Matsunoya \"Tartar Chicken Katsu Teishoku\" Review: 675g, Crisp Coating, Juicy Thigh, and Tartar Make It Even More Satisfying, and 200 Yen Off!",
+ "description_en": "Matsunoya's chicken cutlet of juicy thigh meat with a herb-rich special tartar sauce. With tokumori rice and shredded cabbage it weighed 675g as takeout; 890 yen, 690 yen with a 200 yen off app coupon.",
+ "verdict_en": "Yes. A light, crisp coating, juicy thigh meat, and a tangy, rich herb tartar that alone makes the rice go; very satisfying.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-004.jpeg",
+ "glossary": [
+  "teishoku",
+  "tokumori",
+  "omori"
+ ],
+ "price": {
+  "yen": 890,
+  "kind": "list",
+  "note_en": "regular price; 690 yen with the app's 200 yen off coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Chicken katsu with tartar sauce",
+    "net_g": 223,
+    "container_g": 11,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Tokumori rice",
+    "net_g": 358,
+    "container_g": 8,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Shredded cabbage with dressing",
+    "net_g": 94,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 675,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 200,
+   "unit": "yen",
+   "ja": "200円"
+  },
+  {
+   "value": 690,
+   "unit": "yen",
+   "ja": "690円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-004.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsunoya's \"Tartar Chicken Katsu Teishoku,\" a set meal of the popular \"Chicken Katsu Teishoku\" with plenty of tartar sauce poured over."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Tartar Chicken Katsu Teishoku?"
+  },
+  {
+   "type": "p",
+   "text": "It is a set meal of a chicken cutlet, juicy chicken thigh fried crisp, generously topped with a flavorful special tartar sauce full of herbs."
+  },
+  {
+   "type": "p",
+   "text": "It costs 890 yen, but this time I had an app coupon for 200 yen off, so I could eat it for 690 yen."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-001.jpg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plus, rice up to tokumori is the same price. Since I had the chance, I had tokumori rice for the first time in a while. With plenty of tasty tartar sauce, I go big on rice too!"
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-006.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-012.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two layers, rice and the main dish."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-007.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The shredded cabbage comes with \"carrot dressing.\" It needs refrigeration, but it is so tasty."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-013.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of tartar sauce on the chicken cutlet!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-016.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "In particular, Matsunoya's tartar sauce uses herbs too; a tartar so tasty it alone makes the rice go down."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-018.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I thought the plain chicken katsu would be fine, but I could not resist the charm of the tartar sauce!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-019.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "How tasty the chicken thigh cutlet is, dipped in plenty of tartar sauce... more than delicious even as takeout."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-021.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With plenty of tartar sauce, the rice goes down fast too!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-024.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A light, crisp coating, juicy chicken thigh, and a tangy, rich tartar sauce lift the flavor of the chicken cutlet a notch. Plenty of volume too; a very satisfying menu item!"
+  },
+  {
+   "type": "p",
+   "text": "The weights are as follows."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-010.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tartar sauce and chicken cutlet were 223g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-011.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tokumori rice was 358g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsunoya-tartar-chicken-025.jpeg",
+   "alt_en": "Tartar Chicken Katsu Teishoku: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The shredded cabbage with carrot dressing was 94g (container 4g)."
+  },
+  {
+   "type": "p",
+   "text": "The total weight comes to 675g. This is filling!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Rice up to tokumori was the same price this time, so although I usually have regular, I had a feeling the strong flavor would make me want rice, so I chose tokumori. By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

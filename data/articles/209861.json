@@ -1,0 +1,285 @@
+{
+ "id": 209861,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0209861.html",
+  "date": "2026-09-26T10:00:00",
+  "chain_ja": "かつや",
+  "item_ja": "牡蠣と大海老の海鮮フライ定食"
+ },
+ "chain": "katsuya",
+ "slug": "katsuya-oyster-and-jumbo-shrimp-seafood-fry-teishoku",
+ "item_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku",
+ "size_en": "",
+ "title_en": "Katsuya \"Oyster and Jumbo Shrimp Seafood Fry Teishoku\" Review: 439g, and How Much Does the Jumbo Shrimp Weigh?",
+ "description_en": "Katsuya's autumn seafood fry set pairs its biggest-ever jumbo shrimp with Hiroshima oysters and squid. It weighed 439g in total; 1,199 yen at regular stores.",
+ "verdict_en": "Yes. The shrimp is meaty, the oysters plump and juicy, and the portion is more filling than it looks. Regular rice turned out to be enough.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-003.jpeg",
+ "glossary": [
+  "teishoku",
+  "furai"
+ ],
+ "price": {
+  "yen": 1199,
+  "kind": "list",
+  "note_en": "regular stores; 1,077 yen with an app coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Seafood fry and cabbage",
+    "net_g": 212,
+    "container_g": 20
+   },
+   {
+    "label_en": "Rice",
+    "net_g": 227,
+    "container_g": 9
+   }
+  ],
+  "total": {
+   "g": 439,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 29,
+   "unit": "g",
+   "ja": "29g"
+  },
+  {
+   "value": 43,
+   "unit": "g",
+   "ja": "43g"
+  },
+  {
+   "value": 45,
+   "unit": "g",
+   "ja": "45g"
+  },
+  {
+   "value": 58,
+   "unit": "g",
+   "ja": "58g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 385,
+   "unit": "yen",
+   "ja": "385円"
+  },
+  {
+   "value": 390,
+   "unit": "yen",
+   "ja": "390円"
+  },
+  {
+   "value": 1077,
+   "unit": "yen",
+   "ja": "1,077円"
+  },
+  {
+   "value": 1089,
+   "unit": "yen",
+   "ja": "1,089円"
+  },
+  {
+   "value": 1090,
+   "unit": "yen",
+   "ja": "1,090円"
+  },
+  {
+   "value": 1200,
+   "unit": "yen",
+   "ja": "1,200円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-003.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Katsuya's \"Oyster and Jumbo Shrimp Seafood Fry Teishoku,\" a set meal of assorted seafood fry released on September 25, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a set meal with Katsuya's biggest-ever jumbo shrimp and oysters from Hiroshima Prefecture. It is part of the popular \"Autumn Seafood Fry\" series, an annual autumn tradition at Katsuya."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Oyster and Jumbo Shrimp Seafood Fry Teishoku: regular stores 1,199 yen / ticket-machine stores 1,200 yen",
+    "Oyster and Jumbo Shrimp Seafood Fry Donburi: regular stores 1,089 yen / ticket-machine stores 1,090 yen",
+    "Fried Oysters (2 pieces): regular stores 385 yen / ticket-machine stores 390 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had the \"Oyster and Jumbo Shrimp Seafood Fry Teishoku\" as takeout. With a coupon from the official app, I paid 1,077 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-001.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-010.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-006.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Katsuya's new items tend to include a pork loin cutlet or a chicken cutlet, so I am glad this one is simply seafood fry (there was once a crazy combo of three kinds of seafood fry plus a pork loin cutlet)."
+  },
+  {
+   "type": "p",
+   "text": "Since this is Katsuya's biggest-ever jumbo shrimp, I weighed it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-017.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The jumbo shrimp weighed 45g. Honestly, I have had a bigger fried shrimp at Matsunoya, so the size is not that impressive, but I am still glad Katsuya has steered toward jumbo shrimp. When it comes to shrimp, bigger is better."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-015.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "While I was at it, the fried squid was 43g."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-018.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The two fried Hiroshima oysters were 58g, so 29g each."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-011.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The seafood fry comes with packets of tonkatsu sauce, tartar sauce, and mustard."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-021.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "How you use them is up to you; this is how I did it. Thinking back, everything is delicious with either the tartar sauce or the tonkatsu sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-024.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Starting with Katsuya's biggest-ever jumbo shrimp, it is firmly packed with meat. Fried shrimp and tartar sauce are a perfect match. The thought crossed my mind that I should have gotten large rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-026.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The firm fried squid is delicious with its gentle sweetness and plenty of sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-028.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The fried oysters are plump and burst with juice. Eating fried oysters makes me feel, deeply, that autumn has arrived."
+  },
+  {
+   "type": "p",
+   "text": "At first I thought I should have gotten large rice, but there was more seafood fry than I expected, and as I ate I decided regular was right after all. It was quite filling!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-014.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The seafood fry and shredded cabbage weighed 212g (container 20g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/katsuya-kaisen-3-012.jpeg",
+   "alt_en": "Oyster and Jumbo Shrimp Seafood Fry Teishoku: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice weighed 227g (container 9g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 439g, but maybe because it is fried food, I got fuller than I expected."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "I am glad I got to eat Katsuya's seafood fry again this year."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

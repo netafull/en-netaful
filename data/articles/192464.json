@@ -1,0 +1,145 @@
+{
+ "id": 192464,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0192464.html",
+  "date": "2026-03-03T10:00:00",
+  "chain_ja": "吉野家",
+  "item_ja": "肉味噌ねぎ牛丼"
+ },
+ "chain": "yoshinoya",
+ "slug": "yoshinoya-niku-miso-negi-gyudon",
+ "item_en": "Niku Miso Negi Gyudon",
+ "size_en": "",
+ "title_en": "Yoshinoya \"Niku Miso Negi Gyudon\" Review: Attacking with Meat and Meat! Addictive and Garlicky",
+ "description_en": "Yoshinoya's gyudon adds a special meat miso, made from the beef savoriness left over from making its frozen gyudon topping, with doubanjiang, garlic, chili oil, and green onion. Regular 693 yen.",
+ "verdict_en": "Yes. Beef on beef with doubanjiang, garlic, and chili oil can only be delicious, with crunchy garlic chips and crisp green onion.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/03/yoshinoya-nikumiso-rayu-001.jpeg",
+ "glossary": [
+  "gyudon",
+  "tokumori"
+ ],
+ "price": {
+  "yen": 693,
+  "kind": "list",
+  "note_en": "regular"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 660,
+   "unit": "yen",
+   "ja": "660円"
+  },
+  {
+   "value": 869,
+   "unit": "yen",
+   "ja": "869円"
+  },
+  {
+   "value": 935,
+   "unit": "yen",
+   "ja": "935円"
+  },
+  {
+   "value": 1133,
+   "unit": "yen",
+   "ja": "1,133円"
+  },
+  {
+   "value": 1254,
+   "unit": "yen",
+   "ja": "1,254円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/yoshinoya-nikumiso-rayu-001.jpeg",
+   "alt_en": "Niku Miso Negi Gyudon: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Yoshinoya's \"Niku Miso Negi Gyudon,\" a gyudon eaten with a special meat miso, released on March 2, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a deep, addictive gyudon that adds the bold savoriness of doubanjiang and garlic and the aromatic heat of chili oil to a special meat miso concentrating the savoriness of beef."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small: 660 yen",
+    "Regular: 693 yen",
+    "Extra topping: 869 yen",
+    "Large: 935 yen",
+    "Tokumori: 1,133 yen",
+    "Super tokumori: 1,254 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/yoshinoya-nikumiso-rayu-003.jpeg",
+   "alt_en": "Niku Miso Negi Gyudon: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The \"niku miso negi\" (meat miso and green onion) comes in a separate container."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/yoshinoya-nikumiso-rayu-005.jpeg",
+   "alt_en": "Niku Miso Negi Gyudon: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Put the niku miso negi on the gyudon, and it is done!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/yoshinoya-nikumiso-rayu-006.jpeg",
+   "alt_en": "Niku Miso Negi Gyudon: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The new \"niku miso negi\" topping is a carefully made special meat miso that uses every bit of the beef savoriness produced in making the frozen gyudon topping."
+  },
+  {
+   "type": "p",
+   "text": "Put on top, both the meat miso and the green onion feel generous!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/yoshinoya-nikumiso-rayu-011.jpeg",
+   "alt_en": "Niku Miso Negi Gyudon: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Meat miso on gyudon: meat and meat. Meat miso with doubanjiang and garlic, plus chili oil; this can only be \"delicious!\""
+  },
+  {
+   "type": "p",
+   "text": "The crunchy texture of the garlic chips is good, and the green onion is crisp and refreshing, so I kept eating happily!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

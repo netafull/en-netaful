@@ -1,0 +1,182 @@
+{
+ "id": 206840,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0206840.html",
+  "date": "2026-07-20T14:30:00",
+  "chain_ja": "吉野家",
+  "item_ja": "牛スタミナ焼肉丼"
+ },
+ "chain": "yoshinoya",
+ "slug": "yoshinoya-gyu-stamina-yakiniku-don",
+ "item_en": "Gyu Stamina Yakiniku Don",
+ "size_en": "Regular",
+ "title_en": "Yoshinoya \"Gyu Stamina Yakiniku Don\" Review: 390g, Satisfying Even as a Regular, with a Garlic Sauce That Keeps the Rice Going",
+ "description_en": "Yoshinoya's grilled beef bowl pairs beef with colorful vegetables in a punchy special stamina sauce. The regular weighed 390g; 718 yen.",
+ "verdict_en": "Yes. Garlicky stamina sauce on beef and vegetables keeps the rice going, and the regular is a satisfying amount, though 718 yen may feel a bit high.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-003.jpeg",
+ "glossary": [],
+ "price": {
+  "yen": 718,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bowl",
+    "net_g": 390,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 748
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 949,
+   "unit": "yen",
+   "ja": "949円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-003.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Yoshinoya's \"Gyu Stamina Yakiniku Don,\" a grilled beef bowl released on July 16, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a filling grilled beef bowl where a punchy special stamina sauce and the savoriness of beef go well with rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-004.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Regular: 718 yen",
+    "Large: 949 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-002.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Like Sukiya, the regular container is quite small. The contents are generous, though."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-011.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Plenty of beef and vegetables on the rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-013.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The colorful vegetables feel like summer and look appetizing!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-014.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite: beef coated in the punchy, garlicky special stamina sauce is delicious! The sauced vegetables are delicious too, of course! A flavor that will not let the rice stop!"
+  },
+  {
+   "type": "p",
+   "text": "For a regular, the amounts of beef and vegetables are satisfying. But looking only at the 718 yen price, some people may find it a bit high."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-yakigyu-005.jpeg",
+   "alt_en": "Gyu Stamina Yakiniku Don: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Gyu Stamina Yakiniku Don weighed 390g (container 4g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     748,
+     "kcal"
+    ],
+    [
+     "Protein",
+     21,
+     "g"
+    ],
+    [
+     "Fat",
+     29.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     102.6,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     3.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

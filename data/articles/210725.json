@@ -1,0 +1,177 @@
+{
+ "id": 210725,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0210725.html",
+  "date": "2026-10-11T17:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "ふんわりコロッケパンこだわり甘口ソース"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-funwari-croquette-bread-sweet-sauce",
+ "item_en": "Funwari Croquette Bread with Sweet Sauce",
+ "size_en": "",
+ "title_en": "7-Eleven \"Funwari Croquette Bread\" Review: 142g, a Hefty Savory Bread with the Croquette Sticking Out",
+ "description_en": "7-Eleven Japan's Funwari Croquette Bread sandwiches a croquette in a rich sweet sauce in a soft roll. It weighed 142g and costs 181 yen.",
+ "verdict_en": "Yes. The thick croquette sticks out of the roll, the sweet sauce is rich, and it is filling for 181 yen.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-004.jpeg",
+ "glossary": [
+  "konbini",
+  "koppepan"
+ ],
+ "price": {
+  "yen": 181,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Croquette bread",
+    "net_g": 142,
+    "container_g": 3,
+    "container_label_en": "bag"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 437
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-004.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I tried 7-Eleven's \"Funwari Croquette Bread with Sweet Sauce,\" a savory bread released on October 6, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a savory bread of a flavorful croquette seasoned with a rich sweet sauce, sandwiched in soft, fluffy bread."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-005.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, Kinki, Chugoku, and Shikoku, and costs 181 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-003.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-009.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag, the croquette is too big for the roll and sticks out. My heart leaps!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-011.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opened up, the croquette goes all the way to the back. It is quite big."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-013.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It feels heavy in the hand, and when you bite in, the sweet sauce spreads in your mouth. The croquette is thick, so it is filling. The soft bread and the heavy croquette are a perfect match."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-007.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "After eating, I felt quite full, and indeed it weighed 142g (bag 3g). By weight, that is the same as a bowl of rice."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "A filling croquette bread for 181 yen."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/711-crocket-006.jpeg",
+   "alt_en": "Funwari Croquette Bread with Sweet Sauce: photo 8 of 8 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     437,
+     "kcal"
+    ],
+    [
+     "Protein",
+     7.9,
+     "g"
+    ],
+    [
+     "Fat",
+     19.9,
+     "g"
+    ],
+    [
+     "Sugars",
+     55.4,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.5,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

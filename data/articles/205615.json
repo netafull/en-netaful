@@ -1,0 +1,194 @@
+{
+ "id": 205615,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0205615.html",
+  "date": "2026-06-21T10:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "餅っと食感クロッチ 黒蜜きなこ"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-mochitto-crochi-kuromitsu-kinako",
+ "item_en": "Mochitto Shokkan Crochi Kuromitsu Kinako",
+ "size_en": "",
+ "title_en": "7-Eleven \"Mochitto Crochi Kuromitsu Kinako\" Review: 97g, Mochi in a Croissant!? A New Korean-Born Pastry Texture",
+ "description_en": "7-Eleven Japan's \"crochi\" is a Korean-born trend pastry: a twice-baked croissant filled with mochi and brown sugar syrup and dusted with kinako sugar. It weighed 97g and costs 213 yen.",
+ "verdict_en": "Yes. Crisp croissant against chewy mochi is addictive, and the sweet-salty kuromitsu kinako suits the buttery pastry.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-005.jpeg",
+ "glossary": [
+  "konbini",
+  "kinako"
+ ],
+ "price": {
+  "yen": 213,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Pastry",
+    "net_g": 97,
+    "container_g": 3,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 348
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-005.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Mochitto Shokkan Crochi Kuromitsu Kinako,\" a Korean-born trend pastry released on June 9, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a Korean-born trend pastry: a croissant piped with mochi filling and kuromitsu (brown sugar syrup) sauce and dusted with kinako sugar."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-003.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Aomori, Iwate, Miyagi, Akita, Yamagata, Gunma, Saitama, Chiba, Tokyo, Kanagawa, Yamanashi, Nagano, Hokuriku, Tokai, Kinki, Chugoku, and Shikoku, and costs 213 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-001.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-009.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag."
+  },
+  {
+   "type": "p",
+   "text": "It is part of 7-Eleven's \"Mashisso! Korea's Top Picks\" fair, so it counts as Korean food. \"Crochi\" is apparently a new-texture pastry crossing croissant and mochi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-011.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Look closely, and mochi is sandwiched in the croissant along with kuromitsu and kinako!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-014.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Mochi in a croissant!?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-016.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I wondered as I ate it, but the crispness of the twice-baked croissant and the chewiness of the mochi filling: that contrast of textures is unexpectedly addictive."
+  },
+  {
+   "type": "p",
+   "text": "Kuromitsu kinako is a flavor fully aligned with mochi, but the sweet-salty taste, the saltiness of butter plus the sweetness of kinako sugar and the richness of the kuromitsu sauce, suited the croissant well too."
+  },
+  {
+   "type": "p",
+   "text": "A unique combination of croissant and mochi, but once you eat it, the deliciousness makes sense."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-007.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Mochitto Shokkan Crochi Kuromitsu Kinako weighed 97g (container 3g). Just right for a quick bite."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/06/711-clotch-006.jpeg",
+   "alt_en": "Mochitto Shokkan Crochi Kuromitsu Kinako: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     348,
+     "kcal"
+    ],
+    [
+     "Protein",
+     5.3,
+     "g"
+    ],
+    [
+     "Fat",
+     13.8,
+     "g"
+    ],
+    [
+     "Sugars",
+     49.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.7,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.86,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

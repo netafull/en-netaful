@@ -1,0 +1,245 @@
+{
+ "id": 189823,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0189823.html",
+  "date": "2026-02-05T12:10:00",
+  "chain_ja": "すき家",
+  "item_ja": "デミグラスチーズ牛丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-demi-glace-cheese-gyudon",
+ "item_en": "Demi-Glace Cheese Gyudon",
+ "size_en": "Regular",
+ "title_en": "Sukiya \"Demi-Glace Cheese Gyudon\" Review: 451g, a Grown-Up Demi-Glace That Is Not Sweet",
+ "description_en": "Sukiya's gyudon topped with three melted cheeses and a demi-glace sauce, sprinkled with grated cheese and parsley. The regular size weighed 451g as takeout; 660 yen.",
+ "verdict_en": "Yes. The demi-glace is deep and slightly bitter rather than sweet, a grown-up match for the beef and cheese.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-004.jpeg",
+ "glossary": [
+  "gyudon"
+ ],
+ "price": {
+  "yen": 660,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Gyudon",
+    "net_g": 451,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 875
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 600,
+   "unit": "yen",
+   "ja": "600円"
+  },
+  {
+   "value": 710,
+   "unit": "yen",
+   "ja": "710円"
+  },
+  {
+   "value": 770,
+   "unit": "yen",
+   "ja": "770円"
+  },
+  {
+   "value": 860,
+   "unit": "yen",
+   "ja": "860円"
+  },
+  {
+   "value": 970,
+   "unit": "yen",
+   "ja": "970円"
+  },
+  {
+   "value": 1060,
+   "unit": "yen",
+   "ja": "1,060円"
+  },
+  {
+   "value": 1170,
+   "unit": "yen",
+   "ja": "1,170円"
+  },
+  {
+   "value": 1240,
+   "unit": "yen",
+   "ja": "1,240円"
+  },
+  {
+   "value": 1350,
+   "unit": "yen",
+   "ja": "1,350円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-004.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Demi-Glace Cheese Gyudon,\" a gyudon with three kinds of cheese and a demi-glace sauce, released by Sukiya on February 5, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Demi-Glace Cheese Gyudon?"
+  },
+  {
+   "type": "p",
+   "text": "It is a gyudon topped with mixed cheese and demi-glace sauce, then sprinkled with grated cheese and parsley."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-006.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Demi-Glace Cheese Gyudon: mini 600 yen, regular 660 yen, chumori 860 yen, large 860 yen, tokumori 1,060 yen, mega 1,240 yen",
+    "Ontama Demi-Glace Cheese Gyudon (with a soft-cooked egg): mini 710 yen, regular 770 yen, chumori 970 yen, large 970 yen, tokumori 1,170 yen, mega 1,350 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-002.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. This time I had the regular size (660 yen) as takeout."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-010.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid open."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-012.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of three kinds of shredded cheese are spread over the gyudon, with demi-glace sauce poured on top."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-014.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The shredded cheese is already melted!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-022.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cheese gyudon, when you eat it once in a while, surprises you with how well they go together. This time too, the beef coated in three melted cheeses, red cheddar, Egmont, and mozzarella, is super tasty. So rich!"
+  },
+  {
+   "type": "p",
+   "text": "And demi-glace sauce on top of the cheese. I expected a sweeter flavor, but apparently it is slowly simmered with aromatic vegetables and red wine, so it has a deep richness. The grown-up seasoning is very nice."
+  },
+  {
+   "type": "p",
+   "text": "The harmony of the beef's savoriness, the cheese's richness, and the demi-glace's slight bitterness was outstanding."
+  },
+  {
+   "type": "p",
+   "text": "I weighed it too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/sukiya-demi-cheese-007.jpeg",
+   "alt_en": "Demi-Glace Cheese Gyudon: photo 8 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Demi-Glace Cheese Gyudon\" weighed 451g (container 4g). Quite filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     875,
+     "kcal"
+    ],
+    [
+     "Protein",
+     31.8,
+     "g"
+    ],
+    [
+     "Fat",
+     36.5,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     104.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

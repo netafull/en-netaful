@@ -1,0 +1,150 @@
+{
+ "id": 208147,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0208147.html",
+  "date": "2026-08-24T11:30:00",
+  "chain_ja": "からやま",
+  "item_ja": "とり天定食"
+ },
+ "chain": "karayama",
+ "slug": "karayama-toriten-teishoku",
+ "item_en": "Toriten Teishoku",
+ "size_en": "",
+ "title_en": "Karayama \"Toriten Teishoku\" Review: Now a Regular Item, Seven Pieces of Chicken Tempura to My Heart's Content",
+ "description_en": "Karayama's toriten (chicken tempura) set meal joined the regular menu after many requests: seven pieces with tartar, vinegar soy sauce, and mustard. 935 yen.",
+ "verdict_en": "Yes. Light, crisp toriten with vinegar soy sauce and mustard is outstanding, and seven pieces alone is filling. A dream come true.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-003.jpeg",
+ "glossary": [
+  "teishoku",
+  "toriten",
+  "karaage"
+ ],
+ "price": {
+  "yen": 935,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 979,
+   "unit": "yen",
+   "ja": "979円"
+  },
+  {
+   "value": 1199,
+   "unit": "yen",
+   "ja": "1,199円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-003.jpeg",
+   "alt_en": "Toriten Teishoku: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate the \"Toriten Teishoku\" at Karayama, the karaage chain. It is a popular item many people wanted made permanent, and it joined the regular menu on July 7, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It combines the marinating know-how of a karaage specialist with an original tempura batter blend, for a crisp coating and juicy chicken."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-001.jpeg",
+   "alt_en": "Toriten Teishoku: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Toriten Teishoku: 935 yen",
+    "Toriten Combo Teishoku: 979 yen",
+    "Double Toriten Combo Teishoku: 1,199 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "I could not tell from the press release, but going to the store, I noticed there is a \"Toriten Teishoku\" with toriten only."
+  },
+  {
+   "type": "p",
+   "text": "The combo with karaage is good too, but at heart I wanted to eat only toriten. With it on the regular menu, my dream came true!"
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-002.jpeg",
+   "alt_en": "Toriten Teishoku: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-004.jpeg",
+   "alt_en": "Toriten Teishoku: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "My wish came true: toriten only. A generous seven pieces, and it is cheaper than the toriten combo set."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-005.jpeg",
+   "alt_en": "Toriten Teishoku: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There are three sauces: tartar, vinegar soy sauce, and mustard."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-006.jpeg",
+   "alt_en": "Toriten Teishoku: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With vinegar soy sauce and mustard, toriten is outstanding, as expected. It is lightly and crisply fried, and the chopsticks do not stop. The tartar is rich and delicious too. Seven pieces of toriten alone is filling and the best!"
+  },
+  {
+   "type": "p",
+   "text": "The tartar is good, but personally I would also be happy with a lighter option, like salt and lemon."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/karayama-toriten-008.jpeg",
+   "alt_en": "Toriten Teishoku: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And at Karayama, eating in gets you the ika no shiokara (salted squid), which is nice!"
+  },
+  {
+   "type": "p",
+   "text": "Being able to eat a toriten-only set meal at Karayama is really just too great."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

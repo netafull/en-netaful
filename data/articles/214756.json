@@ -1,0 +1,273 @@
+{
+ "id": 214756,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0214756.html",
+  "date": "2026-11-25T11:30:00",
+  "chain_ja": "すき家",
+  "item_ja": "食べラー白髪ねぎ牛丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-taberu-rayu-shiraga-negi-gyudon",
+ "item_en": "Taberu Rayu Shiraga Negi Gyudon",
+ "size_en": "Regular",
+ "title_en": "Sukiya \"Taberu Rayu Shiraga Negi Gyudon\" Review: 460g, Crunchy Chili Oil and Crisp Shredded Leek",
+ "description_en": "Sukiya's limited Taberu Rayu Shiraga Negi Gyudon tops beef with shredded white leek and crunchy \"taberu rayu\" chili oil. The regular size weighed 460g; 690 yen.",
+ "verdict_en": "Yes. Two textures, crunchy chili oil and crisp leek, make a fun, spicy, savory gyudon. I wolfed it down.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-004.jpg",
+ "glossary": [
+  "gyudon",
+  "taberu-rayu"
+ ],
+ "price": {
+  "yen": 690,
+  "kind": "list",
+  "note_en": "regular size; 640 yen with the app's 50 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Gyudon",
+    "net_g": 460,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 857
+ },
+ "extra_numbers": [
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  },
+  {
+   "value": 210,
+   "unit": "yen",
+   "ja": "210円"
+  },
+  {
+   "value": 500,
+   "unit": "yen",
+   "ja": "500円"
+  },
+  {
+   "value": 630,
+   "unit": "yen",
+   "ja": "630円"
+  },
+  {
+   "value": 640,
+   "unit": "yen",
+   "ja": "640円"
+  },
+  {
+   "value": 700,
+   "unit": "yen",
+   "ja": "700円"
+  },
+  {
+   "value": 760,
+   "unit": "yen",
+   "ja": "760円"
+  },
+  {
+   "value": 890,
+   "unit": "yen",
+   "ja": "890円"
+  },
+  {
+   "value": 960,
+   "unit": "yen",
+   "ja": "960円"
+  },
+  {
+   "value": 1060,
+   "unit": "yen",
+   "ja": "1,060円"
+  },
+  {
+   "value": 1090,
+   "unit": "yen",
+   "ja": "1,090円"
+  },
+  {
+   "value": 1140,
+   "unit": "yen",
+   "ja": "1,140円"
+  },
+  {
+   "value": 1160,
+   "unit": "yen",
+   "ja": "1,160円"
+  },
+  {
+   "value": 1270,
+   "unit": "yen",
+   "ja": "1,270円"
+  },
+  {
+   "value": 1340,
+   "unit": "yen",
+   "ja": "1,340円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-004.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Taberu Rayu Shiraga Negi Gyudon,\" a limited-time item released on November 25, 2026."
+  },
+  {
+   "type": "p",
+   "text": "In short, it is a spicy, savory gyudon with two fun textures, the crunchy taberu rayu and the crisp shredded leek. Delicious."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is the annual \"Shiraga Negi Gyudon\" (beef bowl with shredded white leek) topped with a special taberu rayu (crunchy chili oil). The chili oil uses chili pepper and doubanjiang, sesame oil, fried garlic, onion, and more. The leek base is dressed with a special savory salt sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-006.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "At the same time, Sukiya also released the \"Shiraga Negi Gyudon,\" and the \"Garlic Shiraga Negi Gyudon\" and \"Garlic Taberu Rayu Shiraga Negi Gyudon\" topped with fried garlic."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Shiraga Negi Gyudon: mini 630 yen, regular 690 yen, medium 890 yen, large 890 yen, tokumori 1,090 yen, mega 1,270 yen",
+    "Garlic Shiraga Negi Gyudon: mini 700 yen, regular 760 yen, medium 960 yen, large 960 yen, tokumori 1,160 yen, mega 1,340 yen",
+    "Taberu Rayu Shiraga Negi Gyudon: mini 630 yen, regular 690 yen, medium 890 yen, large 890 yen, tokumori 1,090 yen, mega 1,270 yen",
+    "Garlic Taberu Rayu Shiraga Negi Gyudon: mini 700 yen, regular 760 yen, medium 960 yen, large 960 yen, tokumori 1,160 yen, mega 1,340 yen",
+    "Shiraga Negi (side): 210 yen",
+    "Taberu Rayu Shiraga Negi (side): 210 yen",
+    "Shiraga Negi Gyusuki Nabe Teishoku (1 egg): mini rice 1,060 yen, regular 1,090 yen, large rice 1,140 yen",
+    "Shiraga Negi Tonjiru Miso Ramen: 500 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I bought the regular size for takeout, and with the official app's 50 yen off coupon, I paid 640 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-005.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. In the hand it feels small, but it is actually packed tight and has some heft."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-008.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-015.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "On top of the shredded leek is a generous heap of red taberu rayu. Tasting the chili oil part, the bits of fried garlic and onion are crunchy, and that texture stays with you."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-017.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The finely shredded leek is crisp, and there is plenty of it. You get leek in every bite, which is great for leek lovers."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-021.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And the deliciousness of eating the chili oil, leek, and beef together! Heat, savoriness, and crunchy and crisp textures are the best. I felt like I was wolfing down a gyudon for the first time in ages."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/sukiya-shiraga-negi-gyudon-007.jpg",
+   "alt_en": "Taberu Rayu Shiraga Negi Gyudon: photo 8 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Taberu Rayu Shiraga Negi Gyudon weighed 460g (container 4g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     857,
+     "kcal"
+    ],
+    [
+     "Protein",
+     22.7,
+     "g"
+    ],
+    [
+     "Fat",
+     38.4,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     106.1,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.9,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

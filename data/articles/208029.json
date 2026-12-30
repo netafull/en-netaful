@@ -1,0 +1,157 @@
+{
+ "id": 208029,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0208029.html",
+  "date": "2026-08-21T12:30:00",
+  "chain_ja": "松のや",
+  "item_ja": "得朝ロースかつ定食"
+ },
+ "chain": "matsunoya",
+ "slug": "matsunoya-toku-asa-pork-loin-cutlet-teishoku",
+ "item_en": "Toku-Asa Pork Loin Cutlet Teishoku",
+ "size_en": "No side dish, regular rice",
+ "title_en": "Matsunoya \"Toku-Asa Pork Loin Cutlet Teishoku\" Review: 550 Yen for a Freshly Fried Pork Loin Cutlet in the Morning",
+ "description_en": "Matsunoya's breakfast set of pork loin cutlet, rice, and miso soup is served at stores combined with Matsuya, until 11 a.m. 550 yen without the side dish.",
+ "verdict_en": "Yes. A good-sized, crisp, freshly fried cutlet with cabbage and potato salad. At 550 yen it is excellent value, even as an early lunch.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-tokuasa-002.jpeg",
+ "glossary": [
+  "teishoku",
+  "tonkatsu"
+ ],
+ "price": {
+  "yen": 550,
+  "kind": "list",
+  "note_en": "without the side dish"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 872
+ },
+ "extra_numbers": [
+  {
+   "value": 590,
+   "unit": "yen",
+   "ja": "590円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-tokuasa-002.jpeg",
+   "alt_en": "Toku-Asa Pork Loin Cutlet Teishoku: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsunoya's \"Toku-Asa (value breakfast) Pork Loin Cutlet Teishoku,\" a Matsunoya breakfast item available at stores combined with Matsuya."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a set meal of pork loin cutlet, rice, and miso soup, with or without a side dish. The side dish choices are croquette, pickles, natto, and chilled tofu."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Toku-Asa Pork Loin Cutlet Teishoku: 590 yen",
+    "Toku-Asa Pork Loin Cutlet Teishoku (no side dish): 550 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I tried the \"Toku-Asa Pork Loin Cutlet Teishoku\" without the side dish. At stores combined with Matsuya, large and extra-large rice are the same price, but I went with regular this time."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-tokuasa-001.jpeg",
+   "alt_en": "Toku-Asa Pork Loin Cutlet Teishoku: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. This time I used a \"Midsummer Exciting Campaign free service ticket\" to add kimchi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-tokuasa-004.jpeg",
+   "alt_en": "Toku-Asa Pork Loin Cutlet Teishoku: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The pork loin cutlet was a fine size, which surprised me a little."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-tokuasa-005.jpeg",
+   "alt_en": "Toku-Asa Pork Loin Cutlet Teishoku: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It even comes with shredded cabbage and potato salad. As expected of breakfast."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/matsunoya-tokuasa-006.jpeg",
+   "alt_en": "Toku-Asa Pork Loin Cutlet Teishoku: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I usually take it out, but freshly fried really is crisp and delicious. With sauce and mustard, I polished it off. Regular rice was plenty for breakfast."
+  },
+  {
+   "type": "p",
+   "text": "Matsunoya's breakfast is available until 11 a.m., so even as a slightly early lunch, I think a 550 yen pork loin cutlet set meal is excellent value."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     872,
+     "kcal"
+    ],
+    [
+     "Protein",
+     27.3,
+     "g"
+    ],
+    [
+     "Fat",
+     34.6,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     116.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.7,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

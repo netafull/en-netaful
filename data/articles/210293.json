@@ -1,0 +1,283 @@
+{
+ "id": 210293,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0210293.html",
+  "date": "2026-10-03T16:00:00",
+  "chain_ja": "すき家",
+  "item_ja": "とん汁みそらーめん"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-tonjiru-miso-ramen",
+ "item_en": "Tonjiru Miso Ramen",
+ "size_en": "",
+ "title_en": "Sukiya \"Tonjiru Miso Ramen\" Review: 383g, Back with Improved Noodles That Hold the Soup Better",
+ "description_en": "Sukiya's Tonjiru Miso Ramen, noodles in its pork miso soup with a special sauce, is back with improved noodles. The ramen weighed 383g; 360 yen.",
+ "verdict_en": "Yes. The new noodles feel less floury and hold the soup better, and the garlic-ginger miso tonjiru is as good as ever.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-012.jpeg",
+ "glossary": [
+  "tonjiru",
+  "gyudon"
+ ],
+ "price": {
+  "yen": 360,
+  "kind": "list",
+  "note_en": "ramen alone; I had it in a gyudon lunch set for 820 yen"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Ramen",
+    "net_g": 383,
+    "container_g": 9,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 272
+ },
+ "extra_numbers": [
+  {
+   "value": 4,
+   "unit": "g",
+   "ja": "4g"
+  },
+  {
+   "value": 403,
+   "unit": "g",
+   "ja": "403g"
+  },
+  {
+   "value": 786,
+   "unit": "g",
+   "ja": "786g"
+  },
+  {
+   "value": 460,
+   "unit": "yen",
+   "ja": "460円"
+  },
+  {
+   "value": 500,
+   "unit": "yen",
+   "ja": "500円"
+  },
+  {
+   "value": 820,
+   "unit": "yen",
+   "ja": "820円"
+  },
+  {
+   "value": 880,
+   "unit": "yen",
+   "ja": "880円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-012.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Tonjiru Miso Ramen,\" a ramen based on its tonjiru (pork miso soup), back on sale from September 29, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a Sukiya original that combines its standard tonjiru with noodles and a special sauce. It was sold from June to July 2026 and is back with improved noodles."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Gyudon (regular) + Tonjiru Miso Ramen with pickles set: 880 yen",
+    "Gyudon (regular) + Tonjiru Miso Ramen with egg set: 880 yen",
+    "Tonjiru Miso Ramen: 360 yen",
+    "Gyu Tonjiru Miso Ramen (with beef): 500 yen",
+    "Spicy Green Onion Tonjiru Miso Ramen: 460 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Gyudon (regular) + Tonjiru Miso Ramen with egg set.\" I could buy it as a lunch set for 820 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-002.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is Sukiya's \"Gyudon (regular) + Tonjiru Miso Ramen with egg set.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-003.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lids off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-008.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Tonjiru Miso Ramen comes in two tiers, noodles and tonjiru."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-015.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "For takeout, you put the noodles into the tonjiru. There was plenty of green onion too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-016.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Starting with the noodles. The improvement since the last sale is the noodles, which supposedly hold the soup better, but they also seem tastier!?"
+  },
+  {
+   "type": "p",
+   "text": "Last time I wrote that they were like the fresh noodles sold in supermarkets, but that feeling has faded. Specifically, they seemed less floury. And of course they hold the soup well."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-017.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tonjiru, with a special sauce blending two kinds of miso with garlic, ginger, and more, is as delicious as ever."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-018.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There is plenty of pork and root vegetables, and with ramen in it too, I thought it was quite filling."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-022.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This time I added a regular gyudon to the set, so I really got full."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-023.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I usually eat new items and rarely get the chance to eat a regular gyudon, so it had been a while."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-024.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "So I had the set for lunch. Stuffing my mouth with gyudon and drinking tonjiru was the best. The strong miso flavor goes well with gyudon. And... it was a lot of food!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-010.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Tonjiru Miso Ramen weighed 383g (container 9g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/sukiya-tonjiru-ramen-005.jpeg",
+   "alt_en": "Tonjiru Miso Ramen: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The regular gyudon weighed 403g (container 4g)."
+  },
+  {
+   "type": "p",
+   "text": "The total weight was a whopping 786g. No wonder I was full!"
+  },
+  {
+   "type": "p",
+   "text": "If you find gyudon and tonjiru not quite enough, I recommend adding the ramen."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     272,
+     "kcal"
+    ],
+    [
+     "Protein",
+     12.1,
+     "g"
+    ],
+    [
+     "Fat",
+     7.8,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     38.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     3.5,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

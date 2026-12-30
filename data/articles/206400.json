@@ -1,0 +1,294 @@
+{
+ "id": 206400,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0206400.html",
+  "date": "2026-07-10T09:00:00",
+  "chain_ja": "すき家",
+  "item_ja": "ニンニクの芽牛丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-garlic-shoot-gyudon",
+ "item_en": "Garlic Shoot Gyudon",
+ "size_en": "Regular",
+ "title_en": "Sukiya \"Garlic Shoot Gyudon\" Review: 444g, Spicy and Crunchy, the Summer Gyudon I Want Every Year",
+ "description_en": "Sukiya's Garlic Shoot Gyudon tops its gyudon with garlic shoots dressed in its special spicy sauce of chili oil, chili, and chopped garlic. The regular weighed 444g; 690 yen.",
+ "verdict_en": "Yes. Spicy, crunchy garlic shoots with beef are a complete rice thief. A summer regular that really hooks you.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-004.jpeg",
+ "glossary": [
+  "gyudon",
+  "kalbi"
+ ],
+ "price": {
+  "yen": 690,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Gyudon",
+    "net_g": 444,
+    "container_g": 4,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 8,
+   "unit": "g",
+   "ja": "8g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 630,
+   "unit": "yen",
+   "ja": "630円"
+  },
+  {
+   "value": 700,
+   "unit": "yen",
+   "ja": "700円"
+  },
+  {
+   "value": 760,
+   "unit": "yen",
+   "ja": "760円"
+  },
+  {
+   "value": 770,
+   "unit": "yen",
+   "ja": "770円"
+  },
+  {
+   "value": 830,
+   "unit": "yen",
+   "ja": "830円"
+  },
+  {
+   "value": 890,
+   "unit": "yen",
+   "ja": "890円"
+  },
+  {
+   "value": 960,
+   "unit": "yen",
+   "ja": "960円"
+  },
+  {
+   "value": 990,
+   "unit": "yen",
+   "ja": "990円"
+  },
+  {
+   "value": 1030,
+   "unit": "yen",
+   "ja": "1,030円"
+  },
+  {
+   "value": 1040,
+   "unit": "yen",
+   "ja": "1,040円"
+  },
+  {
+   "value": 1060,
+   "unit": "yen",
+   "ja": "1,060円"
+  },
+  {
+   "value": 1090,
+   "unit": "yen",
+   "ja": "1,090円"
+  },
+  {
+   "value": 1110,
+   "unit": "yen",
+   "ja": "1,110円"
+  },
+  {
+   "value": 1130,
+   "unit": "yen",
+   "ja": "1,130円"
+  },
+  {
+   "value": 1160,
+   "unit": "yen",
+   "ja": "1,160円"
+  },
+  {
+   "value": 1180,
+   "unit": "yen",
+   "ja": "1,180円"
+  },
+  {
+   "value": 1230,
+   "unit": "yen",
+   "ja": "1,230円"
+  },
+  {
+   "value": 1270,
+   "unit": "yen",
+   "ja": "1,270円"
+  },
+  {
+   "value": 1340,
+   "unit": "yen",
+   "ja": "1,340円"
+  },
+  {
+   "value": 1390,
+   "unit": "yen",
+   "ja": "1,390円"
+  },
+  {
+   "value": 1410,
+   "unit": "yen",
+   "ja": "1,410円"
+  },
+  {
+   "value": 1460,
+   "unit": "yen",
+   "ja": "1,460円"
+  },
+  {
+   "value": 1530,
+   "unit": "yen",
+   "ja": "1,530円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-004.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Garlic Shoot Gyudon,\" a gyudon with an addictive spicy flavor and crunchy texture, released on July 8, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is Sukiya's prized gyudon topped with garlic shoots dressed in \"Sukiya special spicy sauce.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-005.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Garlic Shoot Gyudon: mini 630 yen, regular 690 yen, medium 890 yen, large 890 yen, extra-large 1,090 yen, mega 1,270 yen",
+    "Double Garlic Gyudon: mini 700 yen, regular 760 yen, medium 960 yen, large 960 yen, extra-large 1,160 yen, mega 1,340 yen",
+    "Triple Garlic Gyudon: mini 770 yen, regular 830 yen, medium 1,030 yen, large 1,030 yen, extra-large 1,230 yen, mega 1,410 yen",
+    "Garlic Shoot Beef Kalbi Yakiniku Don: regular 990 yen, large rice 1,040 yen, extra-large 1,390 yen",
+    "Double Garlic Beef Kalbi Yakiniku Don: regular 1,060 yen, large rice 1,110 yen, extra-large 1,460 yen",
+    "Triple Garlic Beef Kalbi Yakiniku Don: regular 1,130 yen, large rice 1,180 yen, extra-large 1,530 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Garlic Shoot Gyudon (regular).\""
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-001.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "p",
+   "text": "The container is small enough to sit in your palm, but you will be surprised when you weigh it later. As always."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-010.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. The gyudon is topped with garlic shoots."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-011.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Plenty of garlic shoots coated in \"Sukiya special spicy sauce,\" made with chili oil, chili, and chopped garlic."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-013.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Starting with the garlic shoots, the spicy flavor and crunchy texture are irresistible. Garlic shoots have an indescribable texture, don't they?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-018.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I think Sukiya's gyudon has quite a lot of beef even as a regular."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-016.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eating the spicy garlic shoots together with the beef makes it a complete \"rice thief.\" I ate it absorbed. The \"Garlic Shoot Gyudon\" that appears every summer really has an addictive flavor!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/sukiya-ninnikunome-006.jpeg",
+   "alt_en": "Garlic Shoot Gyudon: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Small, but filling, I thought; the \"Garlic Shoot Gyudon\" weighed a whopping 444g (container 4g). At that weight, no wonder it is filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "As an aside, Matsuya's container weighs 8g, so Sukiya's regular container is about half that. Differences in containers like this were a fun discovery from weighing. By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

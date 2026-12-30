@@ -1,0 +1,254 @@
+{
+ "id": 207128,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0207128.html",
+  "date": "2026-07-28T12:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "松屋オリジナルソースローストビーフ"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-original-sauce-roast-beef",
+ "item_en": "Matsuya Original Sauce Roast Beef",
+ "size_en": "Regular rice",
+ "title_en": "Matsuya \"Original Sauce Roast Beef\" Review: 305g, Thick Roast Beef Is the Star, but Takeout Falls a Little Short",
+ "description_en": "Matsuya's roast beef bowl tops moist, tender roast beef with green onion, Matsuya's original sauce, and a refreshing raifort (horseradish) sauce. With regular rice it weighed 305g; 830 yen with an app coupon.",
+ "verdict_en": "The roast beef itself is high quality, thick and tender. As takeout the sauce got watery, so eat in if you can.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-003.jpeg",
+ "glossary": [
+  "gyumeshi"
+ ],
+ "price": {
+  "yen": 830,
+  "kind": "paid",
+  "note_en": "with an app coupon; 880 yen regular price"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Roast beef with condiments",
+    "net_g": 110,
+    "container_g": 11
+   },
+   {
+    "label_en": "Regular rice",
+    "net_g": 195,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 305,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 643
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 880,
+   "unit": "yen",
+   "ja": "880円"
+  },
+  {
+   "value": 1150,
+   "unit": "yen",
+   "ja": "1,150円"
+  },
+  {
+   "value": 1380,
+   "unit": "yen",
+   "ja": "1,380円"
+  },
+  {
+   "value": 1470,
+   "unit": "yen",
+   "ja": "1,470円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-003.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Matsuya Original Sauce Roast Beef,\" a roast beef bowl released on July 28, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is moist, tender roast beef with green onion, combined with Matsuya's special original sauce and a refreshingly aromatic raifort (horseradish) sauce."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Matsuya Original Sauce Roast Beef: 880 yen",
+    "Matsuya Original Sauce Roast Beef, double: 1,470 yen",
+    "Matsuya Original Sauce Roast Beef with Founding Beef Curry: 1,380 yen",
+    "Matsuya Original Sauce Roast Beef Gyumeshi: 1,150 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Matsuya Original Sauce Roast Beef.\" With a coupon from the official app, I paid 830 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-002.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. It comes with a raw egg."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-004.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish."
+  },
+  {
+   "type": "p",
+   "text": "A good thing about Matsuya is that you can choose a separate container for takeout, but this time it backfired."
+  },
+  {
+   "type": "p",
+   "text": "Liquid seeped out of the grated daikon in Matsuya's original sauce and made the raifort sauce soggy. I wished the raifort sauce had come in a separate container, but that is probably hard for cost reasons."
+  },
+  {
+   "type": "p",
+   "text": "Even served directly on the rice, the sauce would probably get watery anyway, so to enjoy it at its best, I think eating in is best."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-008.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "So, regrouping, I assembled it. The raifort sauce had gotten a bit runny. Adding the raw egg's white adds even more liquid, so in conclusion, I recommend adding the egg later to change the taste."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-009.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "There were six slices of roast beef, large and small. Green onion is added as a condiment. The rice is regular."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-012.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The roast beef was bigger and thicker than I expected. Even without anything on it, it is moist, tender roast beef with real meat flavor."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-014.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It got watery, but I still enjoyed the raifort sauce flavor. Matsuya's original sauce seems to be grated daikon with dashi soy sauce; you taste the dashi, and its pairing with the meat was interesting and delicious."
+  },
+  {
+   "type": "p",
+   "text": "The richness of the yolk and the crunch of the green onion changed up the flavor of the roast beef too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-005.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The regular rice weighed 195g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/matsuya-roastbeef-006.jpeg",
+   "alt_en": "Matsuya Original Sauce Roast Beef: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The roast beef with condiments weighed 110g (container 11g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 305g, a slightly light portion for lunch."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "As takeout, the state of the sauce bothered me a little, but the quality of the roast beef itself is high, and eating in would probably be even more satisfying."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     643,
+     "kcal"
+    ],
+    [
+     "Protein",
+     24.2,
+     "g"
+    ],
+    [
+     "Fat",
+     20,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     86.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

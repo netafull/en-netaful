@@ -1,0 +1,156 @@
+{
+ "id": 210140,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0210140.html",
+  "date": "2026-10-01T12:10:00",
+  "chain_ja": "セブン",
+  "item_ja": "麻辣チャーハンおむすび"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-mala-fried-rice-omusubi",
+ "item_en": "Mala Fried Rice Omusubi",
+ "size_en": "",
+ "title_en": "7-Eleven \"Mala Fried Rice Omusubi\" Review: Fluffy, Numbing-Spicy Fried Rice in a Rice Ball",
+ "description_en": "7-Eleven Japan's Mala Fried Rice Omusubi is a rice ball of spicy fried rice with chili and Sichuan pepper, egg, roast pork, and green onion. 192 yen.",
+ "verdict_en": "Yes. A pleasantly numbing-spicy fried rice with a loose, fried-rice texture even as a rice ball. I could eat these endlessly.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-001.jpeg",
+ "glossary": [
+  "konbini",
+  "onigiri",
+  "mala"
+ ],
+ "price": {
+  "yen": 192,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 225
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-001.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I tried 7-Eleven's \"Mala Fried Rice Omusubi,\" a rice ball of spicy fried rice with Sichuan pepper, released on September 8, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is an addictive rice ball of spicy fried rice, with lingering chili heat and Sichuan pepper flavor."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-002.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Saitama, Chiba, Tokyo, Kanagawa, Koshinetsu, Hokuriku, Chugoku, and Shikoku, and costs 192 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-001.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. It has the \"Stamina Meshi\" (stamina food) logo. This summer I had several \"Stamina Meshi\" items."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-005.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opened. A brown mala fried rice with Sichuan pepper."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-006.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "From the side. Moderately thick."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-008.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Broken in half, you can see egg in the fried rice. There is also roast pork and green onion: true fried-rice ingredients. The roast pork is small but scattered throughout, and you can taste the meat."
+  },
+  {
+   "type": "p",
+   "text": "It is a delicious fried-rice rice ball with just the right numbing heat. The rice is loose, so even as a rice ball it has the texture of fried rice. I felt I could eat these endlessly."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-mara-chahan-omusubi-003.jpeg",
+   "alt_en": "Mala Fried Rice Omusubi: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     225,
+     "kcal"
+    ],
+    [
+     "Protein",
+     7,
+     "g"
+    ],
+    [
+     "Fat",
+     5.2,
+     "g"
+    ],
+    [
+     "Sugars",
+     36.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

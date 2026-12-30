@@ -1,0 +1,284 @@
+{
+ "id": 190007,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0190007.html",
+  "date": "2026-02-10T12:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "カルビ焼肉定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-kalbi-yakiniku-teishoku-33-percent-more-beef",
+ "item_en": "Kalbi Yakiniku Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Kalbi Yakiniku Teishoku\" Review: 450g with 33% More Beef. How Many Grams?",
+ "description_en": "Matsuya's grilled beef kalbi set meal, with 33% more beef for the 60th anniversary fair. The kalbi with green onion and grated daikon weighed 152g and the large rice 298g; 890 yen.",
+ "verdict_en": "Yes. Thin, fluttery slices of kalbi with a non-sweet barbecue sauce are perfect with plenty of rice, and mustard makes a great change of flavor.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-005.jpeg",
+ "glossary": [
+  "teishoku",
+  "kalbi",
+  "omori"
+ ],
+ "price": {
+  "yen": 890,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Kalbi with green onion and grated daikon",
+    "net_g": 152,
+    "container_g": 11
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 298,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 450,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 863
+ },
+ "extra_numbers": [
+  {
+   "value": 105,
+   "unit": "g",
+   "ja": "105g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 690,
+   "unit": "yen",
+   "ja": "690円"
+  },
+  {
+   "value": 1380,
+   "unit": "yen",
+   "ja": "1,380円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-005.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 1 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Kalbi Yakiniku Teishoku,\" a set meal popular for its juicy, tender beef. In a fair celebrating Matsuya's 60th anniversary, it comes with 33% more beef."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Kalbi Yakiniku Teishoku?"
+  },
+  {
+   "type": "p",
+   "text": "It is a standard set meal of beef kalbi grilled fragrant and juicy on an iron plate, with fresh salad, miso soup, and rice (no miso soup for takeout)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-004.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 2 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It costs 890 yen. The double is 1,380 yen, and the kalbi alone is 690 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-002.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 3 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The fresh salad comes in a separate container."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-007.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 4 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two layers, rice and the main dish. Large or tokumori rice is the same price; this time I chose large."
+  },
+  {
+   "type": "p",
+   "text": "I will reveal the weight of the kalbi, with 33% more beef, at the end of the article."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-014.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 5 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Maybe because there is so much kalbi, there were two packets of the \"New Barbecue Sauce\" I chose as the yakiniku sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-016.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 6 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I pour on the first packet of \"New Barbecue Sauce.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-021.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 7 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This \"New Barbecue Sauce,\" with bits of ingredients in it but not sweet, is delicious!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-023.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 8 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lifting the kalbi with chopsticks, you can see there is much more in there than I expected!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-025.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 9 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "On the rice, topped with grated daikon and green onion...!?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-028.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 10 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eaten with rice... heaven!"
+  },
+  {
+   "type": "p",
+   "text": "They say the beef is narrowed down to the top two grades, and it may indeed be tastier. The thin, fluttery slices are just the right size when you want to eat lots of rice. It goes down fast."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-030.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 11 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate all the salad too. Sesame dressing."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-031.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 12 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "For takeout, you pick up chopsticks and so on at the takeout corner, and I take one packet of mustard too. I recently realized that meat dishes at Matsuya and Matsunoya go perfectly with mustard. The mustard change of flavor was great with the kalbi too!"
+  },
+  {
+   "type": "p",
+   "text": "With 33% more beef, the kalbi was really filling. Curious about the weight?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-008.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 13 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice was 298g (container 8g). There was so much meat that large rice was almost not enough."
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's large rice averages about 300g."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-009.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 14 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The kalbi with green onion and grated daikon was 152g (container 11g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-kalbi-33plus-010.jpeg",
+   "alt_en": "Kalbi Yakiniku Teishoku: photo 15 of 15 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The kalbi alone was 105g. It was so filling that I thought there would be more! The fluttery slices are thin, so there must be more of them."
+  },
+  {
+   "type": "p",
+   "text": "The 33% extra kalbi is really filling; recommended!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     863,
+     "kcal"
+    ],
+    [
+     "Protein",
+     30,
+     "g"
+    ],
+    [
+     "Fat",
+     40.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     90.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     3.4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

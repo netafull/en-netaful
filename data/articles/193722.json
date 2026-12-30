@@ -1,0 +1,157 @@
+{
+ "id": 193722,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/conbini-meshi/0193722.html",
+  "date": "2026-04-01T11:00:00",
+  "chain_ja": "ファミマ",
+  "item_ja": "ペプシコーラ 600ml"
+ },
+ "chain": "familymart",
+ "slug": "familymart-pepsi-cola-600ml-private-brand",
+ "item_en": "Pepsi Cola 600ml",
+ "size_en": "",
+ "title_en": "FamilyMart \"Pepsi Cola 600ml\" Review: Yours for 140 Yen! Pepsi Arrives as a Private Brand",
+ "description_en": "FamilyMart's \"Famimaru\" private brand now includes Pepsi Cola, with its familiar fizz and refreshing taste, in a 600ml bottle for 140 yen.",
+ "verdict_en": "Yes. It is the familiar Pepsi taste, and a cheaper drink choice is welcome now that konbini drinks cost nearly 200 yen.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/famima-pepsi-140-007.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 140,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 48
+ },
+ "extra_numbers": [
+  {
+   "value": 200,
+   "unit": "yen",
+   "ja": "200円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-pepsi-140-007.jpeg",
+   "alt_en": "Pepsi Cola 600ml: photo 1 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I drank FamilyMart's \"Pepsi Cola 600ml,\" a private brand cola released on March 31, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a Famimaru brand cola with a sparkling kick and a refreshing taste."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-pepsi-140-006.jpeg",
+   "alt_en": "Pepsi Cola 600ml: photo 2 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Tokai, Hokuriku, Kansai, Chugoku-Shikoku, Kyushu, and Okinawa, and costs 140 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Drinking it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-pepsi-140-002.jpeg",
+   "alt_en": "Pepsi Cola 600ml: photo 3 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "p",
+   "text": "I wondered why Pepsi Cola was listed in the new product information...!?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-pepsi-140-003.jpeg",
+   "alt_en": "Pepsi Cola 600ml: photo 4 of 5 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It was a cola with the Famimaru mark!"
+  },
+  {
+   "type": "p",
+   "text": "In other words, it is Pepsi Cola from FamilyMart's private brand."
+  },
+  {
+   "type": "p",
+   "text": "These days, convenience store drinks seem to cost a bit under 200 yen, and I have the impression prices have gone up a lot."
+  },
+  {
+   "type": "p",
+   "text": "If many people feel the same and are buying less than before, then it makes sense for FamilyMart to buy in bulk as a private brand and introduce slightly cheaper drinks."
+  },
+  {
+   "type": "p",
+   "text": "Of course, the taste is the familiar Pepsi Cola."
+  },
+  {
+   "type": "p",
+   "text": "Lately I have often bought private brand tea and barley tea at convenience stores, so I am glad Pepsi joins the options."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the drink!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts (per 100ml)"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/famima-pepsi-140-005.jpeg",
+   "alt_en": "Pepsi Cola 600ml: photo 5 of 5 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     48,
+     "kcal"
+    ],
+    [
+     "Protein",
+     0,
+     "g"
+    ],
+    [
+     "Fat",
+     0,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     11.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

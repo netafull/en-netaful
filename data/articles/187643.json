@@ -1,0 +1,148 @@
+{
+ "id": 187643,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0187643.html",
+  "date": "2026-01-04T12:30:00",
+  "chain_ja": "すき家",
+  "item_ja": "白髪ねぎ牛丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-shiraga-negi-gyudon-2025",
+ "item_en": "Shiraga Negi Gyudon",
+ "size_en": "",
+ "title_en": "Sukiya \"Shiraga Negi Gyudon\" Review: Crisp Shredded Green Onion Is the Star. Simple, but a Strong Bowl!",
+ "description_en": "Sukiya's gyudon topped with finely shredded white green onion (shiraga negi), Sukiya's special umami salt sauce, and black pepper. Regular size 660 yen.",
+ "verdict_en": "Yes. Crisp shiraga negi, a sesame-oil-scented salt sauce, and a kick of black pepper go perfectly with the beef; simple and very tasty.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-001.jpeg",
+ "glossary": [
+  "gyudon"
+ ],
+ "price": {
+  "yen": 660,
+  "kind": "list",
+  "note_en": "regular size"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 600,
+   "unit": "yen",
+   "ja": "600円"
+  },
+  {
+   "value": 860,
+   "unit": "yen",
+   "ja": "860円"
+  },
+  {
+   "value": 1060,
+   "unit": "yen",
+   "ja": "1,060円"
+  },
+  {
+   "value": 1240,
+   "unit": "yen",
+   "ja": "1,240円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-001.jpeg",
+   "alt_en": "Shiraga Negi Gyudon: photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Shiraga Negi Gyudon,\" a gyudon topped with crisp shiraga negi (finely shredded green onion), released by Sukiya on December 2, 2025."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Shiraga Negi Gyudon?"
+  },
+  {
+   "type": "p",
+   "text": "It is a gyudon with shiraga negi dressed in Sukiya's special umami salt sauce, sprinkled with black pepper as an accent."
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Mini: 600 yen",
+    "Regular: 660 yen",
+    "Chumori: 860 yen",
+    "Large: 860 yen",
+    "Tokumori: 1,060 yen",
+    "Mega: 1,240 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-002.jpeg",
+   "alt_en": "Shiraga Negi Gyudon: photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. I have already had the \"Akadare Shiraga Negi Gyudon\" (red sauce version), but Sukiya's \"shiraga negi\" gyudon is a sure thing."
+  },
+  {
+   "type": "p",
+   "text": "It is a menu item I like so much I eat it every time it comes out."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-003.jpeg",
+   "alt_en": "Shiraga Negi Gyudon: photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid open."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-004.jpeg",
+   "alt_en": "Shiraga Negi Gyudon: photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is great that the shiraga negi is piled high, without holding back."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-005.jpeg",
+   "alt_en": "Shiraga Negi Gyudon: photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With the umami salt sauce poured on, a sprinkle of black pepper."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/sukiya-umashio-gyudon-006.jpeg",
+   "alt_en": "Shiraga Negi Gyudon: photo 6 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "You could say it is just the usual gyudon topped with shiraga negi dressed in Sukiya's special umami salt sauce... but this shiraga negi goes perfectly with the beef."
+  },
+  {
+   "type": "p",
+   "text": "The crisp texture of shiraga negi, the sesame-oil-scented umami salt sauce, and the kick of black pepper make the rice go down like crazy. Simple, but very tasty. The winner!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": 209532,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0209532.html",
+  "date": "2026-09-18T10:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "定番メニューとの豚汁セット"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-gyu-yakiniku-don-tonjiru-set",
+ "item_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set",
+ "size_en": "",
+ "title_en": "Matsuya \"Tonjiru Set with Standard Menu Items\" Review: 623g, Gyu Yakiniku Don for 50 Yen Less",
+ "description_en": "Matsuya's new tonjiru sets take 30 to 70 yen off standard dishes when paired with tonjiru. I had the Gyu Yakiniku Don (grilled beef bowl) set; it weighed 623g and cost 820 yen.",
+ "verdict_en": "Yes. A hearty tonjiru with smooth tofu and a satisfying grilled beef bowl, at 50 yen off. Good value.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-003.jpeg",
+ "glossary": [
+  "tonjiru",
+  "teishoku",
+  "gyumeshi"
+ ],
+ "price": {
+  "yen": 820,
+  "kind": "list",
+  "note_en": "50 yen off the regular prices"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Gyu yakiniku don",
+    "net_g": 305,
+    "container_g": 8
+   },
+   {
+    "label_en": "Tonjiru",
+    "net_g": 318,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 623,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 600,
+   "unit": "g",
+   "ja": "600g"
+  },
+  {
+   "value": 30,
+   "unit": "yen",
+   "ja": "30円"
+  },
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  },
+  {
+   "value": 70,
+   "unit": "yen",
+   "ja": "70円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-003.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I tried Matsuya's \"Tonjiru Set with Standard Menu Items,\" sets released on September 15, 2026, that pair gyumeshi, donburi, or set meals with tonjiru (pork miso soup) at a discount."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "Pairing gyumeshi, donburi, or set meals with tonjiru makes them 30 to 70 yen cheaper than usual. Breakfast and lunch sets are excluded, but takeout is available."
+  },
+  {
+   "type": "p",
+   "text": "The discounts are as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Standard gyumeshi with tonjiru: 30 yen off each regular price",
+    "Standard donburi with tonjiru: 50 yen off each regular price",
+    "Standard set meals with tonjiru: 70 yen off each regular price"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "I would normally choose gyumeshi, but I remembered how good the \"Mini Kalbi\" I had recently was, so this time I got the \"Matsuya Gyu Yakiniku Don\" and \"tonjiru\" set. It was 820 yen with 50 yen off."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-001.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-006.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The standard item I chose was the \"Matsuya Gyu Yakiniku Don.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-008.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opening the lid, the grilled beef covers the whole bowl."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-013.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The star of the day (?), the \"tonjiru.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-016.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Actually, this may be my first tonjiru at Matsuya. In that sense, a good set."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-019.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Matsuya Gyu Yakiniku Don\" and \"tonjiru\" set with lids off. Just having a hearty tonjiru makes it feel somehow luxurious."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-023.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tonjiru is packed with tofu, carrot, lotus root, pork, green onion, and more. There was taro too. The tofu, probably made by Matsuya itself, is smooth and delicious. The sweet, rich soup is comforting on its own."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-025.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Matsuya Gyu Yakiniku Don\" is delicious, with a real grilled-meat feel."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-029.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It was delicious as is, but I could not forget the taste of the \"Mini Kalbi,\" so I changed the flavor with the yakiniku sauce \"New Barbecue.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-030.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It got super garlicky! That is tasty in its own way, but the \"Matsuya Gyu Yakiniku Don\" may be simpler and better as is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-010.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Matsuya Gyu Yakiniku Don weighed 305g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-tonjiru-set-014.jpeg",
+   "alt_en": "Matsuya Gyu Yakiniku Don + Tonjiru Set: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tonjiru weighed 318g (container 8g)."
+  },
+  {
+   "type": "p",
+   "text": "The total was 623g, a filling meal over 600g!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts: Matsuya Gyu Yakiniku Don"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     757,
+     "kcal"
+    ],
+    [
+     "Protein",
+     20.6,
+     "g"
+    ],
+    [
+     "Fat",
+     32.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     93.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4.2,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts: tonjiru"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     243,
+     "kcal"
+    ],
+    [
+     "Protein",
+     9.2,
+     "g"
+    ],
+    [
+     "Fat",
+     14.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     17.6,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     3.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

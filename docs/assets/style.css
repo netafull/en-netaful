@@ -1,0 +1,46 @@
+:root { --accent: #8D5A2B; --fg: #222; --bg: #fff; --muted: #666; --line: #e5e0da; --soft: #faf7f3; }
+@media (prefers-color-scheme: dark) {
+  :root { --accent: #E0B48A; --fg: #eee; --bg: #161412; --muted: #aaa; --line: #3a342e; --soft: #211d19; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+header.site, main, footer.site { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+header.site { padding-top: 16px; border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; font-size: 1.3rem; color: var(--accent); text-decoration: none; }
+.tagline { margin: 0; color: var(--muted); font-size: .9rem; }
+nav.main { margin: 8px 0 12px; }
+nav.main a { margin-right: 16px; }
+a { color: var(--accent); }
+h1 { line-height: 1.3; font-size: 1.7rem; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+.meta { color: var(--muted); font-size: .9rem; }
+.lead { font-size: 1.05rem; }
+dl.glance { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 12px 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; }
+dl.glance dt { font-size: .8rem; color: var(--muted); }
+dl.glance dd { margin: 0; font-weight: 600; }
+.verdict { border-left: 4px solid var(--accent); padding-left: 12px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+tr.total th, tr.total td { font-weight: 700; }
+caption { text-align: left; color: var(--muted); font-size: .9rem; }
+.note { color: var(--muted); font-size: .85rem; }
+figure.photo { margin: 16px 0; }
+figure.photo img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+figure.photo-placeholder { margin: 16px 0; }
+figure.photo-placeholder .ph { display: flex; align-items: center; justify-content: center; height: 160px; background: var(--soft); border: 1px dashed var(--line); color: var(--muted); border-radius: 8px; }
+figcaption { font-size: .85rem; color: var(--muted); margin-top: 4px; }
+ul.cards { list-style: none; padding: 0; }
+ul.cards li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+ul.cards .t { display: block; font-weight: 600; }
+ul.cards .meta, ul.cards .facts { display: block; font-size: .85rem; color: var(--muted); }
+ul.chains li { margin-bottom: 12px; }
+ul.chains p { margin: 4px 0 0; color: var(--muted); font-size: .9rem; }
+.terms dt { font-weight: 600; margin-top: 8px; }
+.terms dd { margin-left: 0; }
+.sources, .about-chain, .terms { border-top: 1px solid var(--line); margin-top: 24px; }
+footer.site { margin-top: 48px; padding: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+@media (max-width: 600px) {
+  table.ranking { display: block; overflow-x: auto; font-size: .85rem; }
+  table.ranking th, table.ranking td { padding: 6px 5px; }
+}

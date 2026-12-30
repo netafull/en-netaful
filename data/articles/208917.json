@@ -1,0 +1,150 @@
+{
+ "id": 208917,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0208917.html",
+  "date": "2026-09-07T11:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "かぐら南蛮味噌おむすび"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-kagura-nanban-miso-omusubi",
+ "item_en": "Kagura Nanban Miso Omusubi",
+ "size_en": "",
+ "title_en": "7-Eleven \"Kagura Nanban Miso Omusubi\" Review: Niigata-Only, a Spicy Miso That Goes with Rice",
+ "description_en": "7-Eleven Japan's Niigata-only rice ball is filled with a miso made from kagura nanban, a local chili from Yamakoshi, with a pleasant heat and savoriness. 181 yen.",
+ "verdict_en": "Yes, quite delicious. A spicy-sweet miso that keeps the rice going; I would like to keep a jar of it at home.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-002.jpeg",
+ "glossary": [
+  "konbini",
+  "onigiri"
+ ],
+ "price": {
+  "yen": 181,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 192
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-002.jpeg",
+   "alt_en": "Kagura Nanban Miso Omusubi: photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Kagura Nanban Miso Omusubi,\" a rice ball with a miso made from kagura nanban, released on September 1, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a rice ball featuring the sharp heat and savoriness of kagura nanban from Yamakoshi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-003.jpeg",
+   "alt_en": "Kagura Nanban Miso Omusubi: photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Niigata Prefecture and costs 181 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-001.jpeg",
+   "alt_en": "Kagura Nanban Miso Omusubi: photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. I was on a business trip to Niigata, so I figured I would try a regional exclusive."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-005.jpeg",
+   "alt_en": "Kagura Nanban Miso Omusubi: photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opened, it looks like an ordinary plain rice ball."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-008.jpeg",
+   "alt_en": "Kagura Nanban Miso Omusubi: photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Split in half, there is \"kagura nanban miso\" inside as a filling. By the way, kagura nanban is the name of a chili pepper. Eating it, the miso is spicy and sweet and makes you want more rice. I thought it was quite delicious."
+  },
+  {
+   "type": "p",
+   "text": "I heard this at a local izakaya: kagura nanban is known for its heat, but it apparently does not get hot without a big temperature difference between day and night. Yamakoshi fits that condition perfectly, so it has become a local specialty."
+  },
+  {
+   "type": "p",
+   "text": "It is sometimes grilled and eaten as is, but I was told many households make their own \"kagura nanban miso\" and keep it as a preserved food. A spicy miso I would definitely like to keep on hand."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-kagura-nanban-onigiri-004.jpeg",
+   "alt_en": "Kagura Nanban Miso Omusubi: photo 6 of 6 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     192,
+     "kcal"
+    ],
+    [
+     "Protein",
+     3.6,
+     "g"
+    ],
+    [
+     "Fat",
+     1.8,
+     "g"
+    ],
+    [
+     "Sugars",
+     39.2,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.2,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": 212354,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0212354.html",
+  "date": "2026-11-09T12:05:00",
+  "chain_ja": "松屋",
+  "item_ja": "牛豆腐キムチチゲ"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-gyu-tofu-kimchi-jjigae-set",
+ "item_en": "Gyu Tofu Kimchi Jjigae Set",
+ "size_en": "Tokumori (extra-large) rice",
+ "title_en": "Matsuya \"Gyu Tofu Kimchi Jjigae\" Review: 708g, the Winter Classic Is Back with Seafood Dashi, Soft Egg, and Extra-Large Rice",
+ "description_en": "Matsuya's winter Gyu Tofu Kimchi Jjigae is a spicy seafood-dashi stew of beef, tofu, and onion, served with an egg and rice. With extra-large rice it weighed 708g; 780 yen for the set.",
+ "verdict_en": "Yes, truly superb. The seafood savoriness and the gentle heat are irresistible, and the soft-boiled egg adds richness.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-002.jpg",
+ "glossary": [
+  "jjigae",
+  "tokumori"
+ ],
+ "price": {
+  "yen": 780,
+  "kind": "list",
+  "note_en": "set; 710 yen with the app's 70 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Gyu tofu kimchi jjigae",
+    "net_g": 383,
+    "container_g": 8
+   },
+   {
+    "label_en": "Tokumori rice",
+    "net_g": 325,
+    "container_g": 9
+   }
+  ],
+  "total": {
+   "g": 708,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 877
+ },
+ "extra_numbers": [
+  {
+   "value": 70,
+   "unit": "yen",
+   "ja": "70円"
+  },
+  {
+   "value": 580,
+   "unit": "yen",
+   "ja": "580円"
+  },
+  {
+   "value": 710,
+   "unit": "yen",
+   "ja": "710円"
+  },
+  {
+   "value": 1330,
+   "unit": "yen",
+   "ja": "1,330円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-002.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Gyu Tofu Kimchi Jjigae,\" a spicy-savory winter classic with seafood dashi, released on November 3, 2026."
+  },
+  {
+   "type": "p",
+   "text": "In short, it is a winter classic worth eating."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a jjigae (Korean stew) of beef, onion, tofu, and green onion in a spicy soup with the depth of seafood dashi. It has appeared every winter since 2022, and this is its fifth year."
+  },
+  {
+   "type": "p",
+   "text": "The set comes with a raw egg or a soft-boiled egg, which you can add to the stew to mellow the heat or put on your rice. There is also a set with grilled beef kalbi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-005.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Gyu Tofu Kimchi Jjigae Set\" is 780 yen, a la carte is 580 yen, and the \"Gyu Tofu Kimchi Jjigae with Beef Kalbi Set\" is 1,330 yen."
+  },
+  {
+   "type": "p",
+   "text": "As it happens, this jjigae came out while Matsuya Foods had suspended its official website and app after unauthorized access by a third party. It went on sale quietly, without much of an announcement."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-003.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is Matsuya's \"Gyu Tofu Kimchi Jjigae Set.\" With a coupon from the official app, I got 70 yen off and paid 710 yen. This time it was takeout, and I chose the soft-boiled egg."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-014.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. Extra-large rice was the same price, so tokumori it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-008.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "In the jjigae, you can see big pieces of tofu, beef, and green onion."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-011.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is full of seafood savoriness, so good that the soup alone keeps the rice going. You want to drink every drop."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-015.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I put the soft-boiled egg on the jjigae. Putting it on the rice is also an option!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-017.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The beef, soaked in the soup, is delicious and keeps the rice going too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-018.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Matsuya's tofu is as good as ever and adds heft."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-019.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Putting the beef on the rice with some soup is bliss!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-022.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Break the soft-boiled egg, and the yolk flows out. Coating the beef in it, or eating it with soup and rice, the richness on top of the spicy savoriness is irresistible."
+  },
+  {
+   "type": "p",
+   "text": "The jjigae went on sale quietly without an announcement, but in its fifth year it is a winter classic worth having. Why? Because the seafood savoriness with a little heat is irresistibly delicious. I think it is truly superb!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-006.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The gyu tofu kimchi jjigae weighed 383g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/matsuya-kimushi-chige-012.jpg",
+   "alt_en": "Gyu Tofu Kimchi Jjigae Set: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The extra-large rice weighed 325g (container 9g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     877,
+     "kcal"
+    ],
+    [
+     "Protein",
+     31.4,
+     "g"
+    ],
+    [
+     "Fat",
+     34.4,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     106,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     6.7,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

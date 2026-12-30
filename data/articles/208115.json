@@ -1,0 +1,182 @@
+{
+ "id": 208115,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0208115.html",
+  "date": "2026-08-23T17:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "ツナマヨネーズ"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-hand-rolled-onigiri-tuna-mayonnaise",
+ "item_en": "Hand-Rolled Onigiri Tuna Mayonnaise",
+ "size_en": "",
+ "title_en": "7-Eleven \"Tuna Mayonnaise\" Onigiri Review: 119g, the Classic Rice Ball Full of Tuna Mayo",
+ "description_en": "7-Eleven Japan's classic hand-rolled onigiri is filled with tuna dressed in rich mayonnaise and wrapped in crisp nori. It weighed 119g and costs 196 yen.",
+ "verdict_en": "Yes. Plenty of tuna mayo inside. Why do tuna and mayo go so well with rice? The best.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-005.jpeg",
+ "glossary": [
+  "konbini",
+  "onigiri"
+ ],
+ "price": {
+  "yen": 196,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Onigiri",
+    "net_g": 119,
+    "container_g": 1,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 258
+ },
+ "extra_numbers": [
+  {
+   "value": 50,
+   "unit": "yen",
+   "ja": "50円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-005.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Hand-Rolled Onigiri Tuna Mayonnaise,\" one of 7-Eleven's classic rice balls."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a hand-rolled rice ball with a filling of tuna dressed in rich mayonnaise, eaten wrapped in crisp nori."
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, Kinki, Shimane, Hiroshima, Yamaguchi, Fukuoka, Saga, Nagasaki, Kumamoto, Oita, and Okinawa, and costs 196 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-002.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "p",
+   "text": "There was a campaign with 50 yen off when you buy two rice balls or sushi at once, so I had one for the first time in a while."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-012.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Together with the \"Charcoal-Grilled Silver Salmon,\" I had nori-wrapped rice balls for the first time in a while."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-013.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This time I chose two rice balls for the campaign. Umeboshi was hard to pass up, but I chose salmon and tuna mayo. For now, they are my personal top two."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-014.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Split in half, there is plenty of tuna mayo inside. I kept my distance from tuna mayo for a while, but lately, when it comes to rice balls, my body craves tuna mayo."
+  },
+  {
+   "type": "p",
+   "text": "Why do tuna and mayonnaise go so well with rice? The best!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-010.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Hand-Rolled Onigiri Tuna Mayonnaise weighed 119g (container 1g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/711-tunamayo-009.jpeg",
+   "alt_en": "Hand-Rolled Onigiri Tuna Mayonnaise: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     258,
+     "kcal"
+    ],
+    [
+     "Protein",
+     5.2,
+     "g"
+    ],
+    [
+     "Fat",
+     10.6,
+     "g"
+    ],
+    [
+     "Sugars",
+     34.6,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     1.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

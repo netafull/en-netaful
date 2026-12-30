@@ -1,0 +1,191 @@
+{
+  "id": 220895,
+  "status": "published",
+  "source": {
+    "url": "https://netaful.jp/fast-food/0220895.html",
+    "date": "2026-12-29T17:30:00",
+    "chain_ja": "松屋",
+    "item_ja": "どっさり牛皿定食"
+  },
+  "chain": "matsuya",
+  "slug": "matsuya-dossari-gyuzara-teishoku",
+  "item_en": "Dossari Gyuzara Teishoku",
+  "size_en": "Extra-large rice",
+  "title_en": "Matsuya \"Dossari Gyuzara Teishoku\" Review: 642g of Beef and Rice, One Day Only",
+  "description_en": "Matsuya's one-day-only Dossari Gyuzara Teishoku packs three times the beef of a regular gyumeshi. With extra-large rice, the beef and rice weighed 642g.",
+  "verdict_en": "Yes. It really is a heaping pile of beef, and the extra-large rice holds up to it.",
+  "glossary": [
+    "teishoku",
+    "gyumeshi",
+    "gyuzara",
+    "tokumori"
+  ],
+  "price": {
+    "yen": 1190,
+    "kind": "list",
+    "note_en": "Takeout, extra-large rice"
+  },
+  "weights": {
+    "parts": [
+      {
+        "label_en": "Extra-large rice",
+        "label_ja": "ライス特盛",
+        "net_g": 340,
+        "container_g": 9
+      },
+      {
+        "label_en": "Beef plate (gyuzara)",
+        "label_ja": "牛皿",
+        "net_g": 302,
+        "container_g": 8
+      }
+    ],
+    "total": {
+      "g": 642,
+      "basis": "parts_sum"
+    }
+  },
+  "menu": {
+    "intro_en": "Prices at Matsuya's December 29 Meat Day promotion (the four grilled-meat W set meals were 200 yen off):",
+    "items": [
+      {
+        "name_en": "Beef yakiniku W teishoku",
+        "regular_yen": 1380,
+        "yen": 1180
+      },
+      {
+        "name_en": "Kalbi yakiniku W teishoku",
+        "regular_yen": 1380,
+        "yen": 1180
+      },
+      {
+        "name_en": "Pork loin yakiniku W teishoku",
+        "regular_yen": 1240,
+        "yen": 1040
+      },
+      {
+        "name_en": "Ginger pork W teishoku",
+        "regular_yen": 1340,
+        "yen": 1140
+      },
+      {
+        "name_en": "Dossari Gyuzara Teishoku",
+        "yen": 1190
+      }
+    ]
+  },
+  "nutrition": null,
+  "extra_numbers": [
+    {
+      "value": 200,
+      "unit": "yen",
+      "ja": "200円引き",
+      "why": "Meat Day discount on the W set meals"
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "I tried Matsuya's \"Dossari Gyuzara Teishoku,\" a one-day-only set meal sold on December 29, 2026, for Matsuya's \"Meat Day\" promotion. \"Dossari\" means \"a heaping pile,\" and this set lives up to the name: the beef plate contains three times as much beef as a regular gyumeshi."
+    },
+    {
+      "type": "h2",
+      "text": "Is it good?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. This is genuinely a heaping pile of meat. I have tried Matsuya's \"MEGA\" size before and felt it was not that much, but this one is different. The extra-large rice holds up well against the mountain of beef."
+    },
+    {
+      "type": "h2",
+      "text": "What is the Dossari Gyuzara Teishoku?"
+    },
+    {
+      "type": "p",
+      "text": "It was sold for one day only, from midnight to 11:59 p.m. on December 29, 2026, as part of Matsuya's Meat Day promotion. The beef portion is three times that of a regular gyumeshi."
+    },
+    {
+      "type": "p",
+      "text": "Orders were accepted only through Matsuya Foods' official apps (\"Matsuben Net\" and \"Matsuya Mobile Order\"), not at the ticket machines or tablets in stores. The \"Matsuben Delivery\" service was not included. You could eat in or take out, but takeout did not include miso soup."
+    },
+    {
+      "type": "menu"
+    },
+    {
+      "type": "p",
+      "text": "I ordered the Dossari Gyuzara Teishoku for takeout with extra-large rice. The price was 1,190 yen."
+    },
+    {
+      "type": "h2",
+      "text": "Eating it"
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-004.jpg",
+      "alt_en": "The takeout set: beef plate, extra-large rice, salad, and pickles in separate containers.",
+      "caption_en": "The takeout set: beef plate, extra-large rice, salad, and pickles in separate containers."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-009.jpg",
+      "alt_en": "The beef plate with the lid open: beef and onions piled high.",
+      "caption_en": "The beef plate with the lid open: beef and onions piled high."
+    },
+    {
+      "type": "p",
+      "text": "Here it is: the beef plate, extra-large rice, fresh vegetable salad, and mini pickles, each in its own container. I chose sesame dressing for the salad."
+    },
+    {
+      "type": "p",
+      "text": "Open the beef plate and it is packed with beef and onions. You can tell from the look of it that there is a lot. Up close, the amount of beef is obvious. Unlike the MEGA size, this really feels like a heaping pile of meat."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-015.jpg",
+      "alt_en": "Lifting a big bite of beef and onions with chopsticks.",
+      "caption_en": "Lifting a big bite of beef and onions with chopsticks."
+    },
+    {
+      "type": "p",
+      "text": "Lift up a generous bite of beef and onions with chopsticks. The seasoning is on the salty side, which makes the rice disappear fast."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-019.jpg",
+      "alt_en": "Beef piled onto the extra-large rice.",
+      "caption_en": "Beef piled onto the extra-large rice."
+    },
+    {
+      "type": "p",
+      "text": "I put the beef on top of the extra-large rice, and the rice holds the heaping beef well. Eating the beef and rice together, you really feel the \"dossari\" volume. No holding back, just digging into the meat. It was great."
+    },
+    {
+      "type": "p",
+      "text": "Mini pickles are unusual for a takeout set meal, and they made a nice palate cleanser. With the fresh salad included, I finished by balancing the meat and rice with vegetables."
+    },
+    {
+      "type": "h2",
+      "text": "How much does it weigh?"
+    },
+    {
+      "type": "p",
+      "text": "I weighed it, as always."
+    },
+    {
+      "type": "weights"
+    },
+    {
+      "type": "p",
+      "text": "Three times the beef of a regular gyumeshi is no joke."
+    },
+    {
+      "type": "p",
+      "text": "This was a one-day-only Meat Day item, but the satisfaction was real. Extra-large rice was the right call. If anything, there was so much meat that the rice almost ran out. If Matsuya sells it again, I would happily eat it again."
+    },
+    {
+      "type": "p",
+      "text": "Gochisousama, thanks for the meal!"
+    }
+  ],
+  "featured_image": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-028.jpg"
+}

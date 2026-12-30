@@ -1,0 +1,238 @@
+{
+ "id": 187741,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0187741.html",
+  "date": "2026-01-06T12:15:00",
+  "chain_ja": "松屋",
+  "item_ja": "元祖ネギ塩厚切り豚カルビ丼"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-ganso-negi-shio-atsugiri-buta-kalbi-don",
+ "item_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don",
+ "size_en": "Regular rice",
+ "title_en": "Matsuya \"Ganso Negi Shio Atsugiri Buta Kalbi Don\" Review: 353g, Effectively 590 Yen with a 100-Point Gift",
+ "description_en": "Matsuya's revived bowl of juicy thick-cut pork kalbi with a refreshing salt sauce and lots of crisp green onion. The regular size weighed 353g as takeout (topping 149g, rice 204g); 690 yen, effectively 590 yen with 100 points.",
+ "verdict_en": "Yes. Thick, juicy pork with a well-balanced salt sauce and heaps of crisp green onion; a good pork bowl when you do not want beef.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-003.jpeg",
+ "glossary": [
+  "kalbi"
+ ],
+ "price": {
+  "yen": 690,
+  "kind": "list",
+  "note_en": "regular size; effectively 590 yen with the 100-point gift"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Topping (pork kalbi and green onion)",
+    "net_g": 149,
+    "container_g": 11,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Regular rice",
+    "net_g": 204,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 353,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 590,
+   "unit": "yen",
+   "ja": "590円"
+  },
+  {
+   "value": 660,
+   "unit": "yen",
+   "ja": "660円"
+  },
+  {
+   "value": 910,
+   "unit": "yen",
+   "ja": "910円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-003.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Ganso Negi Shio Atsugiri Buta Kalbi Don\" (the original green onion and salt thick-cut pork kalbi bowl), a revival of a popular Matsuya bowl. This time there was a 100-point gift in the Matsuben Net-only \"New Year Bowl Bento Point Up,\" so I tried it."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a bowl featuring a refreshing salt sauce, crisp green onion, and juicy thick-cut pork kalbi."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-004.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small: 660 yen",
+    "Regular: 690 yen",
+    "Large: 910 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Using the 100-point gift of the Matsuben Net-only \"New Year Bowl Bento Point Up,\" I could have the regular size for effectively 590 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-002.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-005.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "If you order it separated, the container has two layers, rice and topping. There is a lot of sauce, so if you do not like your rice soaked, the separate container is recommended."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-009.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The thick-cut pork kalbi is topped with a surprising amount of green onion!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-011.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice is regular."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-017.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Put the pork kalbi on the rice, and the \"Ganso Negi Shio Atsugiri Buta Kalbi Don\" is complete."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-015.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Loads of green onion. Irresistible for green onion lovers!"
+  },
+  {
+   "type": "p",
+   "text": "By the way, the 100-point gift also applies to the \"Gyu Bibin Don Bento,\" \"Kimukaru Don Bento,\" and \"Shin Yaki Gyumeshi Bento.\" All are 690 yen."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-023.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "As expected from thick-cut pork kalbi, it is surprisingly thick."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-020.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eaten with plenty of crisp green onion, the juicy pork fat tastes even better."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-024.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The pork's savoriness and the salt sauce are well balanced, and the rice kept going. Recommended for people who want a pork bowl rather than beef. The 100-point gift continues until January 18, 2026."
+  },
+  {
+   "type": "p",
+   "text": "The weights of the \"Ganso Negi Shio Atsugiri Buta Kalbi Don\" are as follows."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-008.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"atama\" (topping) of the bowl was 149g (container 11g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-100off-atsugiri-buta-007.jpeg",
+   "alt_en": "Ganso Negi Shio Atsugiri Buta Kalbi Don: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The regular rice was 204g (container 8g)."
+  },
+  {
+   "type": "p",
+   "text": "As a \"Ganso Negi Shio Atsugiri Buta Kalbi Don,\" it is 353g. Just the right volume for a quick meal."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

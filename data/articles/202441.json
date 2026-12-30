@@ -1,0 +1,280 @@
+{
+ "id": 202441,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0202441.html",
+  "date": "2026-04-24T10:30:00",
+  "chain_ja": "松のや",
+  "item_ja": "超厚切りロースかつ"
+ },
+ "chain": "matsunoya",
+ "slug": "matsunoya-ultra-thick-cut-pork-loin-katsu",
+ "item_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku",
+ "size_en": "Extra-large rice",
+ "title_en": "Matsunoya \"Ultra-Thick-Cut Pork Loin Katsu\" Review: 555g, a Stunning 3cm Thick! The 200g-Class Cutlet Will Fill You Up",
+ "description_en": "Matsunoya's signature pork loin katsu at double weight, 160g of aged chilled pork in special fresh panko, about 3cm thick at its thickest. With extra-large rice it weighed 555g; 980 yen, 880 yen with an app coupon.",
+ "verdict_en": "Yes. Moist, tender meat that you really bite into, with red salt bringing out the flavor. Tastier than the usual cutlet and a bargain with the coupon.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-006.jpeg",
+ "glossary": [
+  "teishoku",
+  "tonkatsu",
+  "karaage",
+  "furai",
+  "katsudon",
+  "tokumori"
+ ],
+ "price": {
+  "yen": 980,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Ultra-thick-cut pork loin katsu",
+    "net_g": 203,
+    "container_g": 11,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Extra-large rice",
+    "net_g": 352,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 555,
+   "basis": "net"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 100,
+   "unit": "g",
+   "ja": "100g"
+  },
+  {
+   "value": 160,
+   "unit": "g",
+   "ja": "160g"
+  },
+  {
+   "value": 200,
+   "unit": "g",
+   "ja": "200g"
+  },
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 680,
+   "unit": "yen",
+   "ja": "680円"
+  },
+  {
+   "value": 750,
+   "unit": "yen",
+   "ja": "750円"
+  },
+  {
+   "value": 880,
+   "unit": "yen",
+   "ja": "880円"
+  },
+  {
+   "value": 1080,
+   "unit": "yen",
+   "ja": "1,080円"
+  },
+  {
+   "value": 1260,
+   "unit": "yen",
+   "ja": "1,260円"
+  },
+  {
+   "value": 1280,
+   "unit": "yen",
+   "ja": "1,280円"
+  },
+  {
+   "value": 1420,
+   "unit": "yen",
+   "ja": "1,420円"
+  },
+  {
+   "value": 1520,
+   "unit": "yen",
+   "ja": "1,520円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-006.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 1 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsunoya's \"Ultra-Thick-Cut Pork Loin Katsu,\" a pork loin katsu at double the weight, released on April 22, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It takes Matsunoya's signature \"pork loin katsu,\" made with aged chilled pork and finished crisp and toasty in special fresh panko, and doubles the weight to 160g."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-005.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 2 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ultra-Thick-Cut Pork Loin Katsu Teishoku: 980 yen",
+    "Ultra-Thick-Cut Oni-Oroshi Ponzu Pork Loin Katsu Teishoku: 1,080 yen",
+    "Ultra-Thick-Cut Miso Pork Loin Katsu Teishoku: 1,080 yen",
+    "Ultra-Thick-Cut Pork Loin Katsu & Karaage Teishoku: 1,280 yen",
+    "Ultra-Thick-Cut Pork Loin Katsu & 1 Fried Shrimp Teishoku: 1,280 yen",
+    "Ultra-Thick-Cut Pork Loin Katsu & 2 Fried Shrimp Teishoku: 1,520 yen",
+    "Ultra-Thick-Cut Pork Loin Katsu & 1 Chicken Tender Katsu Teishoku: 1,260 yen",
+    "Ultra-Thick-Cut Pork Loin Katsu & 2 Chicken Tender Katsu Teishoku: 1,420 yen",
+    "Ultra-Thick-Cut Pork Loin Katsudon: 980 yen",
+    "Ultra-Thick-Cut Pork Loin Katsu (katsu only): 680 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I got the \"Ultra-Thick-Cut Pork Loin Katsu Teishoku (980 yen)\" to go. There was a coupon in the official app, so I could eat it for 880 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-003.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 3 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. Being a set meal, it comes with a fresh salad. Red salt is included too."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-008.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 4 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two tiers, rice and the main dish. Rice up to extra-large was the same price, so this time I went extra-large. Fully ready to eat heartily."
+  },
+  {
+   "type": "p",
+   "text": "But before that."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-019.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 5 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The double weight of 160g looked so thick that I measured it: about 3cm at the thickest part. Truly living up to the name \"ultra-thick-cut.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-011.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 6 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Now, once again, let's eat!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-017.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 7 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A sprinkle, sprinkle of red salt on the extra-thick pork loin katsu."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-020.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 8 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Bite into it... yes, a pork loin katsu so thick that \"bite into it\" is the right phrase. Eating the moist, tender meat with red salt makes the savoriness stand out."
+  },
+  {
+   "type": "p",
+   "text": "This aged chilled pork seems tastier than the usual pork loin katsu. No, I am sure it is tastier."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-018.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 9 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "In between bites of salad with my beloved carrot dressing, I lightly finished off the extra-large rice too. Extra-thick pork loin katsu calls for an extra-heaped serving of rice, after all. The fat was delicious too!"
+  },
+  {
+   "type": "p",
+   "text": "I do not know whether it is so savory because it is extra-thick, or because it is cut from a different part even though it is all loin, but anyway, it is delicious. At this level of deliciousness, 880 yen is a real bargain."
+  },
+  {
+   "type": "p",
+   "text": "You also want to know how many grams the \"ultra-thick-cut\" is, right? I weighed it!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-010.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 10 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The ultra-thick-cut pork loin katsu weighed 203g (container 11g). The meat weighs 160g and the pork loin katsu 203g, and it is properly filling. Just the best."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/matsunoya-atsu-rusu-009.jpeg",
+   "alt_en": "Ultra-Thick-Cut Pork Loin Katsu Teishoku: photo 11 of 11 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice weighed 352g (container 8g) (Matsuya's large rice is about 300g)."
+  },
+  {
+   "type": "p",
+   "text": "The total weight came to 555g. No wonder I got full!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "The \"Barley Pork Loin Katsu,\" 25% larger at 100g for 750 yen, was quite good too, but about 3cm and about 200g makes a different impact."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

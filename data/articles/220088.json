@@ -1,0 +1,254 @@
+{
+ "id": 220088,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0220088.html",
+  "date": "2026-12-21T11:00:00",
+  "chain_ja": "すき家",
+  "item_ja": "黒毛和牛 霜降り和牛丼"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-kuroge-wagyu-shimofuri-wagyu-don",
+ "item_en": "Kuroge Wagyu Shimofuri Wagyu Don",
+ "size_en": "Regular",
+ "title_en": "Sukiya \"Kuroge Wagyu Shimofuri Wagyu Don\" Review: 303g, Glossy Marbled Wagyu That Melts in Your Mouth",
+ "description_en": "Sukiya's limited Kuroge Wagyu Shimofuri Wagyu Don tops rice with thin slices of marbled Japanese Black wagyu. The regular size, taken out, weighed 303g and costs 1,280 yen.",
+ "verdict_en": "Yes. The glossy marbled beef is tender and melts in your mouth, and the garlicky sauce suits the rice. Not cheap at 1,280 yen, but a satisfying year-end treat.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-016.jpg",
+ "glossary": [
+  "gyudon",
+  "wagyu"
+ ],
+ "price": {
+  "yen": 1280,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Rice (with sauce)",
+    "net_g": 236,
+    "container_g": 10
+   },
+   {
+    "label_en": "Wagyu and green onion",
+    "net_g": 67,
+    "container_g": 15
+   }
+  ],
+  "total": {
+   "g": 303,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 6,
+   "unit": "g",
+   "ja": "6g"
+  },
+  {
+   "value": 60,
+   "unit": "g",
+   "ja": "60g"
+  },
+  {
+   "value": 1330,
+   "unit": "yen",
+   "ja": "1,330円"
+  },
+  {
+   "value": 1390,
+   "unit": "yen",
+   "ja": "1,390円"
+  },
+  {
+   "value": 1440,
+   "unit": "yen",
+   "ja": "1,440円"
+  },
+  {
+   "value": 2180,
+   "unit": "yen",
+   "ja": "2,180円"
+  },
+  {
+   "value": 2290,
+   "unit": "yen",
+   "ja": "2,290円"
+  },
+  {
+   "value": 2980,
+   "unit": "yen",
+   "ja": "2,980円"
+  },
+  {
+   "value": 3090,
+   "unit": "yen",
+   "ja": "3,090円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-016.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Sukiya's \"Kuroge Wagyu Shimofuri Wagyu Don,\" a limited-quantity bowl going on sale at 9 a.m. on December 22, 2026: belly of Japanese Black wagyu beef and shredded white leek over rice, with a special sauce. I was able to get it for takeout at a store selling it ahead of the launch."
+  },
+  {
+   "type": "p",
+   "text": "In short, the glossy marbled beef was tender, and I came away feeling I had treated myself to something good at the end of the year."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Kuroge Wagyu Shimofuri Wagyu Don?"
+  },
+  {
+   "type": "p",
+   "text": "It uses moderately marbled Japanese Black wagyu, slowly cooked at a low temperature and sliced thin. The soy-based special sauce contains grated garlic, onion, and black pepper, and wasabi comes on the side to add as you like."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-004.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Kuroge Wagyu Shimofuri Wagyu Don: regular 1,280 yen, large rice 1,330 yen, tokumori (extra large) 2,180 yen",
+    "Ontama (soft-boiled egg) Shimofuri Wagyu Don: regular 1,390 yen, large rice 1,440 yen, tokumori 2,290 yen, mega 3,090 yen",
+    "Mega Shimofuri Wagyu Don: 2,980 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "It is limited in quantity, and the end date has not been set. Sales may stop for the day when the ingredients run out. This time I bought the regular size for takeout."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-001.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The takeout came in a two-tier container with the rice and the beef separate."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-006.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Under the lid, shredded white leek sits on the thinly sliced beef, with the special sauce and wasabi on the side."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-007.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice already had some sauce on it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-012.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "First, I put the wagyu slices on the rice. There were 10 slices. Each is thin, but there is plenty."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-013.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "And look how it glistens! You can tell it is rich. Just by looking, it is clearly marbled."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-019.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Add the leek and wasabi, pour over the sauce, and it is done."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-020.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The beef is tender, with a texture that seems to melt in the mouth. The garlicky sauce is delicious and goes perfectly with the rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-024.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The crisp leek was nice, too, and the heat of the wasabi is a perfect match for marbled beef."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-008.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rice with sauce weighed 236g (container 10g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-009.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The marbled wagyu and leek weighed 67g (container 15g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-shimofuri-010.jpg",
+   "alt_en": "Kuroge Wagyu Shimofuri Wagyu Don: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The marbled wagyu alone weighed 60g (container 15g). That works out to 6g per slice."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "At 1,280 yen for the regular size, it is not cheap. But I did get the satisfaction of eating something good at the end of the year, and eating something you rarely get to try, at Sukiya of all places, was a unique experience."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

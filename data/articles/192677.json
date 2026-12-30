@@ -1,0 +1,178 @@
+{
+ "id": 192677,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0192677.html",
+  "date": "2026-03-06T11:30:00",
+  "chain_ja": "すき家",
+  "item_ja": "Sukiシェイクリッチチョコレート"
+ },
+ "chain": "sukiya",
+ "slug": "sukiya-suki-shake-rich-chocolate",
+ "item_en": "Suki Shake Rich Chocolate",
+ "size_en": "M",
+ "title_en": "Sukiya \"Suki Shake Rich Chocolate\" Review: A Rich Chocolate Shake with 80% Cacao Is Delicious!",
+ "description_en": "Sukiya's rich chocolate shake uses an 80% cacao chocolate sauce and is topped with chocolate crunch and chocolate chips. S 190 yen, M 250 yen, L 340 yen.",
+ "verdict_en": "Yes. Bitter chocolate in a cold, sweet vanilla shake, with crunchy toppings; the M size was enough and a real bargain.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-004.jpeg",
+ "glossary": [],
+ "price": {
+  "yen": 250,
+  "kind": "list",
+  "note_en": "M size"
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 301
+ },
+ "extra_numbers": [
+  {
+   "value": 190,
+   "unit": "yen",
+   "ja": "190円"
+  },
+  {
+   "value": 340,
+   "unit": "yen",
+   "ja": "340円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-004.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I drank Sukiya's \"Suki Shake Rich Chocolate,\" a rich chocolate drink released on February 5, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a rich shake made with a chocolate sauce of 80% cacao."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-003.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "S: 190 yen",
+    "M: 250 yen",
+    "L: 340 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had the M size (250 yen)."
+  },
+  {
+   "type": "h2",
+   "text": "Drinking it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-001.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "p",
+   "text": "Sukiya's sweets are properly delicious too. The \"Suki Shake Rich Chocolate\" had good reviews, so I wanted to try it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-007.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-010.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is topped with chocolate crunch and chocolate chips. As expected of \"rich chocolate.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-012.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "At the bottom, there is a \"chocolate chamber\" rather than a magma chamber."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/03/sukiya-choco-drink-013.jpeg",
+   "alt_en": "Suki Shake Rich Chocolate: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I stirred it round and round before drinking. Sip it up, and a bitter chocolate flavor spreads within the cold sweetness of the vanilla shake. And the chocolate crunch and chocolate chips on top have a nice crunchy texture."
+  },
+  {
+   "type": "p",
+   "text": "This is good! Personally the M size was enough, and this rich chocolate drink for 250 yen is a real bargain."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the drink!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     301,
+     "kcal"
+    ],
+    [
+     "Protein",
+     5.5,
+     "g"
+    ],
+    [
+     "Fat",
+     10.9,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     45.5,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

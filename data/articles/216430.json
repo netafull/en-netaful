@@ -1,0 +1,195 @@
+{
+ "id": 216430,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0216430.html",
+  "date": "2026-11-29T13:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "アメリカンドッグ"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-american-dog",
+ "item_en": "American Dog (Corn Dog)",
+ "size_en": "",
+ "title_en": "7-Eleven \"American Dog\" Review: 105g, Still Chewy When Cold, with a Proper Sausage Inside",
+ "description_en": "7-Eleven Japan's American Dog, a hot-snack corn dog, is chewy even when cold, with a solid sausage inside. It weighed 105g; 139 yen before tax.",
+ "verdict_en": "Yes. Even a little cold, the batter is chewy, and it is the classic taste. At half price, an amazing deal.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-007.jpg",
+ "glossary": [
+  "konbini",
+  "hot-snack"
+ ],
+ "price": {
+  "yen": 139,
+  "kind": "list",
+  "note_en": "before tax"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Corn dog",
+    "net_g": 105,
+    "container_g": 5,
+    "container_label_en": "bag and stick"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 292
+ },
+ "extra_numbers": [
+  {
+   "value": 69,
+   "unit": "yen",
+   "ja": "69円"
+  },
+  {
+   "value": 74,
+   "unit": "yen",
+   "ja": "74円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-007.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had 7-Eleven's \"American Dog\" (corn dog), a classic of its hot-snack counter. It was half price in a Black Friday daily sale, so I bought one."
+  },
+  {
+   "type": "p",
+   "text": "In short, the American Dog was chewy even after cooling, the classic taste."
+  },
+  {
+   "type": "h2",
+   "text": "What is the American Dog?"
+  },
+  {
+   "type": "p",
+   "text": "7-Eleven's American Dog has a crisp outside and fluffy batter inside. The batter is lightly sweet, with an excellent balance between batter and sausage. Ketchup and mustard come with it."
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, and other regions, and costs 139 yen (before tax)."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-001.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-013.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The receipt. At half price, it was 69 yen (before tax), 74 yen in total. Half of 139 yen is powerful!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-005.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-008.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cut in half. A proper sausage inside."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-010.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With the ketchup and mustard on. It had cooled a bit, but the batter was chewy and delicious. The classic taste."
+  },
+  {
+   "type": "p",
+   "text": "Getting this for 69 yen is amazing."
+  },
+  {
+   "type": "p",
+   "text": "Now, the weight."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-003.jpg",
+   "alt_en": "American Dog (Corn Dog): photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The American Dog weighed 105g (bag and stick 5g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     292,
+     "kcal"
+    ],
+    [
+     "Protein",
+     6.2,
+     "g"
+    ],
+    [
+     "Fat",
+     10.3,
+     "g"
+    ],
+    [
+     "Sugars",
+     42,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     1.3,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

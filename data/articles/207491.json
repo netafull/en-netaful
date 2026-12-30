@@ -1,0 +1,233 @@
+{
+ "id": 207491,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0207491.html",
+  "date": "2026-08-07T19:00:00",
+  "chain_ja": "かつや",
+  "item_ja": "カツ丼（竹）"
+ },
+ "chain": "katsuya",
+ "slug": "katsuya-katsudon-take",
+ "item_en": "Katsudon (Take)",
+ "size_en": "",
+ "title_en": "Katsuya \"Katsudon (Take)\" Review: 558g, the Classic with a 120g Pork Loin Cutlet, 150 Yen Off for a Limited Time",
+ "description_en": "Katsuya's \"Thanksgiving\" sale took 150 yen off popular items. Its classic Katsudon (Take) with a 120g pork loin cutlet weighed 558g; 869 yen normally, 691 yen as a takeout bento during the sale.",
+ "verdict_en": "Yes. A big, thick, crisp, juicy cutlet in egg and dashi, very filling, and a real bargain at the sale price.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-003.jpeg",
+ "glossary": [
+  "katsudon",
+  "tonkatsu",
+  "tonjiru"
+ ],
+ "price": {
+  "yen": 869,
+  "kind": "list",
+  "note_en": "regular price; 704 yen in store or 691 yen as a takeout bento during the sale"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Katsudon",
+    "net_g": 558,
+    "container_g": 9
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 120,
+   "unit": "g",
+   "ja": "120g"
+  },
+  {
+   "value": 150,
+   "unit": "yen",
+   "ja": "150円"
+  },
+  {
+   "value": 691,
+   "unit": "yen",
+   "ja": "691円"
+  },
+  {
+   "value": 704,
+   "unit": "yen",
+   "ja": "704円"
+  },
+  {
+   "value": 734,
+   "unit": "yen",
+   "ja": "734円"
+  },
+  {
+   "value": 748,
+   "unit": "yen",
+   "ja": "748円"
+  },
+  {
+   "value": 799,
+   "unit": "yen",
+   "ja": "799円"
+  },
+  {
+   "value": 814,
+   "unit": "yen",
+   "ja": "814円"
+  },
+  {
+   "value": 885,
+   "unit": "yen",
+   "ja": "885円"
+  },
+  {
+   "value": 902,
+   "unit": "yen",
+   "ja": "902円"
+  },
+  {
+   "value": 907,
+   "unit": "yen",
+   "ja": "907円"
+  },
+  {
+   "value": 913,
+   "unit": "yen",
+   "ja": "913円"
+  },
+  {
+   "value": 924,
+   "unit": "yen",
+   "ja": "924円"
+  },
+  {
+   "value": 979,
+   "unit": "yen",
+   "ja": "979円"
+  },
+  {
+   "value": 1067,
+   "unit": "yen",
+   "ja": "1,067円"
+  },
+  {
+   "value": 1089,
+   "unit": "yen",
+   "ja": "1,089円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-003.jpeg",
+   "alt_en": "Katsudon (Take): photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Katsuya's \"Katsudon (Take).\" Until August 14, 2026, Katsuya is holding a \"Thanksgiving\" sale with 150 yen off popular items. This time I had its classic \"Katsudon (Take)\" with a 120g pork loin cutlet."
+  },
+  {
+   "type": "h2",
+   "text": "Katsuya's \"Thanksgiving\" runs until August 14"
+  },
+  {
+   "type": "p",
+   "text": "Katsuya is holding a \"Thanksgiving\" sale for 8 days only, from August 7 to August 14, 2026."
+  },
+  {
+   "type": "p",
+   "text": "It is split into a first and second round with different items, each taking 150 yen off four popular items. Takeout is available too."
+  },
+  {
+   "type": "h2",
+   "text": "Round 1: August 7 to 9"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Katsudon (Take), 120g pork loin: 869 yen to 704 yen; bento 691 yen",
+    "Sauce Katsudon (Take), 120g pork loin: 869 yen to 704 yen; bento 691 yen",
+    "Pork Loin Cutlet Teishoku, 120g pork loin, rice, small tonjiru: 913 yen to 748 yen; bento 734 yen",
+    "Oroshi (Grated Daikon) Cutlet Teishoku, 120g pork loin, rice, small tonjiru: 1,067 yen to 902 yen; bento 885 yen"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Round 2: August 10 to 14"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Pork Loin Cutlet Teishoku, 120g pork loin, rice, small tonjiru: 913 yen to 748 yen; bento 734 yen",
+    "Oroshi Cutlet Teishoku, 120g pork loin, rice, small tonjiru: 1,067 yen to 902 yen; bento 885 yen",
+    "Katsu Curry (Take), 120g pork loin: 1,089 yen to 924 yen; bento 907 yen",
+    "Two-Egg Katsudon (Take), 120g pork loin: 979 yen to 814 yen; bento 799 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I took out the \"Katsudon (Take)\"!"
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-001.jpeg",
+   "alt_en": "Katsudon (Take): photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-007.jpeg",
+   "alt_en": "Katsudon (Take): photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. A 120g pork loin cutlet is bigger than you expect. Big enough to hide the rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-011.jpeg",
+   "alt_en": "Katsudon (Take): photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A properly thick pork loin cutlet. The coating is crisp when you bite, and flavor bursts out of the meat."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-014.jpeg",
+   "alt_en": "Katsudon (Take): photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is not that fatty, but coated in plenty of egg and dashi, I think it is a very delicious katsudon every time I eat it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/08/katsuya-kansha-katsudon-2026summer-005.jpeg",
+   "alt_en": "Katsudon (Take): photo 6 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The 120g pork loin cutlet is filling, and I thought there was a lot of rice too, and indeed it weighed 558g (container 9g). Quite filling. As takeout it costs 691 yen, so this campaign is really welcome!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  }
+ ]
+}

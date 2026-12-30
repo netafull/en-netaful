@@ -1,0 +1,253 @@
+{
+ "id": 210419,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/conbini-meshi/0210419.html",
+  "date": "2026-10-06T12:15:00",
+  "chain_ja": "ファミマ",
+  "item_ja": "味千拉麺監修 大盛 焼ラーメン"
+ },
+ "chain": "familymart",
+ "slug": "familymart-ajisen-large-yaki-ramen",
+ "item_en": "Ajisen Ramen-Supervised Large Yaki Ramen",
+ "size_en": "",
+ "title_en": "FamilyMart \"Ajisen Ramen Large Yaki Ramen\" Review: 394g of Kumamoto-Recovery Fried Ramen in the 500-Yen Range",
+ "description_en": "FamilyMart's Large Yaki Ramen supervised by Ajisen Ramen is a stir-fried tonkotsu ramen seasoned with Ajisen's black garlic oil, sold to support Kumamoto's earthquake recovery. It weighed 394g; 598 yen.",
+ "verdict_en": "Yes. The firm thin noodles hold the pork-bone flavor, the garlic is strong, and there is lots of wood ear mushroom. Very filling.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-004.jpeg",
+ "glossary": [
+  "konbini",
+  "tonkotsu"
+ ],
+ "price": {
+  "yen": 598,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Yaki ramen",
+    "net_g": 394,
+    "container_g": 14,
+    "container_label_en": "container"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 764
+ },
+ "extra_numbers": [
+  {
+   "value": 500,
+   "unit": "yen",
+   "ja": "500円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-004.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I tried FamilyMart's \"Ajisen Ramen-Supervised Large Yaki Ramen,\" a fried ramen released on September 29, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a yaki ramen (stir-fried ramen) seasoned with Ajisen Ramen's original seasoning \"manmiyu\" (black garlic oil) and more."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-005.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is a product supporting recovery from the 2026 Kumamoto earthquake and carries a \"Kumamon\" sticker. Part of the sales of eligible products is donated as disaster relief."
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Hokkaido, Tohoku, Kanto, Tokai, Hokuriku, Kansai, Chugoku-Shikoku, and Kyushu, and costs 598 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-002.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-007.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Microwave it for 2 minutes 30 seconds at 500W. This is after heating."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-009.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With the outer film removed."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-013.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-016.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Wood ear mushroom, chashu, green onion, fried garlic: lots of toppings."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-018.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Two things I love but rarely get to eat day to day, and that I cannot resist when they become convenience-store products, are \"mapo tofu yakisoba\" and this \"yaki ramen.\""
+  },
+  {
+   "type": "p",
+   "text": "I especially see yaki ramen sold only in Kyushu, and every time I grumbled. This time it is for the Kumamoto earthquake recovery, so they probably expanded the sales area."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-021.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Starting with the low-hydration thin noodles, which pick up the flavor well, the pork-bone soup clings to them, and it is very delicious. The firm texture also feels like Kyushu ramen."
+  },
+  {
+   "type": "p",
+   "text": "Ajisen's original black garlic oil \"manmiyu\" is used, and with the fried garlic, it is strongly garlicky and boldly flavored."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-024.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I also like the abundance of wood ear mushroom. Its crunch is another Kyushu-ramen-like accent."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-027.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The surprise was the chashu: not much of it, but thick, with real meat flavor."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-026.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Partway through, I added the red pickled ginger that always seems to be left over from gyudon takeout to change the flavor, and it really goes perfectly with yaki ramen."
+  },
+  {
+   "type": "p",
+   "text": "Soup collects at the bottom, so the trick is to mix well as you eat. You can enjoy the firm pork-bone noodles to the end."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-020.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Ajisen Ramen Large Yaki Ramen weighed 394g (container 14g). As a large portion, it was very filling. Getting this for a price in the 500-yen range is nice!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "It is a tiny contribution, but eat and support Kumamoto!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/10/famima-yaki-ramen-008.jpeg",
+   "alt_en": "Ajisen Ramen-Supervised Large Yaki Ramen: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     764,
+     "kcal"
+    ],
+    [
+     "Protein",
+     26,
+     "g"
+    ],
+    [
+     "Fat",
+     31.9,
+     "g"
+    ],
+    [
+     "Sugars",
+     90.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     5.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     5.6,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": 208925,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0208925.html",
+  "date": "2026-09-07T12:10:00",
+  "chain_ja": "セブン",
+  "item_ja": "たれチキンカツサンド"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-tare-chicken-katsu-sandwich",
+ "item_en": "Tare Chicken Katsu Sandwich",
+ "size_en": "",
+ "title_en": "7-Eleven \"Tare Chicken Katsu Sandwich\" Review: Niigata-Only, Two Thick Chicken Cutlets for 429 Yen",
+ "description_en": "7-Eleven Japan's Niigata-only sandwich has chicken cutlets seasoned with a sweet and savory sauce, after Niigata's tare-katsu, plus cabbage. 429 yen.",
+ "verdict_en": "Yes. Two thick chicken cutlets with a gently sweet-salty sauce that suits the bread. Filling.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-003.jpeg",
+ "glossary": [
+  "konbini",
+  "tare-katsu"
+ ],
+ "price": {
+  "yen": 429,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 415
+ },
+ "extra_numbers": [
+  {
+   "value": 390,
+   "unit": "yen",
+   "ja": "390円"
+  },
+  {
+   "value": 398,
+   "unit": "yen",
+   "ja": "398円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-003.jpeg",
+   "alt_en": "Tare Chicken Katsu Sandwich: photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Tare Chicken Katsu Sandwich,\" a sandwich of chicken cutlet seasoned with a sweet and savory sauce, released on September 2, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a sandwich using chicken cutlets seasoned with a sweet and savory sauce, and cabbage. Due to rising ingredient costs, the pre-tax price went up from 390 yen to 398 yen."
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Niigata Prefecture and costs 429 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-002.jpeg",
+   "alt_en": "Tare Chicken Katsu Sandwich: photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. I was on a business trip to Niigata, so I figured I would try a regional exclusive."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-004.jpeg",
+   "alt_en": "Tare Chicken Katsu Sandwich: photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I hear \"tare-katsu\" is Niigata soul food. It is neither a katsudon simmered with egg nor a sauce katsudon; apparently it started as a dish at a long-established Western-style restaurant."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-007.jpeg",
+   "alt_en": "Tare Chicken Katsu Sandwich: photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag, it looks like this. Tare-katsu is normally pork, but this is chicken. The thickness is a treat!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-009.jpeg",
+   "alt_en": "Tare Chicken Katsu Sandwich: photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "From behind, too, you can see it is packed with chicken cutlet. There are two of these thick chicken cutlet sandwiches, so it is filling."
+  },
+  {
+   "type": "p",
+   "text": "The flavor is gently sweet and salty and goes well with the bread. It made me want to try a \"tare-katsu don\" too."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-tare-chicken-005.jpeg",
+   "alt_en": "Tare Chicken Katsu Sandwich: photo 6 of 6 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     415,
+     "kcal"
+    ],
+    [
+     "Protein",
+     18.2,
+     "g"
+    ],
+    [
+     "Fat",
+     20.2,
+     "g"
+    ],
+    [
+     "Sugars",
+     39.1,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.9,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     2.1,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

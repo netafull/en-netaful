@@ -1,0 +1,169 @@
+{
+ "id": 209936,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/lawson/0209936.html",
+  "date": "2026-09-27T10:00:00",
+  "chain_ja": "ローソン",
+  "item_ja": "とろける月見パンケーキ"
+ },
+ "chain": "lawson",
+ "slug": "lawson-melty-tsukimi-pancake",
+ "item_en": "Melty Tsukimi Pancake",
+ "size_en": "",
+ "title_en": "Lawson \"Melty Tsukimi Pancake\" Review: Looks Like a Fried Egg, for Moon-Viewing Season",
+ "description_en": "Lawson's Melty Tsukimi Pancake is a pancake filled with custard whip, wrapped in melty cream and custard, made to look like a fried egg for tsukimi (moon viewing). 292 yen.",
+ "verdict_en": "Yes. A fluffy pancake with gently sweet whipped cream and custard. The fried-egg look puts you in a moon-viewing mood.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-002.jpeg",
+ "glossary": [
+  "konbini",
+  "tsukimi"
+ ],
+ "price": {
+  "yen": 292,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 252
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-002.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I had Lawson's \"Melty Tsukimi Pancake,\" a pancake released on September 8, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a pancake filled with custard whip, with melty cream and custard."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-003.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It costs 292 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-001.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-006.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Out of the bag, it is in a container. It looks like a fried egg."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-010.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "With the film removed."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-012.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Gently sweet whipped cream."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-013.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The custard cream and whipped cream wrap the pancake."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-016.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A fluffy pancake with gently sweet whipped cream and custard cream. With its fried-egg look, it puts you in a moon-viewing mood."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/lawson-torokeru-tsukimi-pancake-004.jpeg",
+   "alt_en": "Melty Tsukimi Pancake: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     252,
+     "kcal"
+    ],
+    [
+     "Protein",
+     4.1,
+     "g"
+    ],
+    [
+     "Fat",
+     16,
+     "g"
+    ],
+    [
+     "Sugars",
+     22.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     0.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     0.3,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

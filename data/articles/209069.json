@@ -1,0 +1,160 @@
+{
+ "id": 209069,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0209069.html",
+  "date": "2026-09-10T12:10:00",
+  "chain_ja": "セブン",
+  "item_ja": "おおきなおむすび チャーシューわさび"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-big-omusubi-chashu-wasabi",
+ "item_en": "Big Omusubi Chashu Wasabi",
+ "size_en": "",
+ "title_en": "7-Eleven \"Big Omusubi Chashu Wasabi\" Review: The Chashu-Mayo I Had on a Niigata Business Trip Was Delicious",
+ "description_en": "7-Eleven Japan's Big Omusubi Chashu Wasabi pairs tender simmered chashu with wasabi mayonnaise in soy-sauce mixed rice. 267 yen, sold in Niigata, Hokuriku, and Okinawa.",
+ "verdict_en": "Yes. Wasabi mayo adds richness, the chashu adds meatiness, and the soy-flavored rice ties it together. Very satisfying.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-005.jpeg",
+ "glossary": [
+  "konbini",
+  "onigiri",
+  "chashu"
+ ],
+ "price": {
+  "yen": 267,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 288
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-005.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Big Omusubi Chashu Wasabi,\" a rice ball released on September 1, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a big rice ball combining tender simmered chashu with wasabi mayonnaise."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-003.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Niigata Prefecture, Hokuriku, and Okinawa, and costs 267 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-006.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. I went to Niigata on a business trip, so I tried it."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-007.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opened."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-008.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is thick, too. As expected of a \"Big Omusubi.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-010.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Split in half, there is chashu dressed in mayonnaise inside. One bite, and it is delicious!"
+  },
+  {
+   "type": "p",
+   "text": "I love wasabi to begin with, and dressing it with mayonnaise adds richness, plus the meatiness of the chashu, so the rice goes down easily."
+  },
+  {
+   "type": "p",
+   "text": "The rice is mixed with a soy sauce seasoning, which also goes very well with the wasabi mayonnaise. A very satisfying rice ball."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/711-chashu-wasabi-004-1.jpeg",
+   "alt_en": "Big Omusubi Chashu Wasabi: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     288,
+     "kcal"
+    ],
+    [
+     "Protein",
+     6.3,
+     "g"
+    ],
+    [
+     "Fat",
+     3.9,
+     "g"
+    ],
+    [
+     "Sugars",
+     55.7,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.2,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     1.8,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 220548,
+  "status": "published",
+  "source": {
+    "url": "https://netaful.jp/fast-food/0220548.html",
+    "date": "2026-12-25T12:45:00",
+    "chain_ja": "吉野家",
+    "item_ja": "鰻ひつまぶし"
+  },
+  "chain": "yoshinoya",
+  "slug": "yoshinoya-unagi-hitsumabushi",
+  "item_en": "Unagi Hitsumabushi",
+  "size_en": "Large (omori)",
+  "title_en": "Yoshinoya \"Unagi Hitsumabushi\" Review: 602g in Large, Three Ways to Eat, and the Beef Dashi Steals the Show",
+  "description_en": "Yoshinoya's limited-time Unagi Hitsumabushi comes with chopped eel over rice, a special beef dashi, and condiments for three ways of eating. The large size weighed 602g.",
+  "verdict_en": "Yes. You can eat it three ways, the broth at the end is especially good, and if you have the appetite, get the large.",
+  "glossary": [
+    "hitsumabushi",
+    "gyudon",
+    "omori"
+  ],
+  "price": {
+    "yen": 1185,
+    "kind": "list",
+    "note_en": "Takeout, large"
+  },
+  "weights": {
+    "parts": [
+      {
+        "label_en": "Chopped eel over rice (kizami unaju)",
+        "label_ja": "きざみ鰻重",
+        "net_g": 441,
+        "container_g": 6
+      },
+      {
+        "label_en": "Special beef dashi (broth)",
+        "label_ja": "特製牛だし",
+        "net_g": 161,
+        "container_g": 10,
+        "container_label_en": "cup"
+      }
+    ],
+    "total": {
+      "g": 602,
+      "basis": "net"
+    }
+  },
+  "menu": {
+    "intro_en": "Prices:",
+    "items": [
+      {
+        "name_en": "Unagi Hitsumabushi, regular size, eat-in",
+        "yen": 1097
+      },
+      {
+        "name_en": "Unagi Hitsumabushi, regular size, takeout",
+        "yen": 1077
+      },
+      {
+        "name_en": "Unagi Hitsumabushi, large, eat-in",
+        "yen": 1207
+      },
+      {
+        "name_en": "Unagi Hitsumabushi, large, takeout",
+        "yen": 1185
+      }
+    ]
+  },
+  "nutrition": null,
+  "extra_numbers": [
+    {
+      "value": 50,
+      "unit": "yen",
+      "ja": "50円引き",
+      "why": "lottery prize"
+    },
+    {
+      "value": 108,
+      "unit": "yen",
+      "ja": "108円",
+      "why": "takeout price difference between large and regular, stated in the article"
+    }
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "I tried Yoshinoya's \"Unagi Hitsumabushi,\" a limited-time item released at 11 a.m. on December 25, 2026."
+    },
+    {
+      "type": "h2",
+      "text": "Is it good?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. You can eat it three different ways, and the broth at the end is especially good. If you can eat a lot, I recommend the large size."
+    },
+    {
+      "type": "h2",
+      "text": "What is the Unagi Hitsumabushi?"
+    },
+    {
+      "type": "p",
+      "text": "It is a set of \"kizami unaju\" (fluffy, fragrant grilled eel chopped into bite-size pieces over rice), plus a special beef dashi that combines the umami of beef, bonito flakes, and kombu, along with wasabi, sansho pepper, and pickles."
+    },
+    {
+      "type": "menu"
+    },
+    {
+      "type": "p",
+      "text": "The large size increases both the rice and the eel. Takeout is available, but it does not include the pickles. It is a limited-time item and ends when ingredients run out."
+    },
+    {
+      "type": "p",
+      "text": "This time I bought the large size for takeout."
+    },
+    {
+      "type": "h2",
+      "text": "Eating it"
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-003.jpg",
+      "alt_en": "The takeout set, lids on: chopped eel over rice, and the beef dashi with the condiments.",
+      "caption_en": "The takeout set, lids on: chopped eel over rice, and the beef dashi with the condiments."
+    },
+    {
+      "type": "p",
+      "text": "The kizami unaju, the special beef dashi, and the condiments each came separately."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-002.jpg",
+      "alt_en": "The lottery ticket from the eel campaign.",
+      "caption_en": "The lottery ticket from the eel campaign."
+    },
+    {
+      "type": "p",
+      "text": "Buying an eligible eel item lets you draw the \"Unagi Nobori\" lottery on the spot. I drew \"Atama no Daikichi\" (\"great luck\") and won 50 yen off any one item."
+    },
+    {
+      "type": "p",
+      "text": "Since there are three ways to eat it, I went large. The takeout price difference from the regular size is 108 yen. That gets you more rice and more eel, so if you can eat it, the large is definitely the way to go."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-011.jpg",
+      "alt_en": "Lids off: chopped eel covering the rice, with the beef dashi.",
+      "caption_en": "Lids off: chopped eel covering the rice, with the beef dashi."
+    },
+    {
+      "type": "p",
+      "text": "Lift the lid and the chopped eel covers the rice generously, with the beef dashi in a separate cup. There is more eel than I expected, which is plenty for all three ways of eating it."
+    },
+    {
+      "type": "p",
+      "text": "Stage one: the eel is soft and fluffy, with a fairly sweet flavor. It is delicious just eaten with the rice."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-020.jpg",
+      "alt_en": "Wasabi and sansho on the eel.",
+      "caption_en": "Wasabi and sansho on the eel."
+    },
+    {
+      "type": "p",
+      "text": "Stage two: sansho and wasabi. The sansho packet held more than I expected, which made me, a sansho fan, happy. It adds a tingle and aroma, with the refined taste you expect from eel, and it was delicious too."
+    },
+    {
+      "type": "p",
+      "text": "Finally, stage three: the broth. I did not know how much to pour, so I poured in plenty, enough to just cover the rice. That was the right call."
+    },
+    {
+      "type": "photo",
+      "src": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-031.jpg",
+      "alt_en": "Beef dashi poured over the eel and rice.",
+      "caption_en": "Beef dashi poured over the eel and rice."
+    },
+    {
+      "type": "p",
+      "text": "It tastes like a double soup of bonito and beef broth. The beef broth is what makes it Yoshinoya, I think, and it gives the flavor a solid backbone."
+    },
+    {
+      "type": "p",
+      "text": "I think of hitsumabushi as an elegant dish, but Yoshinoya's version leans toward comfort food, and I liked that I could just dig in without worrying about the details."
+    },
+    {
+      "type": "p",
+      "text": "I was especially impressed by the broth. The aroma and heat of wasabi go so well with it that I added more wasabi I had at home. That is a moment when takeout pays off."
+    },
+    {
+      "type": "p",
+      "text": "As I said at the start, there are three ways to eat it, and the broth makes it slide down easily, so I recommend the large."
+    },
+    {
+      "type": "h2",
+      "text": "How much does it weigh?"
+    },
+    {
+      "type": "weights"
+    },
+    {
+      "type": "p",
+      "text": "Gochisousama, thanks for the meal!"
+    }
+  ],
+  "featured_image": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-030.jpg"
+}

@@ -1,0 +1,135 @@
+{
+ "id": 209328,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0209328.html",
+  "date": "2026-09-14T12:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "ミニカルビ"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-mini-kalbi",
+ "item_en": "Mini Kalbi",
+ "size_en": "",
+ "title_en": "Matsuya \"Mini Kalbi\" Review: 71g, Earned by Collecting Three Service Tickets",
+ "description_en": "Matsuya's Mini Kalbi, short rib for three of its August 2026 free service tickets, weighed 71g. It is not on the regular menu.",
+ "verdict_en": "Yes. Fatty kalbi with garlicky yakiniku sauce makes you want rice, and about 70g is surprisingly filling.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-031.jpeg",
+ "glossary": [
+  "kalbi"
+ ],
+ "price": null,
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Mini kalbi",
+    "net_g": 71,
+    "container_g": null
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 70,
+   "unit": "g",
+   "ja": "70g"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-031.jpeg",
+   "alt_en": "Mini Kalbi: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Mini Kalbi,\" an item you get by collecting service tickets from the \"Midsummer Exciting Campaign\" Matsuya ran in August 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "Matsuya's \"Mini Kalbi\" is what you get by collecting three of the \"Midsummer Exciting Campaign free service tickets\" handed out in August 2026."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-001-1.jpeg",
+   "alt_en": "Mini Kalbi: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A mini potato salad, mini kimchi, or toasted nori can each be exchanged for one ticket, but the Mini Kalbi needs three. In other words, you had to eat there at least three times."
+  },
+  {
+   "type": "p",
+   "text": "I had never seen Mini Kalbi in similar campaigns before, so I think this may be its first appearance."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-030.jpeg",
+   "alt_en": "Mini Kalbi: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here is the \"Mini Kalbi.\" By the way, it is not on the regular menu."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-033.jpeg",
+   "alt_en": "Mini Kalbi: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Lid off. You probably wonder how many grams a \"mini\" is; I weighed it, and it was 71g."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-035.jpeg",
+   "alt_en": "Mini Kalbi: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate it with the yakiniku sauce \"New Barbecue.\""
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-038.jpeg",
+   "alt_en": "Mini Kalbi: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "New Barbecue has a kick of garlic."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/09/matsuya-nasumiso-040-1.jpeg",
+   "alt_en": "Mini Kalbi: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The garlicky sauce goes great with the fat of the kalbi. A flavor that makes you want rice. This is the kind of thing I like. And about 70g was surprisingly filling, which was nice."
+  },
+  {
+   "type": "p",
+   "text": "The service tickets are valid until the end of September 2026, so if you have some, do not forget!"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "weights"
+  }
+ ]
+}

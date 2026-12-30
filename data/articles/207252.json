@@ -1,0 +1,158 @@
+{
+ "id": 207252,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0207252.html",
+  "date": "2026-07-31T12:15:00",
+  "chain_ja": "吉野家",
+  "item_ja": "牛金目鯛の煮付け定食"
+ },
+ "chain": "yoshinoya",
+ "slug": "yoshinoya-beef-and-simmered-kinmedai-teishoku",
+ "item_en": "Beef and Simmered Kinmedai Teishoku",
+ "size_en": "",
+ "title_en": "Yoshinoya \"Beef and Simmered Kinmedai Teishoku\" Review: Splendid Alfonsino and Beef for 899 Yen, for a Limited Time",
+ "description_en": "Yoshinoya's limited set meal pairs plump simmered kinmedai (splendid alfonsino) with its prized simmered beef, miso soup, and rice. 899 yen.",
+ "verdict_en": "Yes. Tender fish soaked in a sweet soy broth that suits rice, plus beef for meat flavor. A good deal at 899 yen.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-001.jpeg",
+ "glossary": [
+  "teishoku"
+ ],
+ "price": {
+  "yen": 899,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 787
+ },
+ "extra_numbers": [
+  {
+   "value": 789,
+   "unit": "yen",
+   "ja": "789円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-001.jpeg",
+   "alt_en": "Beef and Simmered Kinmedai Teishoku: photo 1 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Yoshinoya's \"Beef and Simmered Kinmedai Teishoku,\" a carefully made limited-time set meal released on July 27, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a set meal where you can enjoy plump simmered kinmedai (splendid alfonsino) together with Yoshinoya's prized simmered beef."
+  },
+  {
+   "type": "p",
+   "text": "It costs 899 yen."
+  },
+  {
+   "type": "p",
+   "text": "By the way, there is also a \"Simmered Kinmedai Teishoku,\" with pickles instead of the beef, for 789 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-002.jpeg",
+   "alt_en": "Beef and Simmered Kinmedai Teishoku: photo 2 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The dishes are kinmedai and simmered beef, with miso soup and rice. I got large rice."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-004.jpeg",
+   "alt_en": "Beef and Simmered Kinmedai Teishoku: photo 3 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Limited time or not, I never thought I would eat simmered kinmedai at Yoshinoya. A little earlier there was a \"Beef and Hokke Teishoku\" too; is Yoshinoya focusing on \"fish menus\" this year?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-007.jpeg",
+   "alt_en": "Beef and Simmered Kinmedai Teishoku: photo 4 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is not big, but it is a proper piece of kinmedai."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-009.jpeg",
+   "alt_en": "Beef and Simmered Kinmedai Teishoku: photo 5 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The flesh is soft enough that your chopsticks slide in and it flakes. The sweet and savory soy-based simmering liquid soaks in, a perfect match for rice. Dip the fish in the liquid and give it one bounce on the rice, and the rice will not stop!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/07/yoshinoya-kinmedai-008.jpeg",
+   "alt_en": "Beef and Simmered Kinmedai Teishoku: photo 6 of 6 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The good thing about this set is you can savor fish and also eat plenty of meat. The simmered beef is reliably delicious, and eating it after the fish makes you appreciate the beef's fat even more. This is good."
+  },
+  {
+   "type": "p",
+   "text": "Enjoying both kinmedai and simmered beef for 899 yen felt like quite a good deal."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     787,
+     "kcal"
+    ],
+    [
+     "Protein",
+     30.3,
+     "g"
+    ],
+    [
+     "Fat",
+     35.1,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     90.2,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4.4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

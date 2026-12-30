@@ -1,0 +1,315 @@
+{
+ "id": 189271,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0189271.html",
+  "date": "2026-01-27T12:15:00",
+  "chain_ja": "松屋",
+  "item_ja": "鶏のどて煮風鍋"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-tori-no-dotenifu-nabe",
+ "item_en": "Tori no Dotenifu Nabe",
+ "size_en": "Tokumori rice",
+ "title_en": "Matsuya \"Tori no Dotenifu Nabe\" Review: 828g, a Spicy Miso That Makes the Rice Disappear, Matsuya's Take on Nagoya Food",
+ "description_en": "Matsuya's arrangement of Nagoya's \"doteni\" is a hot pot of big chicken pieces, tofu, and onion in a rich, slightly spicy miso, with a soft-boiled egg. With tokumori rice it weighed 828g; 960 yen, 890 yen with a 70 yen app coupon.",
+ "verdict_en": "Yes. Not the sweet miso I expected but a garlicky, spicy one; a \"rice thief\" with chunky chicken and plenty of tofu.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-002.jpeg",
+ "glossary": [
+  "tokumori",
+  "omori"
+ ],
+ "price": {
+  "yen": 960,
+  "kind": "list",
+  "note_en": "menu price; 890 yen with the app's 70 yen coupon"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Tokumori rice",
+    "net_g": 357,
+    "container_g": 8
+   },
+   {
+    "label_en": "Tori no Dotenifu Nabe",
+    "net_g": 471,
+    "container_g": 8
+   }
+  ],
+  "total": {
+   "g": 828,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": null,
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  },
+  {
+   "value": 70,
+   "unit": "yen",
+   "ja": "70円"
+  },
+  {
+   "value": 890,
+   "unit": "yen",
+   "ja": "890円"
+  },
+  {
+   "value": 1000,
+   "unit": "yen",
+   "ja": "1,000円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-002.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 1 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Tori no Dotenifu Nabe\" (doteni-style chicken hot pot), a new item released by Matsuya on January 27, 2026, arranging Nagoya's famous \"doteni\" in Matsuya style."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Tori no Dotenifu Nabe?"
+  },
+  {
+   "type": "p",
+   "text": "It is made with a special slightly spicy miso, a rich miso concentrating the sweetness of rice miso and the savoriness of soybean miso, simmered piping hot."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-005.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 2 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The menu is as follows."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Tori no Dotenifu Nabe: 960 yen"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "This time I had a 70 yen off coupon in the smartphone app, so I could eat it for 890 yen. Large or tokumori rice is the same price."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-006.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 3 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The rice and the main dish come in separate containers; here they are with the lids off. The rice is tokumori."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-015.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 4 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Doteni is a Nagoya specialty of beef tendon or pork offal simmered rich and sweet-savory with Hatcho miso, sugar, and mirin. The \"Tori no Dotenifu Nabe\" is Matsuya's arrangement of that doteni."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-018.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 5 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "As a hot pot, it has plenty of soup. The ingredients are chicken, tofu, and onion. Oh, and not to forget, the soft-boiled egg sitting in the middle."
+  },
+  {
+   "type": "p",
+   "text": "The aroma is strong garlic, very Matsuya. I was surprised that doteni could get this garlicky."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-023.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 6 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The chicken comes in chunky pieces, very Matsuya again. I think there were about 5 or 6 big-cut pieces. Eaten with the miso poured on top, it tasted unexpected."
+  },
+  {
+   "type": "p",
+   "text": "I thought of doteni as a sweet-salty miso, but this has quite a kick. I think it is probably doubanjiang; quite spicy. The rice keeps going!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-021.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 7 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The rich, spicy miso soup goes great with the tofu too, of course. There are chunky pieces of tofu too. Filling!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-024.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 8 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Personally, I am happy there are big pieces of onion. I love onions."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-025.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 9 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Before eating, I had worried that a sweet seasoning might not go well with rice, but that was completely unfounded. On the contrary, it is a \"rice thief\" of a dish that makes the rice disappear."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-028.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 10 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "You can break the soft-boiled egg for a mellow change of flavor. Putting it on the rice with the smooth tofu and soup might be incredibly tasty too!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-029.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 11 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Matsuya's chunky chicken with a rich miso sauce was unexpectedly delicious. While eating, I was reminded of the \"Authentic Sichuan-Style Mapo Tofu.\""
+  },
+  {
+   "type": "p",
+   "text": "Lately it has felt as if Matsuya's new items are over 1,000 yen as a matter of course, so this volume and flavor for 890 yen felt like a really good deal."
+  },
+  {
+   "type": "p",
+   "text": "The \"Tori no Dotenifu Nabe\" was a very satisfying new item!"
+  },
+  {
+   "type": "p",
+   "text": "Now let's check the weight!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-008.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 12 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The tokumori rice was 357g (container 8g)."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/matsuya-doteni-009.jpeg",
+   "alt_en": "Tori no Dotenifu Nabe: photo 13 of 13 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Tori no Dotenifu Nabe\" was 471g (container 8g)."
+  },
+  {
+   "type": "p",
+   "text": "The total weight of the \"Tori no Dotenifu Nabe\" meal is 828g!!"
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Rice up to tokumori was the same price this time, so although I usually have regular, I had a feeling the strong flavor would make me want rice, so I chose tokumori. By the way, Matsuya's large rice is about 300g."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     1270,
+     "kcal"
+    ],
+    [
+     "Protein",
+     64.8,
+     "g"
+    ],
+    [
+     "Fat",
+     54.5,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     119.8,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     8.5,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nabe only (without rice)"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     890,
+     "kcal"
+    ],
+    [
+     "Protein",
+     57.9,
+     "g"
+    ],
+    [
+     "Fat",
+     52.6,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     40.1,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     7,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

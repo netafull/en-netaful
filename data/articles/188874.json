@@ -1,0 +1,176 @@
+{
+ "id": 188874,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0188874.html",
+  "date": "2026-01-18T11:00:00",
+  "chain_ja": "マクドナルド",
+  "item_ja": "ホットチリ＆タルタルチキン"
+ },
+ "chain": "mcdonalds",
+ "slug": "mcdonalds-hot-chili-tartar-chicken",
+ "item_en": "Hot Chili & Tartar Chicken",
+ "size_en": "",
+ "title_en": "McDonald's Japan \"Hot Chili & Tartar Chicken\" Review: 184g, Honestly, the Dragon Quest Burger Is Tasty!",
+ "description_en": "McDonald's Japan's limited Dragon Quest collaboration burger pairs a chicken patty with two sauces, hot chili garlic and sour cream tartar. It weighed 184g; from 490 yen.",
+ "verdict_en": "Yes. Surprisingly spicy with chili flavor, balanced by a tangy sour cream tartar; good enough to order again.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-007.jpeg",
+ "glossary": [],
+ "price": {
+  "yen": 490,
+  "kind": "list",
+  "note_en": "from 490 yen on its own"
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Burger",
+    "net_g": 184,
+    "container_g": 4,
+    "container_label_en": "wrapper"
+   }
+  ],
+  "total": null
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 533
+ },
+ "extra_numbers": [],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-007.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 1 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate McDonald's \"Hot Chili & Tartar Chicken,\" a \"Dragon Quest Burger\" in collaboration with Dragon Quest, released by McDonald's on January 7, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is an addictive burger where two sauces, a hot chili garlic sauce and a sour cream tartar sauce, go perfectly with a chicken patty."
+  },
+  {
+   "type": "p",
+   "text": "It appeared for a limited time as a \"Dragon Quest Burger\" in the second round of the legendary McDonald's x Dragon Quest collaboration. On its own it costs from 490 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-003.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 2 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. This time I made it a set with a drink and Spicy Chicken McNuggets."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-005.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 3 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is the \"Hot Chili & Tartar Chicken.\""
+  },
+  {
+   "type": "p",
+   "text": "The Dragon Quest Burgers also include the \"Zaku-Giri Potato & Thick Beef Yamitsuki Consomme Pepper Mayo\" and \"Cheese Double Teriyaki,\" but I went with the spicy burger."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-009.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 4 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Open the wrapper, and out comes the \"Hot Chili & Tartar Chicken,\" sandwiching chicken and melted cheese."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-013.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 5 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "A fluffy sesame bun."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-015.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 6 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opening it up, there is plenty of sour cream tartar sauce. Under it, I think plenty of hot chili garlic sauce is poured too."
+  },
+  {
+   "type": "p",
+   "text": "Because when you eat it, it is surprisingly spicy. A burger with chili flavor and a kick of heat. The tang of the sour cream tartar sauce is tasty too; this sauce goes with chicken!"
+  },
+  {
+   "type": "p",
+   "text": "Honestly, I did not expect it to be such a tasty burger. Good enough that I want to order it again."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/01/mcd-hot-chili-008.jpeg",
+   "alt_en": "Hot Chili & Tartar Chicken: photo 7 of 7 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The \"Hot Chili & Tartar Chicken\" weighed 184g (container 4g), fairly filling."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     533,
+     "kcal"
+    ],
+    [
+     "Protein",
+     24.2,
+     "g"
+    ],
+    [
+     "Fat",
+     24.5,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     54.7,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

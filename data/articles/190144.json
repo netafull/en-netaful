@@ -1,0 +1,279 @@
+{
+ "id": 190144,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/fast-food/0190144.html",
+  "date": "2026-02-13T10:30:00",
+  "chain_ja": "松屋",
+  "item_ja": "プルコギ定食"
+ },
+ "chain": "matsuya",
+ "slug": "matsuya-bulgogi-teishoku-50-percent-more-beef",
+ "item_en": "Bulgogi Teishoku",
+ "size_en": "Large rice",
+ "title_en": "Matsuya \"Bulgogi Teishoku\" Review: 494g with 50% More Beef. How Many Grams?",
+ "description_en": "Matsuya's bulgogi set of beef, garlic shoots, and onion in a garlic sauce, with 50% more beef for the 60th anniversary fair. The bulgogi weighed 194g and the large rice 300g; 890 yen.",
+ "verdict_en": "Yes. The 1.5x beef with crisp garlic shoots, onion, and kimchi is a \"rice thief\"; even large rice was barely enough.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-006.jpeg",
+ "glossary": [
+  "teishoku",
+  "omori"
+ ],
+ "price": {
+  "yen": 890,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": {
+  "parts": [
+   {
+    "label_en": "Bulgogi",
+    "net_g": 194,
+    "container_g": 11,
+    "container_label_en": "container"
+   },
+   {
+    "label_en": "Large rice",
+    "net_g": 300,
+    "container_g": 8,
+    "container_label_en": "container"
+   }
+  ],
+  "total": {
+   "g": 494,
+   "basis": "parts_sum"
+  }
+ },
+ "menu": null,
+ "nutrition": {
+  "kcal": 796
+ },
+ "extra_numbers": [
+  {
+   "value": 500,
+   "unit": "g",
+   "ja": "500g"
+  },
+  {
+   "value": 690,
+   "unit": "yen",
+   "ja": "690円"
+  },
+  {
+   "value": 1380,
+   "unit": "yen",
+   "ja": "1,380円"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-006.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 1 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate Matsuya's \"Bulgogi Teishoku,\" a popular set meal of beef stir-fried with garlic shoots and onion. In a fair celebrating Matsuya's 60th anniversary, it comes with 50% more beef."
+  },
+  {
+   "type": "h2",
+   "text": "What is the Bulgogi Teishoku?"
+  },
+  {
+   "type": "p",
+   "text": "It is tender beef grilled fragrant on an iron plate, bright green garlic shoots with a crisp texture, and sweet onion, tossed in an addictive garlic sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-007.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 2 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It costs 890 yen. The double is 1,380 yen, and the bulgogi alone is 690 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-002.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 3 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is. The fresh salad comes in a separate container."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-011.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 4 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The container has two layers, rice and the main dish. Large or tokumori rice is the same price; this time I chose large."
+  },
+  {
+   "type": "p",
+   "text": "I will reveal the weight of the bulgogi, with 50% more beef, at the end of the article."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-014.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 5 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Matsuya's bulgogi with 50% more beef."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-019.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 6 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "1.5 times the meat is amazing! The garlic aroma whets the appetite!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-028.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 7 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The beef seems well coated in the bulgogi sauce."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-027.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 8 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Garlic shoots are something I started eating at gyudon chains; I do not remember eating them before. They are crisp and tasty, and go perfectly with the meat."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-025.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 9 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The onion is a big-cut, crisp type too. Properly sweet."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-030.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 10 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Matsuya's kimchi has a perfect balance of sweetness and heat, and it is delicious."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-033.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 11 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "So, bulgogi on the rice, eaten with onion, garlic shoots, and kimchi... pure bliss in the mouth!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-037.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 12 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Eaten with rice, heaven!"
+  },
+  {
+   "type": "p",
+   "text": "They say the beef is narrowed down to the top two grades, and it may indeed be tastier. Eating meat head-on like the \"Kalbi Yakiniku Teishoku\" is good, but eating it with vegetables like this is irresistible too. The large rice vanished."
+  },
+  {
+   "type": "p",
+   "text": "I ate all the salad too. French dressing this time."
+  },
+  {
+   "type": "p",
+   "text": "With 50% more beef, the meat was really filling. Curious about the weight?"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-012.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 13 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The large rice was 300g (container 8g). Bulgogi is too much of a \"rice thief\"; large rice was almost not enough."
+  },
+  {
+   "type": "p",
+   "text": "By the way, Matsuya's large rice averages about 300g."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/02/matsuya-purukogi-013.jpeg",
+   "alt_en": "Bulgogi Teishoku: photo 14 of 14 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The bulgogi was 194g (container 11g)."
+  },
+  {
+   "type": "weights"
+  },
+  {
+   "type": "p",
+   "text": "All together, about 500g; I thought it was a great increased-portion fair for when you want to eat heartily. The 50% extra beef is recommended!"
+  },
+  {
+   "type": "p",
+   "text": "The \"Kalbi Yakiniku Increase Fair\" runs until 9:59 on February 17."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     796,
+     "kcal"
+    ],
+    [
+     "Protein",
+     25.6,
+     "g"
+    ],
+    [
+     "Fat",
+     29.6,
+     "g"
+    ],
+    [
+     "Carbohydrates",
+     104.3,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     5.5,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

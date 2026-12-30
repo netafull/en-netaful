@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.cache/
+
+# 元記事のデータはリポジトリに入れない
+posts-text*.jsonl*
+*.jsonl
+*.jsonl.gz
+
+# 秘密情報
+.env
+.env.*
+!.env.example

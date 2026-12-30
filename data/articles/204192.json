@@ -1,0 +1,174 @@
+{
+ "id": 204192,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0204192.html",
+  "date": "2026-05-10T07:30:00",
+  "chain_ja": "セブン",
+  "item_ja": "ダブルデニッシュ"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-eleven-double-danish-chocolate-and-custard",
+ "item_en": "Double Danish Chocolate & Custard",
+ "size_en": "",
+ "title_en": "7-Eleven \"Double Danish\" Review: Chocolate and Custard at Once! 154g and Properly Satisfying",
+ "description_en": "7-Eleven Japan's sweet bread is a Danish pastry piped with chocolate cream on one half and custard cream on the other. It weighed 154g including the bag, with 621kcal, and costs 203 yen.",
+ "verdict_en": "Yes. Moist Danish dough with two creams; you can enjoy two kinds of sweetness at once, and it is filling.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-004.jpeg",
+ "glossary": [
+  "konbini"
+ ],
+ "price": {
+  "yen": 203,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 621
+ },
+ "extra_numbers": [
+  {
+   "value": 154,
+   "unit": "g",
+   "ja": "154g"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-004.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 1 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"Double Danish Chocolate & Custard,\" a sweet bread with two flavors, released on April 28, 2026."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is a sweet bread of Danish dough piped with chocolate cream and custard cream and then baked, so you can enjoy two flavors."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-005.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 2 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold in Tohoku, Kanto, Koshinetsu, Hokuriku, Tokai, Kinki, Chugoku, Shikoku, and Kyushu, and costs 203 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-001.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 3 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-009.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 4 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Opened. Chocolate cream and custard cream are each piped onto the Danish dough."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-011.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 5 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is made so you can cut it in half at the center. The fun of this bread is enjoying two flavors in one."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-013.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 6 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Cut in the middle, you can enjoy each cream in turn."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-014.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 7 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The custard cream and chocolate cream went very well with the moist Danish dough. Being able to enjoy two kinds of sweetness at once is nice!"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-006.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 8 of 9 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "The Double Danish Chocolate & Custard weighed 154g including the bag, quite filling. At 621kcal, it has real volume."
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the treat!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/05/double-denish-003.jpeg",
+   "alt_en": "Double Danish Chocolate & Custard: photo 9 of 9 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     621,
+     "kcal"
+    ],
+    [
+     "Protein",
+     10.7,
+     "g"
+    ],
+    [
+     "Fat",
+     31.6,
+     "g"
+    ],
+    [
+     "Sugars",
+     72.1,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     2.6,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     1.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}

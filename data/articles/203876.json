@@ -1,0 +1,170 @@
+{
+ "id": 203876,
+ "status": "published",
+ "format": 2,
+ "source": {
+  "url": "https://netaful.jp/seven-eleven/0203876.html",
+  "date": "2026-04-29T10:00:00",
+  "chain_ja": "セブン",
+  "item_ja": "7プレミアム すみれチャーハン"
+ },
+ "chain": "seven-eleven",
+ "slug": "7-premium-sumire-fried-rice",
+ "item_en": "7 Premium Sumire Fried Rice",
+ "size_en": "",
+ "title_en": "7-Eleven Frozen \"7 Premium Sumire Fried Rice\" Review: 300g for 311 Yen! Reliably Delicious and Very Satisfying",
+ "description_en": "7-Eleven Japan's frozen fried rice, sold since 2018, recreates the famous fried rice of the ramen shop Sumire, with savory roast pork. A 300g bag for 311 yen.",
+ "verdict_en": "Yes. Classic, can't-go-wrong fried rice with plenty of chashu and egg flavor; it feels very cheap these days.",
+ "sponsored": null,
+ "featured_image": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-001.jpeg",
+ "glossary": [
+  "konbini",
+  "chashu"
+ ],
+ "price": {
+  "yen": 311,
+  "kind": "list",
+  "note_en": ""
+ },
+ "weights": null,
+ "menu": null,
+ "nutrition": {
+  "kcal": 624
+ },
+ "extra_numbers": [
+  {
+   "value": 300,
+   "unit": "g",
+   "ja": "300g"
+  }
+ ],
+ "body": [
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-001.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 1 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "I ate 7-Eleven's \"7 Premium Sumire Fried Rice,\" a frozen fried rice recreating the flavor of a famous ramen shop, sold by 7-Eleven since 2018."
+  },
+  {
+   "type": "h2",
+   "text": "What is it?"
+  },
+  {
+   "type": "p",
+   "text": "It is \"Sumire's\" signature fried rice, where the savoriness of roast pork stands out."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-003.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 2 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is sold nationwide and costs 311 yen."
+  },
+  {
+   "type": "h2",
+   "text": "Eating it"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-002.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 3 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "Here it is."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-008.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 4 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "You can heat it in the bag, but this time I put it on a plate. 5 minutes 30 seconds at 500W."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-012.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 5 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "This is after microwaving."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-019.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 6 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "It is 300g, so quite a serving. About two bowls of rice, I would say."
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-026.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 7 of 8 from the original review"
+  },
+  {
+   "type": "p",
+   "text": "One bite, and it is classic, delicious fried rice. Plenty of chashu, and you taste the egg too. The can't-go-wrong deliciousness of a long seller. And this costs 311 yen!"
+  },
+  {
+   "type": "p",
+   "text": "These days, with rice and so many other things going up in price, it feels very cheap. How about it for a holiday lunch?"
+  },
+  {
+   "type": "p",
+   "text": "Gochisousama, thanks for the meal!"
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition facts"
+  },
+  {
+   "type": "photo",
+   "src": "https://netaful.jp/wp-content/uploads/2026/04/711-frozen-sumire-005.jpeg",
+   "alt_en": "7 Premium Sumire Fried Rice: photo 8 of 8 from the original review"
+  },
+  {
+   "type": "nutrition_list",
+   "rows": [
+    [
+     "Calories",
+     624,
+     "kcal"
+    ],
+    [
+     "Protein",
+     17.4,
+     "g"
+    ],
+    [
+     "Fat",
+     22.2,
+     "g"
+    ],
+    [
+     "Sugars",
+     87.9,
+     "g"
+    ],
+    [
+     "Dietary fiber",
+     1.5,
+     "g"
+    ],
+    [
+     "Salt equivalent",
+     4.2,
+     "g"
+    ]
+   ]
+  }
+ ]
+}
