@@ -123,11 +123,24 @@ class GeneratedSite(unittest.TestCase):
         for f in files:
             self.assertNotIn("substack", f.read_text(encoding="utf-8").lower(), f)
 
-    def test_no_ads_or_analytics(self):
+    def test_no_ads(self):
         for p in self.docs.rglob("*.html"):
             page = p.read_text(encoding="utf-8")
-            for banned in ("googletagmanager", "adsbygoogle", "google-analytics"):
+            for banned in ("adsbygoogle", "googlesyndication"):
                 self.assertNotIn(banned, page, f"{p}: {banned}")
+
+    def test_analytics_tag_and_disclosure_on_every_page(self):
+        self.assertEqual(self.config["ga_measurement_id"], "G-7WD86H5RDZ")
+        for p in self.docs.rglob("*.html"):
+            head, rest = p.read_text(encoding="utf-8").split("</head>", 1)
+            self.assertEqual(head.count("googletagmanager.com/gtag/js?id=G-7WD86H5RDZ"), 1, p)
+            self.assertEqual(head.count("gtag('config','G-7WD86H5RDZ')"), 1, p)
+            self.assertIn("This site uses Google Analytics, which uses cookies.", rest, p)
+
+    def test_no_analytics_when_id_is_empty(self):
+        page = g.page({**self.config, "ga_measurement_id": ""}, path="/", title="t", description="d", body="")
+        self.assertNotIn("gtag", page)
+        self.assertNotIn("Google Analytics", page)
 
     def test_images_are_the_original_articles_photos(self):
         # Photos are linked from the original articles (owner's approval 2026-12-30), never copied into the repo.
