@@ -7,7 +7,7 @@
 - 生成: `scripts/generate_site.py` が `data/` から `docs/` 一式を作る（標準ライブラリのみ）。GitHub Pages（main /docs）想定。
 - 写真: 元記事の画像（アイキャッチと本文画像）を直リンクで出す（所有者承認、2026-12-30）。画像ファイルは同梱しない。
 - アイコンと共有用画像: `static/assets/`（墨色の「N」ボタン、所有者が選択、2026-12-31）。写真の無いページは共有用画像 `ogp.jpg` を og:image に出す。見た目を変えるときだけ `scripts/make_icons.py` で作り直す（所有者のMacでだけ動く）。`logo.png` はポチフルの一覧で使う。
-- 載せないもの: Substack への導線、広告、RSS。
+- 載せないもの: Substack への導線、RSS。
 - ポチフル（一覧のみ。新着には出さない）とネタフルのローテーターから、このサイトへリンクする（所有者が決定、2026-12-31）。設定はそれぞれの側にある。
 - **日本語記事の全文・タイトル・posts-text.jsonl.gz はリポジトリに入れない。** 入れてよいのは英語化した本文、抽出した数値、元記事の ID・URL・日付、日本語の店名・商品名（元記事へのリンク文に使う）だけ。元記事との照合はリポジトリ外のファイルで行う。
 
@@ -92,4 +92,4 @@ python3 scripts/make_stub.py --source /path/to/posts-text.jsonl.gz --id 220191 -
 
 ### `config.json`
 
-`site_url`・`site_name`・`tagline`・`lang`・`record_from`（これより前の記事は出さない）・`omosa_url`・`omosa_name`・`netaful_url`・`ga_measurement_id`（GA4の測定ID。空にするとタグもフッターの開示文も出ない）・`published`（公開済みなので true。生成には影響しない目印）。
+`site_url`・`site_name`・`tagline`・`lang`・`record_from`（これより前の記事は出さない）・`omosa_url`・`omosa_name`・`netaful_url`・`ga_measurement_id`（GA4の測定ID。空にするとタグもフッターの開示文も出ない）・`adsense_client_id`・`adsense_ad_slot`（ほかのポチと同じ手動の広告枠。どちらかを空にすると広告は出ない。404ページには出さない）・`published`（公開済みなので true。生成には影響しない目印）。
