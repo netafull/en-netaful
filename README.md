@@ -6,7 +6,7 @@
 
 - 生成: `scripts/generate_site.py` が `data/` から `docs/` 一式を作る（標準ライブラリのみ）。GitHub Pages（main /docs）想定。
 - 写真: 元記事の画像（アイキャッチと本文画像）を直リンクで出す（所有者承認、2026-12-30）。画像ファイルは同梱しない。
-- 載せないもの: Substack への導線、広告・GA（未設定のためタグも開示文も出さない）、ポチフル・ローテーター等の外部連携、RSS。
+- 載せないもの: Substack への導線、広告、ポチフル・ローテーター等の外部連携、RSS。
 - **日本語記事の全文・タイトル・posts-text.jsonl.gz はリポジトリに入れない。** 入れてよいのは英語化した本文、抽出した数値、元記事の ID・URL・日付、日本語の店名・商品名（元記事へのリンク文に使う）だけ。元記事との照合はリポジトリ外のファイルで行う。
 
 ## 使い方
@@ -90,4 +90,4 @@ python3 scripts/make_stub.py --source /path/to/posts-text.jsonl.gz --id 220191 -
 
 ### `config.json`
 
-`site_url`・`site_name`・`tagline`・`lang`・`record_from`（これより前の記事は出さない）・`omosa_url`・`omosa_name`・`netaful_url`・`published`（公開済みなので true。生成には影響しない目印）。
+`site_url`・`site_name`・`tagline`・`lang`・`record_from`（これより前の記事は出さない）・`omosa_url`・`omosa_name`・`netaful_url`・`ga_measurement_id`（GA4の測定ID。空にするとタグもフッターの開示文も出ない）・`published`（公開済みなので true。生成には影響しない目印）。

@@ -273,11 +273,23 @@ def esc(s) -> str:
     return html.escape(str(s), quote=True)
 
 
+def ga_tag(config: dict) -> str:
+    """GA4 tag, or nothing while ga_measurement_id is empty. The footer disclosure follows the same setting."""
+    ga_id = config.get("ga_measurement_id")
+    if not ga_id:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(ga_id)}"></script>\n'
+            "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            f"gtag('js',new Date());gtag('config','{esc(ga_id)}');</script>\n")
+
+
 def page(config: dict, *, path: str, title: str, description: str, body: str, og_type: str = "website",
          image: str = "") -> str:
     url = config["site_url"].rstrip("/") + path
     og_image = f'<meta property="og:image" content="{esc(image)}">\n' if image else ""
     site = config["site_name"]
+    disclosure = ("<p>This site uses Google Analytics, which uses cookies.</p>\n"
+                  if config.get("ga_measurement_id") else "")
     full_title = title if title == site else f"{title} | {site}"
     return f"""<!DOCTYPE html>
 <html lang="{esc(config['lang'])}">
@@ -295,7 +307,7 @@ def page(config: dict, *, path: str, title: str, description: str, body: str, og
 <meta property="og:locale" content="en_US">
 {og_image}<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
 <link rel="stylesheet" href="/assets/style.css">
-</head>
+{ga_tag(config)}</head>
 <body>
 <header class="site">
 <a class="brand" href="/">{esc(site)}</a>
@@ -309,7 +321,7 @@ def page(config: dict, *, path: str, title: str, description: str, body: str, og
 <p>{esc(site)} is the English edition of the Japanese blog <a href="{esc(config['netaful_url'])}" lang="ja">ネタフル</a>, running since 2003, featuring its food reviews. Each review is an English version of an article originally published in Japanese, with a link to the original.</p>
 <p>Prices are in Japanese yen as stated in the original articles and may have changed since. Weights were measured for the original articles.</p>
 <p>More measured food weights (in Japanese): <a href="{esc(config['omosa_url'])}">{esc(config['omosa_name'])}</a></p>
-</footer>
+{disclosure}</footer>
 </body>
 </html>
 """
