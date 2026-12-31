@@ -283,18 +283,60 @@ def ga_tag(config: dict) -> str:
             f"gtag('js',new Date());gtag('config','{esc(ga_id)}');</script>\n")
 
 
+# AdSense: one manual display unit, the same one as the other sites under netaful.jp. Nothing is output while either ID is empty.
+ADS_EVERY = 12
+ADS_MAX_PER_LIST = 3
+
+AD_JS = """<script>
+document.querySelectorAll("ins.adsbygoogle").forEach(function () {
+  (window.adsbygoogle = window.adsbygoogle || []).push({});
+});
+</script>
+"""
+
+
+def has_ads(config: dict) -> bool:
+    return bool(config.get("adsense_client_id") and config.get("adsense_ad_slot"))
+
+
+def ad_slot(config: dict, tag: str = "div") -> str:
+    if not has_ads(config):
+        return ""
+    return (f'<{tag} class="ad-slot"><ins class="adsbygoogle" style="display:block" '
+            f'data-ad-client="{esc(config["adsense_client_id"])}" data-ad-slot="{esc(config["adsense_ad_slot"])}" '
+            f'data-ad-format="rectangle" data-full-width-responsive="true"></ins></{tag}>\n')
+
+
+def ads_tag(config: dict) -> str:
+    if not has_ads(config):
+        return ""
+    return ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+            f'?client={esc(config["adsense_client_id"])}" crossorigin="anonymous"></script>\n')
+
+
+def disclosure(config: dict, ads: bool) -> str:
+    """Footer line: only what the page really uses."""
+    ga = bool(config.get("ga_measurement_id"))
+    if ads and ga:
+        return "<p>This site shows Google AdSense ads and uses Google Analytics. Both may use cookies.</p>\n"
+    if ads:
+        return "<p>This site shows Google AdSense ads, which may use cookies.</p>\n"
+    if ga:
+        return "<p>This site uses Google Analytics, which uses cookies.</p>\n"
+    return ""
+
+
 def page(config: dict, *, path: str, title: str, description: str, body: str, og_type: str = "website",
-         image: str = "") -> str:
+         image: str = "", ads: bool = True) -> str:
+    ads = ads and has_ads(config)
     url = config["site_url"].rstrip("/") + path
     # Pages without a photo share the site's own card (static/assets/ogp.jpg).
     og_image = (f'<meta property="og:image" content="{esc(image)}">\n' if image else
                 f'<meta property="og:image" content="{esc(config["site_url"].rstrip("/") + "/assets/ogp.jpg")}">\n'
                 '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n')
     site = config["site_name"]
-    disclosure = ("<p>This site uses Google Analytics, which uses cookies.</p>\n"
-                  if config.get("ga_measurement_id") else "")
     full_title = title if title == site else f"{title} | {site}"
-    return f"""<!DOCTYPE html>
+    out = f"""<!DOCTYPE html>
 <html lang="{esc(config['lang'])}">
 <head>
 <meta charset="utf-8">
@@ -313,24 +355,27 @@ def page(config: dict, *, path: str, title: str, description: str, body: str, og
 <meta property="og:locale" content="en_US">
 {og_image}<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/style.css">
-{ga_tag(config)}</head>
+{ga_tag(config)}{ads_tag(config) if ads else ""}</head>
 <body>
 <header class="site">
 <a class="brand" href="/">{esc(site)}</a>
 <p class="tagline">{esc(config['tagline'])}</p>
 <nav class="main"><a href="/">Latest reviews</a> <a href="/chains/">Chains</a> <a href="/ranking/">Weight ranking</a></nav>
 </header>
-<main>
+{ad_slot(config) if ads else ""}<main>
 {body}
 </main>
 <footer class="site">
 <p>{esc(site)} is the English edition of the Japanese blog <a href="{esc(config['netaful_url'])}" lang="ja">ネタフル</a>, running since 2003, featuring its food reviews. Each review is an English version of an article originally published in Japanese, with a link to the original.</p>
 <p>Prices are in Japanese yen as stated in the original articles and may have changed since. Weights were measured for the original articles.</p>
 <p>More measured food weights (in Japanese): <a href="{esc(config['omosa_url'])}">{esc(config['omosa_name'])}</a></p>
-{disclosure}</footer>
-</body>
+{disclosure(config, ads)}</footer>
+{AD_JS if ads else ""}</body>
 </html>
 """
+    if ads:  # opt every link out of full-screen (vignette) ads, as on the other sites
+        out = out.replace("<a ", '<a data-google-vignette="false" ')
+    return out
 
 
 def chain_link(a: dict, chains: dict) -> str:
@@ -353,10 +398,15 @@ def review_card(a: dict, chains: dict) -> str:
             + (f'<span class="facts">{esc(" · ".join(facts))}</span>' if facts else "") + '</li>')
 
 
-def review_list(articles: list[dict], chains: dict) -> str:
+def review_list(articles: list[dict], chains: dict, config: dict) -> str:
     if not articles:
         return "<p>No reviews yet.</p>"
-    return '<ul class="cards">\n' + "\n".join(review_card(a, chains) for a in articles) + "\n</ul>"
+    parts = []
+    for i, a in enumerate(articles):
+        if i and i % ADS_EVERY == 0 and i // ADS_EVERY <= ADS_MAX_PER_LIST:
+            parts.append(ad_slot(config, "li"))
+        parts.append(review_card(a, chains))
+    return '<ul class="cards">\n' + "\n".join(p for p in parts if p) + "\n</ul>"
 
 
 def weights_table(a: dict) -> str:
@@ -469,7 +519,7 @@ def article_page(a: dict, chains: dict, glossary: dict, config: dict) -> str:
                f'<p class="meta">{chain_link(a, chains)} · Originally published in Japanese on {esc(fmt_date(src["date"]))}</p>\n'
                f'{sponsored}{hero}' + (f'<dl class="glance">{glance}</dl>\n' if glance else "") +
                f'<p class="verdict"><strong>Is it good?</strong> {esc(a["verdict_en"])}</p>\n'
-               f'{body}\n{terms}\n{about_chain}\n{sources}\n</article>')
+               f'{body}\n{ad_slot(config)}{terms}\n{about_chain}\n{sources}\n</article>')
     return page(config, path=f"/reviews/{a['slug']}/", title=a["title_en"], description=a["description_en"],
                 body=content, og_type="article", image=a.get("featured_image", ""))
 
@@ -480,7 +530,7 @@ def index_page(articles: list[dict], chains: dict, config: dict) -> str:
             f'and many are weighed, so you can see how much food you actually get at Japanese chain restaurants and konbini '
             f'(convenience stores).</p>\n'
             f'<p><a href="/ranking/">See the weight ranking</a> · <a href="/chains/">Browse by chain</a></p>\n'
-            f'<h2>Latest reviews</h2>\n{review_list(articles, chains)}')
+            f'<h2>Latest reviews</h2>\n{review_list(articles, chains, config)}')
     return page(config, path="/", title=config["site_name"], description=config["tagline"], body=body)
 
 
@@ -510,7 +560,7 @@ def chain_page(slug: str, articles: list[dict], chains: dict, config: dict) -> s
     c = chains[slug]
     mine = [a for a in articles if a["chain"] == slug]
     body = (f'<h1>{esc(c["name_en"])} reviews <span lang="ja">({esc(c["name_ja"])})</span></h1>\n'
-            f'<p class="lead">{esc(c["description_en"])}</p>\n{review_list(mine, chains)}')
+            f'<p class="lead">{esc(c["description_en"])}</p>\n{review_list(mine, chains, config)}')
     return page(config, path=f"/chains/{slug}/", title=f"{c['name_en']} reviews",
                 description=f"{c['name_en']} food reviews with measured weights, prices, and nutrition facts.", body=body)
 
@@ -543,7 +593,7 @@ def ranking_page(articles: list[dict], chains: dict, config: dict) -> str:
 
 def not_found_page(config: dict) -> str:
     body = '<h1>Page not found</h1>\n<p><a href="/">Back to the latest reviews</a></p>'
-    return page(config, path="/404.html", title="Page not found", description="Page not found.", body=body)
+    return page(config, path="/404.html", title="Page not found", description="Page not found.", body=body, ads=False)
 
 
 def sitemap(paths: list[tuple[str, str]], config: dict) -> str:

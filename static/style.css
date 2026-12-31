@@ -44,3 +44,6 @@ footer.site { margin-top: 48px; padding: 16px; border-top: 1px solid var(--line)
   table.ranking { display: block; overflow-x: auto; font-size: .85rem; }
   table.ranking th, table.ranking td { padding: 6px 5px; }
 }
+/* Manual AdSense unit. It needs a real width to be filled, so it is hidden only after Google reports it unfilled. */
+.ad-slot { width: 100%; max-width: 728px; margin: 16px auto; text-align: center; }
+.ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }

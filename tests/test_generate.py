@@ -58,7 +58,7 @@ class GeneratedSite(unittest.TestCase):
         self.assertEqual(self.config["site_name"], "Netafull")
         for p in self.docs.rglob("*.html"):
             page = p.read_text(encoding="utf-8")
-            self.assertIn('<a class="brand" href="/">Netafull</a>', page, p)
+            self.assertRegex(page, r'<a [^>]*class="brand" href="/">Netafull</a>', p)
             self.assertIn('<meta property="og:site_name" content="Netafull">', page, p)
             self.assertNotIn("Eats", page, p)
             self.assertIsNone(re.search(r"Netaful(?!l|\.jp)", page), p)
@@ -130,11 +130,29 @@ class GeneratedSite(unittest.TestCase):
                 self.assertTrue((self.docs / href).is_file(), f"{p}: {href}")
             self.assertEqual(len(re.findall(r'<link rel="(?:icon|apple-touch-icon)"', page)), 3, p)
 
-    def test_no_ads(self):
+    def test_ads(self):
+        # Same AdSense unit as the other sites (owner's decision 2026-12-31).
         for p in self.docs.rglob("*.html"):
             page = p.read_text(encoding="utf-8")
-            for banned in ("adsbygoogle", "googlesyndication"):
-                self.assertNotIn(banned, page, f"{p}: {banned}")
+            if p.name == "404.html":
+                self.assertNotIn("adsbygoogle", page)
+                continue
+            self.assertEqual(page.count("pagead/js/adsbygoogle.js?client=ca-pub-2195959398357532"), 1, p)
+            slots = page.count('data-ad-slot="1215675017"')
+            rel = p.relative_to(self.docs).as_posix()
+            if rel.startswith("reviews/"):
+                self.assertEqual(slots, 2, p)
+            else:
+                self.assertTrue(1 <= slots <= 1 + g.ADS_MAX_PER_LIST, p)
+            self.assertNotRegex(page, r'<a (?!data-google-vignette="false")', p)
+        self.assertEqual(self.read("index.html").count('data-ad-slot="1215675017"'), 1 + g.ADS_MAX_PER_LIST)
+
+    def test_no_ads_when_ids_are_empty(self):
+        for key in ("adsense_client_id", "adsense_ad_slot"):
+            page = g.page({**self.config, key: ""}, path="/", title="t", description="d", body='<a href="/">x</a>')
+            for banned in ("adsbygoogle", "googlesyndication", "AdSense", "vignette", "ad-slot"):
+                self.assertNotIn(banned, page, key)
+            self.assertIn("This site uses Google Analytics, which uses cookies.", page)
 
     def test_analytics_tag_and_disclosure_on_every_page(self):
         self.assertEqual(self.config["ga_measurement_id"], "G-7WD86H5RDZ")
@@ -142,7 +160,8 @@ class GeneratedSite(unittest.TestCase):
             head, rest = p.read_text(encoding="utf-8").split("</head>", 1)
             self.assertEqual(head.count("googletagmanager.com/gtag/js?id=G-7WD86H5RDZ"), 1, p)
             self.assertEqual(head.count("gtag('config','G-7WD86H5RDZ')"), 1, p)
-            self.assertIn("This site uses Google Analytics, which uses cookies.", rest, p)
+            self.assertIn("This site uses Google Analytics, which uses cookies." if p.name == "404.html" else
+                          "This site shows Google AdSense ads and uses Google Analytics. Both may use cookies.", rest, p)
 
     def test_no_analytics_when_id_is_empty(self):
         page = g.page({**self.config, "ga_measurement_id": ""}, path="/", title="t", description="d", body="")
