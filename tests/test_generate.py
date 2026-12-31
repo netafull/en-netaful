@@ -118,10 +118,17 @@ class GeneratedSite(unittest.TestCase):
 
     def test_no_substack_anywhere(self):
         roots = [self.docs, helpers.ROOT / "data", helpers.ROOT / "static", helpers.ROOT / "scripts"]
-        files = [f for r in roots for f in r.rglob("*") if f.is_file() and f.suffix != ".pyc"]
+        files = [f for r in roots for f in r.rglob("*") if f.is_file() and f.suffix not in {".pyc", ".png", ".jpg", ".ico"}]
         files.append(helpers.ROOT / "config.json")
         for f in files:
             self.assertNotIn("substack", f.read_text(encoding="utf-8").lower(), f)
+
+    def test_icons_on_every_page(self):
+        for p in self.docs.rglob("*.html"):
+            page = p.read_text(encoding="utf-8")
+            for href in re.findall(r'<link rel="(?:icon|apple-touch-icon)"[^>]* href="/([^"]+)"', page):
+                self.assertTrue((self.docs / href).is_file(), f"{p}: {href}")
+            self.assertEqual(len(re.findall(r'<link rel="(?:icon|apple-touch-icon)"', page)), 3, p)
 
     def test_no_ads(self):
         for p in self.docs.rglob("*.html"):
@@ -144,22 +151,27 @@ class GeneratedSite(unittest.TestCase):
 
     def test_images_are_the_original_articles_photos(self):
         # Photos are linked from the original articles (owner's approval 2026-12-30), never copied into the repo.
-        self.assertFalse([f for f in self.docs.rglob("*") if f.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".gif"}])
+        # The only image files are the site's own icon and share card.
+        self.assertEqual({f.relative_to(self.docs).as_posix() for f in self.docs.rglob("*")
+                          if f.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".ico"}},
+                         {f"assets/{name}" for name in g.SITE_IMAGES})
+        card = "https://en.netaful.jp/assets/ogp.jpg"
         by_slug = {a["slug"]: a for a in self.articles}
         for p in self.docs.rglob("*.html"):
             page = p.read_text(encoding="utf-8")
             srcs = re.findall(r'<img src="([^"]+)"', page)
             og = re.findall(r'<meta property="og:image" content="([^"]+)"', page)
-            for u in srcs + og:
+            self.assertEqual(len(og), 1, p)
+            for u in srcs + [u for u in og if u != card]:
                 self.assertTrue(u.startswith(g.IMAGE_PREFIX), f"{p}: {u}")
             rel = p.relative_to(self.docs).parts
             if rel[0] != "reviews":
-                self.assertEqual(srcs + og, [], p)
+                self.assertEqual(srcs + og, [card], p)
                 continue
             a = by_slug[rel[1]]
             allowed = {b["src"] for b in a["body"] if b["type"] == "photo" and b.get("src")} | {a.get("featured_image") or ""}
             self.assertTrue(set(srcs) <= allowed, p)
-            self.assertEqual(og, [a["featured_image"]] if a.get("featured_image") else [], p)
+            self.assertEqual(og, [a.get("featured_image") or card], p)
             for alt in re.findall(r'<img src="[^"]+" alt="([^"]*)"', page):
                 self.assertTrue(alt.strip(), p)
 

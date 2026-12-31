@@ -8,7 +8,7 @@ Inputs (all in data/, see README.md for the schema):
   - config.json             : site URL, name, tagline, date range
 
 Outputs (docs/): top page, one page per review, chain index and chain pages, the weight ranking,
-404.html, sitemap.xml, robots.txt, CNAME, .nojekyll, assets/style.css.
+404.html, sitemap.xml, robots.txt, CNAME, .nojekyll, assets/ (style.css, icons, share card).
 
 Standard library only. The Japanese article text is never read here; numbers come from the
 structured fields of each article JSON and are checked against the source by the tests.
@@ -286,7 +286,10 @@ def ga_tag(config: dict) -> str:
 def page(config: dict, *, path: str, title: str, description: str, body: str, og_type: str = "website",
          image: str = "") -> str:
     url = config["site_url"].rstrip("/") + path
-    og_image = f'<meta property="og:image" content="{esc(image)}">\n' if image else ""
+    # Pages without a photo share the site's own card (static/assets/ogp.jpg).
+    og_image = (f'<meta property="og:image" content="{esc(image)}">\n' if image else
+                f'<meta property="og:image" content="{esc(config["site_url"].rstrip("/") + "/assets/ogp.jpg")}">\n'
+                '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n')
     site = config["site_name"]
     disclosure = ("<p>This site uses Google Analytics, which uses cookies.</p>\n"
                   if config.get("ga_measurement_id") else "")
@@ -299,13 +302,16 @@ def page(config: dict, *, path: str, title: str, description: str, body: str, og
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(url)}">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon.png">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="{esc(og_type)}">
 <meta property="og:site_name" content="{esc(site)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:locale" content="en_US">
-{og_image}<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
+{og_image}<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/style.css">
 {ga_tag(config)}</head>
 <body>
@@ -555,6 +561,10 @@ def write(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
+# The site's own icon and share card, made by scripts/make_icons.py. logo.png is used by the site list at pochi.netaful.jp.
+SITE_IMAGES = ("apple-touch-icon.png", "favicon.ico", "favicon.png", "logo.png", "ogp.jpg")
+
+
 def build(docs: Path, articles_dir: Path = ARTICLES_DIR) -> dict:
     config, chains, glossary = load_config(), load_chains(), load_glossary()
     articles = load_articles(chains, glossary, config, articles_dir)
@@ -584,6 +594,8 @@ def build(docs: Path, articles_dir: Path = ARTICLES_DIR) -> dict:
     write(docs / ".nojekyll", "")
     (docs / "assets").mkdir(exist_ok=True)
     shutil.copy(STATIC / "style.css", docs / "assets" / "style.css")
+    for name in SITE_IMAGES:
+        shutil.copy(STATIC / "assets" / name, docs / "assets" / name)
     return {"articles": len(articles), "chains": len(chains_with_articles(articles, chains)),
             "html_pages": len(pages) + 1, "sitemap_urls": len(pages)}
 
